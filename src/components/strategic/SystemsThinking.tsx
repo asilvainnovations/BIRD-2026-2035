@@ -49,6 +49,9 @@ import {
   Trash2,
   Eye,
   Bot,
+  LineChart,
+  Mountain,
+  Compass,
 } from 'lucide-react';
 
 // Import your actual hook
@@ -59,6 +62,11 @@ import { cn } from '@/lib/utils';
 import { BIRD_VIDEOS, BIRD_IMAGES, getImagesForSection, getVideosForSection } from '@/lib/bird-urls';
 import { AIStrategistAvatar } from '@/components/branding/Logo';
 import FloatingAIAssistant from './FloatingAIAssistant';
+import ArchetypeExplorer, { type ValidationStat } from './systems/ArchetypeExplorer';
+import BehaviorOverTime from './systems/BehaviorOverTime';
+import IcebergView from './systems/IcebergView';
+import type { ExplorerArchetype } from '@/data/bird/archetypeExplorer';
+import { EXPLORER_VIEWBOX } from '@/data/bird/archetypeExplorer';
 
 
 // ═══════════════════════════════════════════════════════════════════════════════
@@ -80,7 +88,8 @@ import FloatingAIAssistant from './FloatingAIAssistant';
  * Somewhat accurately 2, Needs revision 1, Not accurate 0.
  *
  * `archetypeId` maps to the SYSTEM_ARCHETYPES ids already defined below.
- * Entries with a null archetypeId are the two standalone CLDs from Chapter 2.
+ * Entries with a null archetypeId (the two Section 3 CLDs and Big Man) have no
+ * template in the CLD Builder library; all twelve appear in the Archetype Explorer.
  */
 const ARCHETYPE_VALIDATION: Array<{
   archetypeId: string | null;
@@ -95,8 +104,8 @@ const ARCHETYPE_VALIDATION: Array<{
   { archetypeId: null,  field: 'q9_arch_big_man',                label: 'Big Man / Patronage Dynamic',      meanScore: 3.22, pctAccurate: 62.3, pctRevision: 1.4, n: 69 },
   { archetypeId: 'toc', field: 'q4_arch_tragedy_commons',        label: 'Tragedy of the Commons',           meanScore: 3.08, pctAccurate: 54.9, pctRevision: 1.4, n: 71 },
   { archetypeId: null,  field: 'q3_cld2_governance_confidence',  label: 'R2 Governance-Investor Confidence', meanScore: 3.00, pctAccurate: 55.2, pctRevision: 9.0, n: 67 },
-  { archetypeId: null,  field: 'q5_arch_growth_underinvest',     label: 'Growth and Underinvestment',       meanScore: 2.97, pctAccurate: 50.8, pctRevision: 4.8, n: 63 },
-  { archetypeId: null,  field: 'q11_arch_drifting_goals',        label: 'Drifting Goals',                   meanScore: 2.92, pctAccurate: 46.5, pctRevision: 1.4, n: 71 },
+  { archetypeId: 'gui', field: 'q5_arch_growth_underinvest',     label: 'Growth and Underinvestment',       meanScore: 2.97, pctAccurate: 50.8, pctRevision: 4.8, n: 63 },
+  { archetypeId: 'dg',  field: 'q11_arch_drifting_goals',          label: 'Drifting Goals',                   meanScore: 2.92, pctAccurate: 46.5, pctRevision: 1.4, n: 71 },
   { archetypeId: 'ltg', field: 'q6_arch_limits_growth',          label: 'Limits to Success',                meanScore: 2.91, pctAccurate: 45.9, pctRevision: 1.4, n: 74 },
   { archetypeId: 'esc', field: 'q9_arch_escalation',             label: 'Escalation',                       meanScore: 2.88, pctAccurate: 46.6, pctRevision: 4.1, n: 73 },
   { archetypeId: 'sts', field: 'q7_arch_success_successful',     label: 'Success to the Successful',        meanScore: 2.75, pctAccurate: 38.9, pctRevision: 1.4, n: 72 },
@@ -1782,7 +1791,8 @@ const SystemsThinking: React.FC<SystemsThinkingProps> = ({ plan, onUpdateItem, p
     toggleArchetype,
   } = useStrategicPlan();
 
-  const [viewMode,           setViewMode]           = useState<'cld'>('cld');
+  const [viewMode,           setViewMode]           = useState<'explorer' | 'bot' | 'iceberg' | 'cld'>('explorer');
+  const [explorerArchId,     setExplorerArchId]     = useState<string>('ltg');
   const [showGuide,          setShowGuide]          = useState(false);
   const [selectedArchId,     setSelectedArchId]     = useState<string | null>(null);
   const [highlightedNodeIds, setHighlightedNodeIds] = useState<string[]>([]);
@@ -1994,12 +2004,45 @@ const SystemsThinking: React.FC<SystemsThinkingProps> = ({ plan, onUpdateItem, p
     return pts.filter(p => { const k = `${p.leverageLevel}-${p.intervention.slice(0, 40)}`; if (seen.has(k)) return false; seen.add(k); return true; }).length;
   }, [localCldNodes, localCldLinks, selectedArchId]);
 
+  const validationByField = useMemo<Record<string, ValidationStat>>(
+    () => Object.fromEntries(ARCHETYPE_VALIDATION.map(v => [v.field, v])),
+    [],
+  );
+
+  // Copy an explorer diagram onto the editable CLD canvas (percent coordinates).
+  const loadExplorerIntoBuilder = useCallback((arch: ExplorerArchetype) => {
+    const roleCategory: Record<string, CLDNodeCategory | undefined> = {
+      symptom: 'weakness', fix: 'threat', lever: 'opportunity', outcome: 'strength',
+    };
+    const nodes: ExtendedCLDNode[] = arch.nodes.map(n => ({
+      id: `exp-${arch.id}-${n.id}`,
+      label: n.label.replace('\n', ' '),
+      x: Math.max(6, Math.min(94, (n.x / EXPLORER_VIEWBOX.w) * 100)),
+      y: Math.max(8, Math.min(88, (n.y / EXPLORER_VIEWBOX.h) * 100)),
+      category: roleCategory[n.role],
+      nodeType: 'default',
+    }));
+    const links: ExtendedCLDLink[] = arch.edges.map(e => ({
+      from: `exp-${arch.id}-${e.from}`,
+      to: `exp-${arch.id}-${e.to}`,
+      polarity: e.pol,
+      strength: 3,
+      delay: e.delay ? 1 : 0,
+    }));
+    setLocalCldNodes(nodes);
+    setLocalCldLinks(links);
+    setSelectedArchId(systemArchetypes.some(a => a.id === arch.id) ? arch.id : null);
+    setHighlightedNodeIds([]);
+    setCldSubView('diagram');
+    setViewMode('cld');
+  }, []);
+
   return (
-    <div className="space-y-5 max-w-5xl mx-auto relative">
+    <div className="space-y-5 max-w-6xl mx-auto relative">
       {/* Header */}
       <div className="space-y-1">
         <h1 className="text-xl font-bold text-[#ecfdf5]">Systems Thinking</h1>
-        <p className="text-sm text-[#a3bfb3]">Score SWOT factors, map causal loops, and apply systems archetypes</p>
+        <p className="text-sm text-[#a3bfb3]">Diagnose the BEIE system: explore the twelve survey-validated CLDs and archetypes, read their behaviour over time, and build your own causal loop diagram</p>
       </div>
 
       {/* ── Archetype Validation (Survey n=76) ────────────────────────────── */}
@@ -2120,26 +2163,52 @@ const SystemsThinking: React.FC<SystemsThinkingProps> = ({ plan, onUpdateItem, p
         </div>
       )}
 
-      <div className="flex items-center gap-1 bg-[#022c22]/60 rounded-xl p-1 overflow-x-auto">
+      <div className="flex items-center gap-1 bg-[#022c22]/60 rounded-xl p-1 overflow-x-auto" role="tablist" aria-label="Systems Thinking views">
         {[
-          { id: 'cld', label: 'Causal Loop Diagram', Icon: GitBranch },
-        ].map(({ id, label, Icon }) => (
-          <button key={id} onClick={() => setViewMode(id as typeof viewMode)}
-            className={cn('flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium whitespace-nowrap transition-colors flex-1 justify-center',
-              viewMode === id ? 'bg-[#022c22]/60 shadow-sm text-[#ecfdf5]' : 'hover:text-[#E8C560]/90 text-[#ecfdf5]/90')}>
+          { id: 'explorer', num: '01', label: 'Archetypes & CLDs', Icon: Compass },
+          { id: 'bot',      num: '02', label: 'Behaviour Over Time', Icon: LineChart },
+          { id: 'iceberg',  num: '03', label: 'Iceberg Model', Icon: Mountain },
+          { id: 'cld',      num: '04', label: 'CLD Builder', Icon: GitBranch },
+        ].map(({ id, num, label, Icon }) => (
+          <button key={id} role="tab" aria-selected={viewMode === id} onClick={() => setViewMode(id as typeof viewMode)}
+            className={cn('flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium whitespace-nowrap transition-colors flex-1 justify-center border-b-2',
+              viewMode === id ? 'bg-[#C9A84C]/10 shadow-sm text-[#ecfdf5] border-[#C9A84C]' : 'border-transparent hover:text-[#E8C560]/90 text-[#ecfdf5]/90')}>
+            <span className={cn('text-[10px] font-bold tabular-nums', viewMode === id ? 'text-[#E8C560]' : 'text-[#a3bfb3]')}>{num}</span>
             <Icon className="w-3.5 h-3.5" />
             {label}
           </button>
         ))}
       </div>
 
+      {/* ── ARCHETYPE EXPLORER ── */}
+      {viewMode === 'explorer' && (
+        <ArchetypeExplorer
+          archId={explorerArchId}
+          onArchChange={setExplorerArchId}
+          validation={validationByField}
+          swotBaseline={BIRD_SWOT_BASELINE}
+          onOpenBot={id => { setExplorerArchId(id); setViewMode('bot'); }}
+          onLoadToBuilder={loadExplorerIntoBuilder}
+        />
+      )}
+
+      {/* ── BEHAVIOUR OVER TIME ── */}
+      {viewMode === 'bot' && (
+        <BehaviorOverTime archId={explorerArchId} onArchChange={setExplorerArchId} />
+      )}
+
+      {/* ── ICEBERG ── */}
+      {viewMode === 'iceberg' && (
+        <IcebergView onOpenArchetype={id => { setExplorerArchId(id); setViewMode('explorer'); }} />
+      )}
+
       {/* Guide Toggle */}
-      <button onClick={() => setShowGuide(v => !v)} className="flex items-center gap-1.5 text-xs hover:text-[#E8C560]/90 text-[#ecfdf5]/90 transition-colors">
+      {viewMode === 'cld' && <button onClick={() => setShowGuide(v => !v)} className="flex items-center gap-1.5 text-xs hover:text-[#E8C560]/90 text-[#ecfdf5]/90 transition-colors">
         <HelpCircle className="w-3.5 h-3.5" />
         {showGuide ? 'Hide' : 'Show'} Scoring Guide
         {showGuide ? <ChevronUp className="w-3 h-3" /> : <ChevronDown className="w-3 h-3" />}
-      </button>
-      {showGuide && (
+      </button>}
+      {viewMode === 'cld' && showGuide && (
         <div className="bg-[#022c22] border border-[#C9A84C]/20 rounded-xl p-4 space-y-3">
           <h4 className="font-semibold text-[#ecfdf5] flex items-center gap-2 text-sm"><HelpCircle className="w-4 h-4 text-[#a3bfb3]" /> Scoring Guide</h4>
           <div className="text-xs text-[#a3bfb3] space-y-1.5">
@@ -2395,15 +2464,6 @@ const SystemsThinking: React.FC<SystemsThinkingProps> = ({ plan, onUpdateItem, p
         </button>
       </div>
 
-      {/* Info Strip */}
-      {viewMode !== 'cld' && (
-        <div className="bg-[#C9A84C]/10 border border-[#C9A84C]/20 rounded-xl p-3 flex items-start gap-2.5">
-          <Info className="w-4 h-4 text-[#C9A84C] shrink-0 mt-0.5" />
-          <p className="text-xs text-[#C9A84C] leading-relaxed">
-            Use <strong>Impact × Likelihood</strong> (1–25) to score each factor. Switch to <strong>CLD Builder</strong> to map causal relationships and generate Meadows leverage points. Click the <strong>Kimi AI</strong> button for AI-powered loop analysis.
-          </p>
-        </div>
-      )}
     </div>
   );
 };
