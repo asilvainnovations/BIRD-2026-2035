@@ -52,6 +52,9 @@ def ensure_head_meta(c, desc, kw, url):
         c = re.sub(r'(<meta name="author"[^>]*>)', r'\1\n'+og, c, count=1)
     if 'rel="canonical"' not in c:
         c = re.sub(r'(<meta property="og:url"[^>]*>)', r'\1\n<link rel="canonical" href="%s">'%url, c, count=1)
+    if 'rel="canonical"' not in c:
+        c = re.sub(r'(<meta property="og:title"[^>]*>)', r'\1\n<meta property="og:url" content="%s">\n<link rel="canonical" href="%s">' % (url, url), c, count=1) \
+            if 'property="og:url"' not in c else c
     if 'name="theme-color"' not in c:
         c = c.replace('<meta charset', '<meta name="theme-color" content="#022c22">\n<meta charset', 1)
     return c
@@ -111,13 +114,20 @@ def make_fn(job):
 for f, job in JOBS.items():
     patch(f, make_fn(job))
 
-# slides.html: inject the missing chrome bar (copy of roadmap's, aria-current retargeted)
+# slides.html: inject the missing chrome bar (copy of roadmap's, aria-current retargeted).
+# slides.html has no <!-- bird-chrome:stub --> marker, so anchor on the opening <body> tag
+# and add the bc-on class used by the other converted pages.
 def slides_extra(c):
     if 'bird-chrome:bar' in c: return c
     bar = CHROME_BAR.replace('href="roadmap.html" aria-current="page"', 'href="roadmap.html"')
     bar = re.sub(r'<a href="slides.html"', '<a aria-current="page" href="slides.html"', bar)
-    anchor = '<!-- /bird-chrome:stub -->'
-    return c.replace(anchor, anchor+bar, 1)
+    m = re.search(r'<body\b([^>]*)>', c)
+    if not m: raise SystemExit('slides.html: no <body> tag found')
+    attrs = m.group(1)
+    if 'bc-on' not in attrs:
+        if 'class="' in attrs: attrs = attrs.replace('class="', 'class="bc-on ', 1)
+        else: attrs += ' class="bc-on"'
+    return c[:m.start()] + '<body' + attrs + '>' + bar + c[m.end():]
 patch('slides.html', slides_extra)
 
 # kpi.html: house-style title
