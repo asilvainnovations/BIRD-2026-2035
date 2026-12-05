@@ -59,6 +59,7 @@ NAV = [
         ("KPIs and metrics", "kpi.html", None),
         ("BEIE ecosystem framework", "ieb.html", None),
         ("Actors and value network", "actors-value-network.html", None),
+        ("Territorial orchestration map", "bird-territorial-orchestration.html", "3D map · targets race"),
     ]),
     ("Provinces", [
         ("Basilan", "basilan-outlook.html", None),
