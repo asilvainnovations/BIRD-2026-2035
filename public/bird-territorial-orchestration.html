@@ -60,14 +60,18 @@ section{padding:26px 0 34px;scroll-margin-top:70px}
 .sec-head h2{font-size:clamp(21px,2.6vw,30px)}
 .sec-head p{margin:0;color:var(--muted);max-width:760px}
 .sec-tools{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
-.map-wrap{display:grid;grid-template-columns:350px 1fr;gap:16px;height:min(80vh,820px);min-height:560px}
-aside.panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px;overflow:auto;box-shadow:var(--shadow)}
-.ieds{border:1px solid var(--gold);border-radius:10px;padding:12px 14px;margin-bottom:10px;font-size:14px;background:var(--card-sel)}
+.map-wrap{display:flex;flex-direction:column;gap:16px}
+aside.panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--shadow);display:grid;grid-template-columns:1fr;gap:14px}
+#cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+#cards .card{margin:0}
+.lbody{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:4px 28px}
+.panel-foot{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}.panel-foot .hint{margin:0;flex:1;min-width:260px}
+.ieds{border:1px solid var(--gold);border-radius:10px;padding:12px 14px;font-size:14px;background:var(--card-sel)}
 .ieds strong{color:var(--accent)}
 .card{display:block;width:100%;text-align:left;background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:10px;padding:9px 12px;margin:7px 0;cursor:pointer}
 .card:hover,.card[aria-pressed=true]{border-color:var(--gold);border-left-color:var(--c);background:var(--card-sel)}
 .card .nm{font-weight:700}.card .role{color:var(--accent);font-size:13.5px;font-weight:600}.card .anc{color:var(--muted);font-size:12.5px}
-details.layers{border:1px solid var(--line);border-radius:10px;margin:12px 0 8px;background:var(--surface2)}
+details.layers{border:1px solid var(--line);border-radius:10px;margin:0;background:var(--surface2)}
 details.layers summary{cursor:pointer;padding:9px 12px;font-weight:700;list-style:none;display:flex;align-items:center;gap:8px;min-height:44px}
 details.layers summary::-webkit-details-marker{display:none}
 details.layers summary::after{content:'▾';margin-left:auto;color:var(--accent)}
@@ -89,14 +93,17 @@ input[type=range]{accent-color:var(--gold-dark)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--gold);background:linear-gradient(135deg,#c9a84c,#e8c560);color:#022c22;font-weight:700;cursor:pointer}
 .btn.ghost{background:var(--chip);color:var(--ink);border-color:var(--line)}
 .btn.ghost:hover{border-color:var(--gold);color:var(--accent)}
-#map{position:relative;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--surface2);box-shadow:var(--shadow);min-height:420px}
+#map{position:relative;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--surface2);box-shadow:var(--shadow);height:min(78vh,800px);min-height:440px}
+#map:fullscreen{height:100vh;width:100vw;border:0;border-radius:0;min-height:0;padding:0}
+#map:-webkit-full-screen{height:100vh;width:100vw;border:0;border-radius:0;padding:0}
+#map.pseudo-fs{height:100vh!important;width:100vw;border:0;border-radius:0;padding:0!important}
+.fs-exit{position:absolute;top:10px;left:50%;transform:translateX(-50%);z-index:3;display:none}
+#map:fullscreen .fs-exit,#map:-webkit-full-screen .fs-exit,#map.pseudo-fs .fs-exit{display:inline-flex}
+#map:fullscreen .mode-note,#map.pseudo-fs .mode-note{top:58px}
 #mapmsg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:14px;pointer-events:none;z-index:1;text-align:center;padding:20px}
 .mode-note{position:absolute;left:10px;top:10px;z-index:2;max-width:min(430px,70%);font-size:12px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:5px 9px;box-shadow:var(--shadow)}
 .fs-target:fullscreen{background:var(--bg);padding:12px;overflow:auto}
 .fs-target:-webkit-full-screen{background:var(--bg);padding:12px;overflow:auto}
-.map-wrap:fullscreen{height:100vh;max-height:none}
-.map-wrap:-webkit-full-screen{height:100vh}
-.fs-exit{display:none}.map-wrap:fullscreen .fs-exit,.map-wrap:-webkit-full-screen .fs-exit,.map-wrap.pseudo-fs .fs-exit{display:inline-flex;margin-bottom:10px;width:100%}
 .pseudo-fs{position:fixed!important;inset:0;z-index:1000;background:var(--bg);padding:12px;overflow:auto;height:100vh!important;max-height:none!important}
 .hub{display:flex;align-items:center;gap:6px;cursor:pointer}
 .hub .dot{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:15px;background:radial-gradient(circle,#fff6d0 0,#E8C560 38%,rgba(201,168,76,.18) 72%);box-shadow:0 0 14px 4px rgba(201,168,76,.45)}
@@ -107,7 +114,10 @@ input[type=range]{accent-color:var(--gold-dark)}
 @keyframes pulse{50%{box-shadow:0 0 22px 8px rgba(201,168,76,.7)}}
 .ext{display:flex;align-items:center;gap:8px}
 .ext .ball{width:24px;height:24px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#9be59b,#22a046 60%,#0c5a26);box-shadow:0 0 12px rgba(34,160,70,.55)}
-.ext .tx{font-family:'Cinzel',Georgia,serif;font-weight:700;font-size:14px;color:var(--ink);text-shadow:0 0 4px var(--bg),0 0 8px var(--bg)}
+.ext .tx{font-family:'Cinzel',Georgia,serif;font-weight:700;font-size:15px;line-height:1.15;color:var(--ink);text-shadow:0 0 4px var(--bg),0 0 8px var(--bg)}
+.ext .tx small{display:block;font-family:'DM Sans',system-ui,sans-serif;font-weight:600;font-size:11px;color:var(--muted)}
+.ext .ball{flex:none}
+.ext.rev{flex-direction:row-reverse;text-align:right}
 .plabel{pointer-events:none;background:var(--surface);color:var(--ink);border:1px solid var(--gold);border-radius:8px;padding:4px 8px;font-size:11.5px;line-height:1.3;max-width:190px;box-shadow:var(--shadow)}
 .plabel b{color:var(--accent);font-size:12px}.plabel span{color:var(--muted)}
 #map.lz .hub .tx,#map.lz .zbip{display:none}
@@ -146,7 +156,7 @@ thead th{position:sticky;top:0;background:var(--surface2);font-size:12px;letter-
 tbody th{font-weight:600}
 td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
 .notes{color:var(--muted);font-size:13px;margin:10px 2px 0;max-width:1100px}
-@media (max-width:980px){.hero .wrap{grid-template-columns:1fr}.map-wrap{grid-template-columns:1fr;height:auto;min-height:0}#map{height:66vh}aside.panel{order:2}.map-wrap:fullscreen #map,.map-wrap.pseudo-fs #map{height:78vh}}
+@media (max-width:980px){.hero .wrap{grid-template-columns:1fr}#map{height:66vh;min-height:380px}}
 @media (max-width:600px){.tabs a span{display:none}.ext .tx{font-size:11px}.ext .ball{width:16px;height:16px}.hub .dot{width:20px;height:20px;font-size:11px}.page-bar .crumbs{display:none}}
 </style>
 <meta name="theme-color" content="#022c22"><!-- bird-chrome:head --><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="assets/MTIT-logo-192.png"><link rel="icon" type="image/png" href="assets/MTIT-logo-192.png"><link rel="stylesheet" href="assets/site-chrome.css"><script defer src="assets/site-chrome.js"></script><!-- /bird-chrome:head --></head>
@@ -180,9 +190,9 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
     <div><div class="eyebrow">3D territorial map</div><h2 id="map-h">Provincial roles and trade corridors</h2></div>
     <div class="sec-tools"><button class="btn ghost" type="button" id="mapFs" aria-pressed="false">⛶ Full screen</button></div>
   </div>
-  <div class="map-wrap fs-target" id="mapWrap">
+  <div class="map-wrap" id="mapWrap">
+    <div id="map" class="fs-target" role="region" aria-label="3D map of BARMM"><div id="mapmsg">Loading map…</div><div class="mode-note" id="modenote" aria-live="polite"></div><button class="btn fs-exit" type="button" id="mapFsExit">✕ Exit full screen</button></div>
     <aside class="panel" aria-label="Provincial roles and map layers">
-      <button class="btn fs-exit" type="button" id="mapFsExit">✕ Exit full screen</button>
       <div class="ieds">The <strong>IEDS</strong> rejects a one-size-fits-all approach. It aligns infrastructure and value chains with each province's endowments, countering the <em>“success to the successful”</em> mainland bias.</div>
       <div id="cards"></div>
       <details class="layers" open>
@@ -214,10 +224,9 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
           </fieldset>
         </div>
       </details>
-      <button class="btn ghost" id="reset" type="button">↺ Reset view</button>
-      <p class="hint">Boundaries: PSA PSGC 3Q 2026 (five provinces and the Special Geographic Area; Sulu and Isabela City are outside BARMM). Corridor lines are schematic. Zoom in and click a city or municipality to inspect it.</p>
+      <div class="panel-foot"><button class="btn ghost" id="reset" type="button">↺ Reset view</button>
+      <p class="hint">Boundaries: PSA PSGC 3Q 2026 (five provinces and the Special Geographic Area; Sulu and Isabela City are outside BARMM). Corridor lines are schematic. Zoom in and click a city or municipality to inspect it.</p></div>
     </aside>
-    <div id="map" role="region" aria-label="3D map of BARMM"><div id="mapmsg">Loading map…</div><div class="mode-note" id="modenote" aria-live="polite"></div></div>
   </div>
 </div></section>
 
@@ -290,8 +299,8 @@ const FS = (() => {
   const bind = (btnId, elId) => { const b = doc.getElementById(btnId); b.dataset.fsFor = elId; b.onclick = () => toggle(doc.getElementById(elId)); };
   return {bind, toggle, active: () => !!(cur() || doc.querySelector('.pseudo-fs')), onChange: f => hooks.push(f)};
 })();
-FS.bind('mapFs', 'mapWrap'); FS.bind('raceFs', 'race-sec');
-document.getElementById('mapFsExit').onclick = () => FS.toggle(document.getElementById('mapWrap'));
+FS.bind('mapFs', 'map'); FS.bind('raceFs', 'race-sec');
+document.getElementById('mapFsExit').onclick = () => FS.toggle(document.getElementById('map'));
 
 /* ================= TARGETS RACE ================= */
 const Race = (() => {
@@ -392,7 +401,7 @@ const Race = (() => {
     focus(base) {
       const r = R.rows.find(x => x.base === base); if (!r) return;
       if (!active.has(r.cluster)) { clusters.forEach(c => active.add(c)); box.querySelectorAll('.cl').forEach(e => e.setAttribute('aria-pressed', 'true')); }
-      if (FS.active()) FS.toggle(document.getElementById('mapWrap'));
+      if (FS.active()) FS.toggle(document.getElementById('map'));
       topN = 'all'; document.getElementById('topn').value = 'all'; setPlaying(false); if (t === 0) t = 6; setHL(base); render(true);
       setTimeout(() => { const el = [...document.querySelectorAll('#race g.bar')].find(e => e.dataset.base === base);
         (el || document.getElementById('race-sec')).scrollIntoView({behavior: reduceMotion ? 'auto' : 'smooth', block: 'center'}); }, 60);
@@ -405,6 +414,7 @@ const Race = (() => {
   const msg = document.getElementById('mapmsg');
   if (!window.maplibregl) { msg.textContent = 'The map library could not load. Check your internet connection and reload.'; return; }
   if (!maplibregl.supported || (typeof maplibregl.supported === 'function' && !maplibregl.supported())) { /* v4 has no supported(); WebGL failure is caught below */ }
+  const $ = id => document.getElementById(id);
   const LINKS = DATA.links, SH = DATA.shifts;
   const V = {conn: {prov: DATA.provC, muni: DATA.muniC}, geo: {prov: DATA.prov, muni: DATA.muni}};
   let mode = 'conn', P = V[mode].prov, metric = 'role', colorBy = 'role';
@@ -428,17 +438,18 @@ const Race = (() => {
     const conn = mode === 'conn', lam = ll(mkOf('Port of Lamitan')), bong = ll(mkOf('Bongao'));
     const sandakan = conn ? add(bong, [-0.7, 0.45]) : [118.1172, 5.8394];
     const zam = conn ? add([122.0790, 6.9214], SH['City of Lamitan']) : [122.0790, 6.9214];
-    const LBL = Object.fromEntries(Object.entries(LBL0).map(([k, v]) => [k, !conn ? (k === 'Maguindanao del Norte' ? [122.7, 8.6] : v) :
+    const LBL = Object.fromEntries(Object.entries(LBL0).map(([k, v]) => [k, !conn ? (k === 'Maguindanao del Norte' ? [123.1, 8.8] : v) :
       k === 'Basilan' ? add(v, [SH['City of Lamitan'][0], SH['City of Lamitan'][1] - 0.15]) : k === 'Tawi-Tawi' ? add(v, [SH['Bongao'][0], SH['Bongao'][1] - 0.2]) : v]));
+    const gccNode = along(pol, dubai, conn ? 121.6 : 119.9);
     const corr = {type: 'FeatureCollection', features: [
       {type: 'Feature', properties: {k: 'bimp'}, geometry: {type: 'LineString', coordinates: conn ? [pol, lam, bong, sandakan] : [pol, [123.2, 6.95], lam, [121.0, 5.9], bong, sandakan]}},
-      {type: 'Feature', properties: {k: 'gcc'}, geometry: {type: 'LineString', coordinates: [pol, dubai]}},
+      {type: 'Feature', properties: {k: 'gcc'}, geometry: {type: 'LineString', coordinates: [pol, gccNode]}},
       {type: 'Feature', properties: {k: 'zbip'}, geometry: {type: 'LineString', coordinates: [zam, lam]}}]};
     const lead = {type: 'FeatureCollection', features: P.features.filter(f => LBL[f.properties.name]).map(f => ({type: 'Feature', properties: {}, geometry: {type: 'LineString', coordinates: [LBL[f.properties.name], ll(f.properties)]}}))};
     const leadDot = {type: 'FeatureCollection', features: lead.features.map(f => ({type: 'Feature', properties: {}, geometry: {type: 'Point', coordinates: f.geometry.coordinates[1]}}))};
     let b = [180, 90, -180, -90]; const ext = c => { b = [Math.min(b[0], c[0]), Math.min(b[1], c[1]), Math.max(b[2], c[0]), Math.max(b[3], c[1])]; };
     P.features.forEach(f => { const [[a, c], [d, e]] = bboxOf(f); ext([a, c]); ext([d, e]); }); Object.values(LBL).forEach(ext); ext(sandakan);
-    return {lam, bong, sandakan, zam, LBL, corr, lead, leadDot, gcc: along(pol, dubai, conn ? 121.3 : 120.6), bounds: [[b[0] - 0.1, b[1] - 0.1], [b[2] + 0.35, b[3] + 0.1]]};
+    return {lam, bong, sandakan, zam, LBL, corr, lead, leadDot, gcc: gccNode, bounds: [[b[0] - 0.1, b[1] - 0.1], [b[2] + 0.35, b[3] + 0.1]]};
   }
   let G = geom();
   // theme-dependent paint values
@@ -496,7 +507,7 @@ const Race = (() => {
   // full-screen button inside the map's control stack (mirrors the section button)
   map.addControl({onAdd() { const d = document.createElement('div'); d.className = 'maplibregl-ctrl maplibregl-ctrl-group';
       const b = document.createElement('button'); b.type = 'button'; b.className = 'maplibregl-ctrl-fullscreen'; b.title = 'Toggle full screen'; b.setAttribute('aria-label', 'Toggle full screen');
-      b.innerHTML = '<span class="maplibregl-ctrl-icon" aria-hidden="true"></span>'; FS.onChange(() => b.className = FS.active() ? 'maplibregl-ctrl-shrink' : 'maplibregl-ctrl-fullscreen'); b.onclick = () => FS.toggle(document.getElementById('mapWrap')); d.appendChild(b); return d; }, onRemove() {}}, 'top-right');
+      b.innerHTML = '<span class="maplibregl-ctrl-icon" aria-hidden="true"></span>'; FS.onChange(() => b.className = FS.active() ? 'maplibregl-ctrl-shrink' : 'maplibregl-ctrl-fullscreen'); b.onclick = () => FS.toggle(document.getElementById('map')); d.appendChild(b); return d; }, onRemove() {}}, 'top-right');
   const scale = new maplibregl.ScaleControl({unit: 'metric'});
   map.addControl(new maplibregl.AttributionControl({compact: true, customAttribution: 'Boundaries: PSA PSGC 3Q 2026 (faeldon/philippines-json-maps)'}));
   map.on('error', e => console.warn('map', e && e.error && e.error.message));
@@ -531,7 +542,7 @@ const Race = (() => {
   P.features.forEach(f => { const p = f.properties, b = document.createElement('button');
     b.className = 'card'; b.type = 'button'; b.dataset.code = f.id; b.style.setProperty('--c', p.color); b.setAttribute('aria-pressed', 'false');
     b.innerHTML = `<div class="nm">${esc(p.name)}</div><div class="role">${esc(p.role)}</div><div class="anc">${esc(p.anchor)}</div>`;
-    b.onclick = () => flyTo(f.id); cards.appendChild(b); });
+    b.onclick = () => { const r = $('map').getBoundingClientRect(); if (r.top < 0 || r.bottom > innerHeight) $('map').scrollIntoView({behavior: reduceMotion ? 'auto' : 'smooth', block: 'center'}); flyTo(f.id); }; cards.appendChild(b); });
   map.on('click', e => {
     const provL = map.getLayoutProperty('prov-ext', 'visibility') === 'none' ? 'prov-fill' : 'prov-ext';
     const lay = map.getZoom() >= 8 && map.getLayoutProperty('muni-fill', 'visibility') !== 'none' ? ['muni-fill', provL] : [provL, 'muni-fill'];
@@ -552,8 +563,10 @@ const Race = (() => {
     el.onclick = ev => { ev.stopPropagation(); open(); }; el.onkeydown = ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); open(); } };
     return {p, m: mk(el, ll(p))};
   });
-  const extEl = txt => { const el = document.createElement('div'); el.className = 'ext'; el.innerHTML = `<span class="ball"></span><span class="tx">${txt}</span>`; return el; };
-  const sab = mk(extEl('BIMP-EAGA · Sabah'), G.sandakan), gcc = mk(extEl('UAE &amp; GCC halal corridor →'), G.gcc);
+  const extEl = (txt, sub) => { const el = document.createElement('div'); el.className = 'ext'; el.innerHTML = `<span class="ball"></span><span class="tx">${txt}${sub ? `<small>${sub}</small>` : ''}</span>`; return el; };
+  // label sits on the far side of the ball, away from the corridor line that arrives from the east
+  const extMk = (el, xy) => { el.classList.add('rev'); return new maplibregl.Marker({element: el, anchor: 'right', offset: [12, 0]}).setLngLat(xy).addTo(map); };
+  const sab = extMk(extEl('BIMP-EAGA', 'Sabah, Malaysia'), G.sandakan), gcc = extMk(extEl('UAE &amp; GCC', 'Halal export corridor'), G.gcc);
   const zl = document.createElement('div'); zl.className = 'plabel zbip'; zl.innerHTML = '<b>ZBIP</b> Zamboanga–Basilan interconnection (schematic)';
   const zbPos = () => [(G.zam[0] + G.lam[0]) / 2 + 0.25, (G.zam[1] + G.lam[1]) / 2];
   const zbm = mk(zl, zbPos(), 'left'), corrMarkers = [sab, gcc, zbm];
@@ -561,7 +574,6 @@ const Race = (() => {
     el.innerHTML = `<b>${esc(p.name)}</b><br>${esc(p.role)}<br><span>${esc(p.anchor)}</span>`;
     return {name: p.name, m: mk(el, G.LBL[p.name] || ll(p))}; });
   const vis = (id, on) => map.setLayoutProperty(id, 'visibility', on ? 'visible' : 'none');
-  const $ = id => document.getElementById(id);
 
   function applyRefs() {
     const geo = mode === 'geo', op = +$('O-op').value / 100, base = $('base').value;
@@ -619,7 +631,7 @@ const Race = (() => {
   const showLabels = on => { labels.forEach(l => l.m.getElement().style.display = on ? '' : 'none'); ['lead', 'lead-dot'].forEach(l => vis(l, on)); };
   $('L-labels').onchange = e => showLabels(e.target.checked);
   $('reset').onclick = () => { popup.remove(); select(null); home(); };
-  FS.onChange(() => setTimeout(() => { map.resize(); }, 150));
+  FS.onChange(() => setTimeout(() => { map.resize(); home(); }, 200));
 
   let ready = false, dashTimer = null, onScreen = true;
   new IntersectionObserver(es => es.forEach(e => onScreen = e.isIntersecting)).observe($('map'));
