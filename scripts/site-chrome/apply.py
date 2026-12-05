@@ -27,6 +27,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2] / "public"
 HOME = "https://bird-boi.mtit-barmm.com/"            # the roadmap (public/roadmap.html) is the home page
 PLATFORM = "https://bird-boi.mtit-barmm.com/platform"  # the BIRD Strategic Planning Platform (React SPA)
+SITE = "https://bird-boi.mtit-barmm.com/"               # canonical origin for every public page
+GA_ID = "G-2CNG7D15Q7"                                  # site analytics (see privacy-policy.html, cookie-policy.html)
 
 # ── Information architecture (single source of truth) ────────────────────────
 PRIMARY = [  # desktop inline links (≥1100px)
@@ -52,6 +54,7 @@ NAV = [
     ]),
     ("Strategy", [
         ("Investment roadmap", "roadmap.html", None),
+        ("Interactive strategy map", "bangsamoro-investment-roadmap.html", "Explore the roadmap visually"),
         ("Strategy formulation", "options.html", None),
         ("One-year action plan 2026", "action-plan.html", None),
         ("Strategy map", "https://bird-boi.mtit-barmm.com/mel-dashboard", None),
@@ -143,12 +146,14 @@ def menu(pre: str, page: str, label: str = "Menu", icon: str = ICON_MENU) -> str
     return (f'<details class="bc-menu"><summary aria-label="Open site menu" aria-expanded="false">{icon}'
             f'<span>{label}</span></summary><nav class="bc-panel" aria-label="Site menu">{"".join(groups)}</nav></details>')
 
-def bar(pre: str, page: str) -> str:
+def bar(pre: str, page: str, skip: bool = False) -> str:
     prim = "".join(f'<a href="{url(h, pre)}"{cur(h, page)}>{html.escape(t)}</a>' for t, h in PRIMARY)
-    return ("<!-- bird-chrome:bar -->"
+    skip_link = '<a class="bc-scope bc-skip" href="#bc-main">Skip to main content</a>' if skip else ""
+    target = '<span id="bc-main" tabindex="-1"></span>' if skip else ""
+    return ("<!-- bird-chrome:bar -->" + skip_link +
             f'<header class="bc-scope bc-bar" role="banner"><div class="bc-in">{brand(pre)}'
             f'<nav class="bc-primary" aria-label="Main">{prim}</nav>'
-            f'<a class="bc-cta" href="{PLATFORM}">Open the Platform</a>{menu(pre, page)}</div></header>'
+            f'<a class="bc-cta" href="{PLATFORM}">Open the Platform</a>{menu(pre, page)}</div></header>' + target +
             "<!-- /bird-chrome:bar -->")
 
 def embedded(pre: str, page: str) -> str:
@@ -169,7 +174,7 @@ def subnav(links: list[tuple[str, str]]) -> str:
 def footer(pre: str, page: str, notes: list[str]) -> str:
     cols = []
     picks = [("Platform", NAV[0][1] + [NAV[4][1][0], NAV[4][1][3]]), ("The Report", NAV[1][1]),
-             ("Strategy", NAV[2][1][:6]), ("Provinces", NAV[3][1][:7])]
+             ("Strategy", NAV[2][1]), ("Provinces", NAV[3][1])]
     for title, items in picks:
         lis = "".join(f'<li><a href="{url(h, pre)}"{cur(h, page)}{link_attrs(h)}>{html.escape(t)}</a></li>'
                       for t, h, _ in items)
@@ -187,8 +192,14 @@ def footer(pre: str, page: str, notes: list[str]) -> str:
             f'<div class="bc-flegal">{legal}</div></div></div></footer>'
             "<!-- /bird-chrome:footer -->")
 
-def head_tags(pre: str, s: str) -> str:
+def head_tags(pre: str, s: str, page: str = "") -> str:
     tags = []
+    if page and not re.search(r'<link[^>]+rel="canonical"', s):
+        tags.append(f'<link rel="canonical" href="{SITE}{page}">')
+    if GA_ID not in s:
+        tags.append(f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>'
+                    "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}"
+                    f"gtag('js',new Date());gtag('config','{GA_ID}');</script>")
     if not re.search(r'<link[^>]+rel="manifest"', s):
         tags.append(f'<link rel="manifest" href="{pre}manifest.json">')
     if not re.search(r'<link[^>]+rel="apple-touch-icon"', s):
@@ -288,7 +299,7 @@ def apply(path: Path) -> str:
     s = re.sub(r'<meta name="theme-color" content="[^"]*"\s*/?>', '<meta name="theme-color" content="#022c22">', s)
     if 'name="theme-color"' not in s:
         s = s.replace("</head>", '<meta name="theme-color" content="#022c22"></head>', 1)
-    s = s.replace("</head>", head_tags(pre, s) + "</head>", 1)
+    s = s.replace("</head>", head_tags(pre, s, page) + "</head>", 1)
     if mode == "head":
         return s
 
@@ -298,7 +309,8 @@ def apply(path: Path) -> str:
         s, ids, found = remove_site_nav(s, page)
         legacy += ids
         anchors = anchors or found
-        top = bar(pre, page)
+        has_skip = bool(re.search(r'<a\b[^>]*class="[^"]*skip[^"]*"', s) or re.search(r'<a\b[^>]*href="#[^"]*"[^>]*>\s*Skip to', s))
+        top = bar(pre, page, skip=not has_skip)
         if len(anchors) >= 3 and "section-nav" not in s:
             top += subnav(anchors)
         s = after_body_open(s, top)
