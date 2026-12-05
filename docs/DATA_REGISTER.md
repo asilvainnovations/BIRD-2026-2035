@@ -22,9 +22,9 @@ When a value has two legitimate readings (different period or territory), quote 
 | GRDP growth | 6.6% (2022); 4.3% (2023); 2.7% (2024, Apr 2025 release; ~3.4% in the 2026 five-province restatement); **5.0% (2025)** | PSA | Always label 2024 with its release basis. |
 | GRDP 2035 target | **₱550B or more** | Report Ch 3 | ~7.5% a year from the five-province base (Table 7.6). |
 | GRDP milestones | **₱331B (2028 gate), ₱383B (2030 checkpoint)** | Report Ch 4 Table 4-2, Ch 5; Table 7.6 | Constant 7.51% path from ₱266.59B (2025). Supersedes ₱385B / ₱440B (old 2024 base) and ₱400B. |
-| Poverty incidence, families | **23.5% (full-year 2023)**; 34.8% (first semester 2023); 28.0% (2021); 52.9% (2018) | PSA 2023 Full-Year Official Poverty Statistics (15 Aug 2024) | "34.8%" must always say *first semester 2023*. Do **not** pair 34.8% (1H 2023) with a 2018 full-year figure as a trend. |
+| Poverty incidence, families | **12.8% (full-year 2025)**; 23.5% (full-year 2023, as published Aug 2024; PSA's 2025 release compares against 26.0% for 2023); 34.8% (first semester 2023); 28.0% (2021); 52.9% (2018) | PSA 2025 Full-Year Official Poverty Statistics (Aug 2026); PSA 2023 Full-Year Official Poverty Statistics (15 Aug 2024) | "34.8%" must always say *first semester 2023*. Do **not** pair 34.8% (1H 2023) with a 2018 full-year figure as a trend. |
 | Poverty incidence, population | 32.4% (2023) | PSA | |
-| Poverty target | **below 20% by 2035** | Report Ch 3 | Table 7.6 flags recalibration on the full-year basis. |
+| Poverty target | **below 20% by 2035** — already met in 2025 (12.8%) | Report Ch 3 | Table 7.6 flags recalibration; the 2025 result makes it urgent. |
 | Basic literacy | **81.0% (2024), lowest region** (national 90.0%) | PSA 2024 FLEMMS | |
 | Functional literacy | **64.7% (2024)** (national 70.8%) | PSA 2024 FLEMMS; PSA-RSSO reports | **Correction:** "59.3%, lowest in the country" is **Region IX**, not BARMM. Tawi-Tawi's functional literacy is 33.2%. |
 | Population | **About 4.54 million (2024, excluding Sulu)**; 3.43% a year growth (2020–2024) | MTIT (2026a) | 5.69M includes Sulu: do not use. |
@@ -51,7 +51,7 @@ When a value has two legitimate readings (different period or territory), quote 
 | Indicative public catalytic envelope | **₱120–160B** (planning parameter, not an appropriation) | Ch 3, Ch 6 |
 | Total investment requirement | **₱0.99–1.13 trillion** = ICOR 3.5–4.0 × ₱283.4B gap (₱266.59B → ₱550B, constant 2018 prices) | Ch 3, Ch 7 C.3, Table 7.6 | Supersedes ₱1.55–1.77T, which implied a ₱443B output gain. |
 | Leverage of public capital | **about 6–9×** (₱0.99–1.13T ÷ ₱120–160B) | Ch 7 C.3 | Supersedes 11–14×. |
-| Poverty milestones | <25% by 2030 (already met on the full-year basis; recalibrate), **<20% by 2035** | Ch 4, Ch 5, Table 7.6 | |
+| Poverty milestones | <25% by 2030 and **<20% by 2035** — both met in 2025 (12.8%); recalibrate | Ch 4, Ch 5, Table 7.6 | |
 | Phase 1 | **2026–2028** · Foundations and enabling conditions · ₱35–45B | Ch 3, Ch 6 |
 | Phase 2 | **2029–2031** · Value addition and market formation · ₱50–65B | Ch 3, Ch 6 |
 | Phase 3 | **2032–2035** · Consolidation and global integration · ₱35–50B | Ch 3, Ch 6 |
