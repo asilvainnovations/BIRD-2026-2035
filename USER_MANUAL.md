@@ -199,8 +199,8 @@ Displays active Causal Loops (R1, R2, B1, B2…) from the Systems Thinking layer
 **Panel E — Phase Progress Tracker**
 Timeline view of all 3 BIRD implementation phases:
 - Phase 1: Foundation Building (2026–2028), ₱35–45B
-- Phase 2: Acceleration (2029–2032), ₱50–65B
-- Phase 3: Consolidation & Global Integration (2033–2035), ₱35–50B
+- Phase 2: Acceleration (2029–2031), ₱50–65B
+- Phase 3: Consolidation & Global Integration (2032–2035), ₱35–50B
 
 ---
 

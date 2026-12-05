@@ -92,7 +92,7 @@
       "name": "Strategy Map",
       "short_name": "Strategy",
       "description": "Balanced Scorecard strategy map with causal linkages across 4 perspectives",
-      "url": "/strategy-map.html",
+      "url": "/mel-dashboard",
       "icons": [
         {
           "src": "/assets/MTIT-logo-192.png",

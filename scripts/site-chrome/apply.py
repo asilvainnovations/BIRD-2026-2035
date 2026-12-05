@@ -54,7 +54,7 @@ NAV = [
         ("Investment roadmap", "roadmap.html", None),
         ("Strategy formulation", "options.html", None),
         ("One-year action plan 2026", "action-plan.html", None),
-        ("Strategy map", "strategy-map.html", None),
+        ("Strategy map", "https://bird-boi.mtit-barmm.com/mel-dashboard", None),
         ("MEL dashboard", "dashboard.html", None),
         ("KPIs and metrics", "kpi.html", None),
         ("BEIE ecosystem framework", "ieb.html", None),
@@ -99,7 +99,7 @@ for _n in ["Chapter1", "Chapter2", "Chapter3", "Chapter4", "Chapter5", "Chapter6
 MODES["report/integrated-report-updated.html"] = "head"   # now a redirect to integrated-report.html
 
 # Pages whose first <nav> is page furniture, not the site nav — never removed.
-KEEP_NAV = {"strategy-map.html", "user-manual.html"}
+KEEP_NAV = {"user-manual.html"}
 
 ICON_MENU = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">'
              '<path d="M4 6h16M4 12h16M4 18h16"/></svg>')

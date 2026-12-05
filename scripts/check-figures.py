@@ -8,7 +8,7 @@ historical (e.g. "earlier drafts", "superseded", "before Sulu's exclusion").
 Usage: python3 scripts/check-figures.py        (exit 1 on any finding)
 """
 from __future__ import annotations
-import re, sys
+import html, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -17,8 +17,12 @@ FILES = (
     + [p for p in (ROOT / "public" / "report").glob("*.html")]
     + [p for p in (ROOT / "src").rglob("*.ts*")]
     + [p for p in (ROOT / "supabase" / "functions").rglob("index.ts")]
+    + [p for p in (ROOT / "src").rglob("*.js*")]
+    + [ROOT / "public" / "manifest.json", ROOT / "public" / "assets" / "site-chrome.js"]
+    + [p for p in ROOT.glob("*.md")]
+    + [p for p in (ROOT / "docs").glob("*.md") if p.name != "DATA_REGISTER.md"]  # the register records old values on purpose
 )
-SKIP = {"integrated-report.html"}  # generated from the parts; checked through them
+SKIP = {"integrated-report.html", "corpus.json"}  # generated from the parts; checked through them
 
 # (label, pattern, words that make a nearby match acceptable)
 HISTORICAL = r"earlier draft|superseded|supersedes|before Sulu|pre-exclusion|included Sulu|predates|first[- ]semester|1H 2023|Region IX|not \"Q1|never quote|do not use|values in circulation|Values in circulation"
@@ -54,6 +58,11 @@ def text_of(path: Path) -> str:
     if path.suffix == ".html":
         s = re.sub(r"<style\b.*?</style>", " ", s, flags=re.S)
         s = re.sub(r"<[^>]+>", " ", s)
+        # Decode entities (&ndash; &#8369; &nbsp; …) so a figure written as
+        # "2029&ndash;2032" is checked exactly like "2029–2032".
+        s = html.unescape(s)
+    # One space for every non-breaking / thin / narrow space.
+    s = re.sub(r"[\u00a0\u2009\u202f\u2007]", " ", s)
     return s
 
 def main() -> int:
