@@ -258,7 +258,8 @@ color:rgba(209,250,229,.8); font-size:.85rem; line-height:1.6; margin-bottom:.9r
 .resource-card p strong {
 color:var(--light-green); font-size:.75rem; letter-spacing:.04em; text-transform:uppercase; display:block; margin-bottom:.2rem;
 }
-.card-actions { margin-top:auto; padding-top:.5rem; }
+.resource-grid.two { grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr)); }
+.card-actions { margin-top:auto; padding-top:.5rem; display:flex; flex-wrap:wrap; gap:.5rem; }
 .cta-btn {
 background: transparent; border: 1px solid var(--gold-border);
 color: var(--light-green); padding: 0.65rem 1.4rem; border-radius: 0.5rem;
@@ -272,29 +273,6 @@ background: var(--gold-grad); color: var(--dark-green);
 border-color: var(--gold); font-weight: 700;
 }
 .cta-btn.primary:hover { box-shadow: 0 4px 15px rgba(201,168,76,0.4); }
-
-/* Flourish containers */
-.flourish-wrap {
-background:rgba(6,24,16,.9);
-border-radius:1rem;
-padding:1.5rem;
-border:1px solid var(--gold-border);
-margin:1.5rem 0;
-position:relative;
-overflow:hidden;
-}
-.flourish-wrap::before {
-content:''; position:absolute; top:0; left:0; right:0; height:3px; background:var(--gold-grad);
-}
-.flourish-wrap h3 {
-font-family:'Cinzel',serif; color:var(--gold); font-size:1rem; font-weight:700; margin-bottom:.5rem;
-}
-.flourish-wrap > p {
-color:rgba(209,250,229,.75); font-size:.85rem; line-height:1.6; margin-bottom:1rem;
-}
-.flourish-embed {
-width:100%; min-height:600px; border:none; display:block;
-}
 
 /* Footer */
 .site-footer {
@@ -385,7 +363,7 @@ img.mtit-seal.mtit-seal--sm{width:44px;height:44px}
 <p class="hero-lead">Everything behind BIRD 2026–2035 in one place: provincial outlooks, strategy frameworks, digital tools and stakeholder resources.</p>
 <div class="stats-grid">
 <div class="stat-item"><div class="stat-num">6</div><div class="stat-label">Provincial Outlooks</div></div>
-<div class="stat-item"><div class="stat-num">15+</div><div class="stat-label">Strategic Resources</div></div>
+<div class="stat-item"><div class="stat-num">20+</div><div class="stat-label">Strategic Resources</div></div>
 <div class="stat-item"><div class="stat-num">6</div><div class="stat-label">Video Guides</div></div>
 <div class="stat-item"><div class="stat-num">10</div><div class="stat-label">Years Vision</div></div>
 </div>
@@ -402,37 +380,37 @@ img.mtit-seal.mtit-seal--sm{width:44px;height:44px}
 <h3>Lanao del Sur</h3>
 <p><strong>Post-Conflict Recovery & Growth Leader</strong></p>
 <p>GDP Growth 2023: 5.02% | BARMM GDP Share: 25.8% | Population: 1.2M | Key Sector: Services</p>
-<div class="card-actions"><a href="https://asilvainnovations.github.io/BIRD-2026-2035/public/lanao-delsur-outlook.html" class="cta-btn">Read the outlook</a></div>
+<div class="card-actions"><a href="lanao-delsur-outlook.html" class="cta-btn">Read the outlook</a></div>
 </div>
 <div class="resource-card">
 <h3>Maguindanao del Norte</h3>
 <p><strong>BARMM Administrative & Economic Center</strong></p>
 <p>GDP Growth 2024: 4.1% | BARMM GDP Share: 28% | Population: 1.2M+ | Key Sector: Halal Industry</p>
-<div class="card-actions"><a href="https://asilvainnovations.github.io/BIRD-2026-2035/public/maguindanao-delnorte-outlook.html" class="cta-btn">Read the outlook</a></div>
+<div class="card-actions"><a href="maguindanao-delnorte-outlook.html" class="cta-btn">Read the outlook</a></div>
 </div>
 <div class="resource-card">
 <h3>Maguindanao del Sur</h3>
 <p><strong>Agricultural Heartland & Rice Producer</strong></p>
 <p>Municipalities: 24 | Population: 800K+ | Poverty Incidence: 53.0% | Key Sector: Agriculture</p>
-<div class="card-actions"><a href="https://asilvainnovations.github.io/BIRD-2026-2035/public/maguindanao-delsur-outlook.html" class="cta-btn">Read the outlook</a></div>
+<div class="card-actions"><a href="maguindanao-delsur-outlook.html" class="cta-btn">Read the outlook</a></div>
 </div>
 <div class="resource-card">
 <h3>Special Geographic Area</h3>
 <p><strong>8 New Municipalities & Cross-Provincial Hub</strong></p>
 <p>Barangays: 63 | New Municipalities: 8 | Governance: BARMM Direct | Key Sector: Agro-Industrial</p>
-<div class="card-actions"><a href="https://asilvainnovations.github.io/BIRD-2026-2035/public/sga-outlook.html" class="cta-btn">Read the outlook</a></div>
+<div class="card-actions"><a href="sga-outlook.html" class="cta-btn">Read the outlook</a></div>
 </div>
 <div class="resource-card">
 <h3>Tawi-Tawi</h3>
 <p><strong>Seaweed Capital & BIMP-EAGA Gateway</strong></p>
 <p>National Seaweed Share: 40% | Population: 439K | Islands: 390 | Key Sector: Marine/Aquaculture</p>
-<div class="card-actions"><a href="https://asilvainnovations.github.io/BIRD-2026-2035/public/tawi-tawi-outlook.html" class="cta-btn">Read the outlook</a></div>
+<div class="card-actions"><a href="tawi-tawi-outlook.html" class="cta-btn">Read the outlook</a></div>
 </div>
 <div class="resource-card">
 <h3>Basilan</h3>
 <p><strong>Peace Dividend & Rubber Industry</strong></p>
 <p>Poverty Reduction: 55.9%→29.8% | Key Infrastructure: ZBIP ₱6.67B | Milestone: ASG-Free 2024 | Key Sector: Rubber/Coconut</p>
-<div class="card-actions"><a href="https://asilvainnovations.github.io/BIRD-2026-2035/public/basilan-outlook.html" class="cta-btn">Read the outlook</a></div>
+<div class="card-actions"><a href="basilan-outlook.html" class="cta-btn">Read the outlook</a></div>
 </div>
 </div>
 </section>
@@ -440,23 +418,33 @@ img.mtit-seal.mtit-seal--sm{width:44px;height:44px}
 <!-- Data Viz -->
 <section class="content-section" id="data-viz">
 <div class="section-header">
-<h2>Data Visualizations & Analytics</h2>
-<p>Interactive data visualizations showcasing the Bangsamoro Investment Roadmap's 10-year trajectory and stakeholder ecosystem networks.</p>
+<h2>Maps, charts and data</h2>
+<p>See where BARMM is going and who makes it happen. Explore the 3D territorial map, follow 44 indicators race toward their 2035 targets, trace the actors network, or present the roadmap with the slide deck. Each tool comes with its data, so you can reuse it.</p>
 </div>
-<div class="flourish-wrap">
-<h3>10-Year Roadmap Simulation</h3>
-<p>Dynamic bar chart race visualization showing the evolution of key economic indicators and investment priorities across BARMM provinces from 2026 to 2035.</p>
-<div class="flourish-embed flourish-bar-chart-race" data-src="visualisation/8201382">
-<script src="https://public.flourish.studio/resources/embed.js"></script>
-<noscript><img src="https://public.flourish.studio/visualisation/8201382/thumbnail" width="100%" alt="bar-chart-race visualization" /></noscript>
+<div class="resource-grid two">
+<div class="resource-card">
+<h3>Strategic territorial orchestration</h3>
+<p><strong>Interactive 3D map · 6 provinces, 108 cities and municipalities</strong></p>
+<p>See each province's role in the roadmap, the BIMP-EAGA and UAE &amp; GCC trade corridors, and key sites such as Polloc Freeport. Switch between a connected view and true geography, and add layers like satellite imagery and night-time lights.</p>
+<div class="card-actions"><a href="bird-territorial-orchestration.html#map-sec" class="cta-btn primary">Open the 3D map</a><a href="assets/barmm_3d_map.csv" class="cta-btn" download>Download map data (CSV)</a></div>
 </div>
+<div class="resource-card">
+<h3>BIRD targets race 2024–2035</h3>
+<p><strong>Animated bar chart race · 44 indicators</strong></p>
+<p>Watch how far each indicator moves from its baseline toward its 2035 target, year by year. Filter by cluster, switch to a table, and see each indicator's lead actor and source. PSA actuals are used for GRDP, poverty and literacy.</p>
+<div class="card-actions"><a href="bird-territorial-orchestration.html#race-sec" class="cta-btn primary">Play the targets race</a><a href="assets/bird_targets_race.csv" class="cta-btn" download>Download race data (CSV)</a></div>
 </div>
-<div class="flourish-wrap">
-<h3>BARMM Actors and Value Network</h3>
-<p>Interactive network visualization mapping the relationships between key stakeholders, institutions, and value chains in the Bangsamoro investment ecosystem.</p>
-<div class="flourish-embed flourish-network" data-src="visualisation/10095720">
-<script src="https://public.flourish.studio/resources/embed.js"></script>
-<noscript><img src="https://public.flourish.studio/visualisation/10095720/thumbnail" width="100%" alt="network visualization" /></noscript>
+<div class="resource-card">
+<h3>Actors and value network</h3>
+<p><strong>34 actors · one ecosystem</strong></p>
+<p>Find out who shapes investment in BARMM, from the Bangsamoro Parliament and ministries to clan leaders, investors and cooperatives, and how each one helps or blocks the roadmap.</p>
+<div class="card-actions"><a href="actors-value-network.html" class="cta-btn primary">Explore the network</a></div>
+</div>
+<div class="resource-card">
+<h3>Presentation slides</h3>
+<p><strong>19-slide deck · The Emerging Bangsamoro</strong></p>
+<p>Present the roadmap in one sitting: where BARMM stands, the BEIE ecosystem, the scored SWOT, the five leverage points, the 2035 targets and the three phases. Use the arrow keys to move between slides.</p>
+<div class="card-actions"><a href="slides.html" class="cta-btn primary">View the slides</a></div>
 </div>
 </div>
 </section>
@@ -554,12 +542,12 @@ Watch Video</a></div>
 <div class="resource-card">
 <h3>BEIE Framework for Grade Six Pupils</h3>
 <p>Educational resource for young learners. An age-appropriate introduction to the Bangsamoro Economic and Investment Ecosystem (BEIE) Framework, designed to educate Grade Six pupils about economic systems, investment concepts, and sustainable development in the Bangsamoro region.</p>
-<div class="card-actions"><a href="https://asilvainnovations.github.io/BIRD-2026-2035/public/student-guide.html" class="cta-btn">Access Student Guide</a></div>
+<div class="card-actions"><a href="student-guide.html" class="cta-btn">Access Student Guide</a></div>
 </div>
 <div class="resource-card">
 <h3>Metrics Architecture for Benchmarking</h3>
 <p>KPI framework & performance indicators. Comprehensive metrics architecture for benchmarking BIRD 2026–2035 performance, including Pareto KPIs, Balanced Scorecard indicators, and provincial economic metrics.</p>
-<div class="card-actions"><a href="https://asilvainnovations.github.io/BIRD-2026-2035/public/kpi.html" class="cta-btn">View KPI Framework</a></div>
+<div class="card-actions"><a href="kpi.html" class="cta-btn">View KPI Framework</a></div>
 </div>
 </div>
 </section>
@@ -574,7 +562,7 @@ Watch Video</a></div>
 <div class="resource-card">
 <h3>Strategic Options</h3>
 <p>HEDS, GEMS, IFES, IEDS pathways. Analysis of four strategic development pathways: Halal Economy Dominance Strategy (HEDS), Green Economy & Sustainability (GEMS), Islamic Finance Ecosystem Strategy (IFES), and Integrated Ecosystem Development Strategy (IEDS).</p>
-<div class="card-actions"><a href="https://asilvainnovations.github.io/BIRD-2026-2035/public/options.html" class="cta-btn">View Strategic Options</a></div>
+<div class="card-actions"><a href="options.html" class="cta-btn">View Strategic Options</a></div>
 </div>
 <div class="resource-card">
 <h3>Investment Roadmap 2026–2035</h3>
@@ -584,7 +572,7 @@ Watch Video</a></div>
 <div class="resource-card">
 <h3>1-Year Action Plan</h3>
 <p>Priority actions for 2026. Detailed one-year action plan outlining priority programs, activities, and projects (PAPs) for 2026, with assigned lead agencies, budgets, timelines, and performance indicators.</p>
-<div class="card-actions"><a href="https://asilvainnovations.github.io/BIRD-2026-2035/public/action-plan.html" class="cta-btn">View Action Plan</a></div>
+<div class="card-actions"><a href="action-plan.html" class="cta-btn">View Action Plan</a></div>
 </div>
 </div>
 </section>
@@ -661,7 +649,7 @@ Watch Video</a></div>
 <div class="consent-inner">
 <div class="consent-text">
 <strong>🍪 Privacy & Data Consent</strong>
-We use cookies and local storage to enhance your experience, save your preferences, and analyze platform engagement. By clicking "Accept", you consent to our use of these technologies. Read our <a href="https://asilvainnovations.github.io/BIRD-2026-2035/public/privacy-policy.html" target="_blank">Privacy Policy</a> for more information.
+We use cookies and local storage to enhance your experience, save your preferences, and analyze platform engagement. By clicking "Accept", you consent to our use of these technologies. Read our <a href="privacy-policy.html" target="_blank">Privacy Policy</a> for more information.
 </div>
 <div class="consent-actions">
 <button id="declineBtn" class="consent-btn">Decline</button>
