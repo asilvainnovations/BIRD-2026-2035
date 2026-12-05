@@ -1,871 +1,733 @@
 <!doctype html>
-<html lang="en" class="h-full">
- <head>
+<html lang="en">
+<head>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-2CNG7D15Q7"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2CNG7D15Q7');</script><script src="/_sdk/telemetry_sdk.js"></script>
-  <meta name="description" content="BIRD 2026–2035 presentation slides: deck overview and downloads for the Bangsamoro Investment Roadmap Development platform.">
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2CNG7D15Q7');</script>
 <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Presentation Slides · BIRD 2026–2035 | BOI-MTIT BARMM</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Presentation Slides · BIRD 2026–2035 | BOI-MTIT BARMM</title>
+<meta name="description" content="BIRD 2026–2035 presentation slides: the Bangsamoro Investment Roadmap in nineteen slides — diagnosis, strategy, targets and implementation.">
 <meta name="keywords" content="BIRD slides, Bangsamoro investment roadmap presentation, BARMM, BIRD 2026-2035">
 <meta name="author" content="Bureau of Investments - Ministry of Trade, Investments and Tourism, BARMM">
-<meta property="og:title" content="BIRD 2026–2035"><meta property="og:description" content="BIRD 2026–2035 presentation slides: deck overview and downloads for the Bangsamoro Investment Roadmap Development platform."><meta property="og:type" content="website"><meta property="og:image" content="https://bird-boi.mtit-barmm.com/assets/Infographc-Synchronized_Investment_Engine_Strategic.webp"><meta property="og:url" content="https://bird-boi.mtit-barmm.com/slides.html">
+<meta property="og:title" content="BIRD 2026–2035 · Presentation Slides">
+<meta property="og:description" content="The Bangsamoro Investment Roadmap 2026–2035 in nineteen slides.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://bird-boi.mtit-barmm.com/assets/Infographc-Synchronized_Investment_Engine_Strategic.webp">
+<meta property="og:url" content="https://bird-boi.mtit-barmm.com/slides.html">
 <link rel="canonical" href="https://bird-boi.mtit-barmm.com/slides.html">
-  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
-  <script src="/_sdk/element_sdk.js"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&amp;family=DM+Sans:wght@300;400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            forest: '#022c22',
-            emerald: '#064e3b',
-            gold: '#c9a84c',
-            'gold-light': '#e8c560',
-            cream: '#f7f3eb',
-            mint: '#6ee7b7'
-          },
-          fontFamily: {
-            serif: ['Cormorant Garamond', 'serif'],
-            sans: ['DM Sans', 'sans-serif'],
-            mono: ['Space Mono', 'monospace']
-          }
-        }
-      }
-    }
-  </script>
-  <style>
-    html, body { height: 100%; margin: 0; }
-    .app-wrapper { height: 100%; overflow-y: auto; overflow-x: hidden; }
-    .grid-overlay {
-      background-image: linear-gradient(rgba(110,231,183,0.03) 1px, transparent 1px),
-                        linear-gradient(90deg, rgba(110,231,183,0.03) 1px, transparent 1px);
-      background-size: 60px 60px;
-    }
-    .gold-glow {
-      background: radial-gradient(ellipse at 50% 30%, rgba(201,168,76,0.15) 0%, transparent 60%);
-    }
-    .mint-glow {
-      background: radial-gradient(ellipse at 70% 60%, rgba(110,231,183,0.08) 0%, transparent 50%);
-    }
-    .gold-gradient {
-      background: linear-gradient(135deg, #7a5c1e, #c9a84c, #e8c560);
-    }
-    .gold-text {
-      background: linear-gradient(135deg, #c9a84c, #e8c560);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-    .card-hover {
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
-    }
-    .card-hover:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 12px 40px rgba(201,168,76,0.15);
-    }
-    .gold-rule {
-      height: 2px;
-      background: linear-gradient(90deg, transparent, #c9a84c, transparent);
-    }
-    .score-bar-bg {
-      background: rgba(110,231,183,0.1);
-      border-radius: 999px;
-    }
-    .score-bar-fill {
-      background: linear-gradient(90deg, #064e3b, #6ee7b7);
-      border-radius: 999px;
-      height: 100%;
-      transition: width 0.8s ease;
-    }
-    .slide {
-      min-height: 100%;
-      position: relative;
-    }
-    .eyebrow {
-      font-family: 'Space Mono', monospace;
-      font-size: 0.7rem;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-    }
-    @keyframes fadeUp {
-      from { opacity: 0; transform: translateY(20px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-    .fade-up { animation: fadeUp 0.8s ease forwards; }
-  [data-tooltip]{position:relative;cursor:help}
-[data-tooltip]::after{content:attr(data-tooltip);position:absolute;bottom:100%;left:50%;transform:translateX(-50%);background:var(--dark-green);color:var(--cream);padding:.5rem 1rem;border-radius:.5rem;font-size:.75rem;opacity:0;pointer-events:none;transition:opacity .3s;border:1px solid var(--gold);z-index:1000;margin-bottom:5px;max-width:220px;white-space:normal;text-align:center;line-height:1.4}
-[data-tooltip]:hover::after,[data-tooltip]:focus::after{opacity:1}
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=DM+Sans:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/slides/vision.webp">
+<script>
+  tailwind.config = {
+    theme: { extend: {
+      colors: { forest: '#022c22', deep: '#011a12', emerald: '#064e3b', gold: '#c9a84c', 'gold-light': '#e8c560', cream: '#f7f3eb', mint: '#6ee7b7' },
+      fontFamily: { serif: ['Cormorant Garamond', 'serif'], sans: ['DM Sans', 'sans-serif'], mono: ['Space Mono', 'monospace'] }
+    } }
+  };
+</script>
+<style>
+  :root { --forest:#022c22; --deep:#011a12; --emerald:#064e3b; --gold:#c9a84c; --gold-l:#e8c560; --cream:#f7f3eb; --mint:#6ee7b7; --ink:#022c22;
+          --c-F:#34d399; --c-T:#e8c560; --c-E:#38bdf8; --c-C:#c084fc; --c-Fi:#2dd4bf; --c-OS:#fb7185; }
+  html, body { height: 100%; margin: 0; background: var(--deep); }
+  body { color: var(--cream); font-family: 'DM Sans', sans-serif; -webkit-font-smoothing: antialiased; }
+  .deck { height: 100dvh; overflow-y: auto; scroll-snap-type: y mandatory; scroll-behavior: smooth; overscroll-behavior: contain; }
+  .slide { position: relative; min-height: 100dvh; scroll-snap-align: start; display: flex; flex-direction: column; justify-content: center; padding: 5.5rem 1.5rem 5rem; overflow: hidden; }
+  @media (min-width: 768px) { .slide { padding: 5.5rem 4rem 5rem; } }
+  @media (max-width: 767px), (max-height: 640px) { .deck { scroll-snap-type: y proximity; } .slide { min-height: auto; padding-top: 5rem; padding-bottom: 6rem; } .slide:first-child { min-height: 100dvh; } }
+  .slide-dark { background: var(--forest); }
+  .slide-deep { background: radial-gradient(ellipse at 20% 0%, rgba(201,168,76,.14), transparent 55%), var(--deep); }
+  .slide-light { background: var(--cream); color: var(--ink); }
+  .grid-overlay::before { content:""; position:absolute; inset:0; pointer-events:none;
+    background-image: linear-gradient(rgba(110,231,183,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(110,231,183,.035) 1px, transparent 1px); background-size: 56px 56px; }
+  .inner { position: relative; z-index: 1; width: 100%; max-width: 76rem; margin: 0 auto; }
+  .eyebrow { font-family: 'Space Mono', monospace; font-size: .7rem; letter-spacing: .2em; text-transform: uppercase; }
+  .gold-text { background: linear-gradient(135deg, #c9a84c, #e8c560); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+  .h-slide { font-family: 'Cormorant Garamond', serif; font-weight: 700; line-height: 1.05; font-size: clamp(2.1rem, 1.4rem + 2.6vw, 3.6rem); }
+  .lede { font-size: clamp(1rem, .95rem + .3vw, 1.2rem); line-height: 1.55; max-width: 48rem; }
+  .card { border-radius: 1rem; border: 1px solid rgba(201,168,76,.22); background: rgba(6,78,59,.38); }
+  .slide-light .card { background: #fff; border-color: rgba(6,78,59,.14); box-shadow: 0 1px 2px rgba(2,44,34,.06); }
+  .src { font-family: 'Space Mono', monospace; font-size: .66rem; letter-spacing: .02em; opacity: .62; }
+  .chip { display:inline-flex; align-items:center; gap:.3rem; font-family:'Space Mono',monospace; font-size:.62rem; font-weight:700; letter-spacing:.06em; padding:.12rem .45rem; border-radius:.3rem; }
+  /* reveal */
+  .rv { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s cubic-bezier(.16,1,.3,1); }
+  .slide.is-in .rv { opacity: 1; transform: none; }
+  .slide.is-in .rv.d1 { transition-delay: .08s } .slide.is-in .rv.d2 { transition-delay: .16s } .slide.is-in .rv.d3 { transition-delay: .24s } .slide.is-in .rv.d4 { transition-delay: .32s } .slide.is-in .rv.d5 { transition-delay: .4s }
+  .bar-fill { transform-origin: left; transform: scaleX(0); transition: transform 1s cubic-bezier(.16,1,.3,1) .2s; }
+  .slide.is-in .bar-fill { transform: scaleX(1); }
+  .draw { stroke-dasharray: var(--len, 1200); stroke-dashoffset: var(--len, 1200); transition: stroke-dashoffset 1.6s cubic-bezier(.65,0,.35,1) .25s; }
+  .slide.is-in .draw { stroke-dashoffset: 0; }
+  /* chrome */
+  .topbar { position: fixed; inset: 0 0 auto 0; z-index: 40; display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:.7rem 1rem; background: linear-gradient(to bottom, rgba(1,26,18,.92), rgba(1,26,18,0)); pointer-events: none; }
+  .topbar > * { pointer-events: auto; }
+  .progress { position: fixed; inset: 0 0 auto 0; height: 3px; z-index: 50; background: rgba(201,168,76,.15); }
+  .progress > span { display:block; height:100%; width:0; background: linear-gradient(90deg,#7a5c1e,#c9a84c,#e8c560); transition: width .35s ease; }
+  .ctl { position: fixed; right: 1rem; bottom: 1rem; z-index: 40; display:flex; align-items:center; gap:.35rem; padding:.35rem; border-radius: 999px; background: rgba(1,26,18,.86); border:1px solid rgba(201,168,76,.3); backdrop-filter: blur(8px); }
+  .ctl button, .ctl a { min-width: 2.5rem; height: 2.5rem; border-radius: 999px; display:inline-flex; align-items:center; justify-content:center; color: var(--cream); font-size: .8rem; }
+  .ctl button:hover, .ctl a:hover { background: rgba(201,168,76,.16); color: var(--gold-l); }
+  .ctl .count { font-family:'Space Mono',monospace; font-size:.72rem; padding: 0 .4rem; color: var(--gold-l); min-width: 4.2rem; text-align:center; }
+  .dots { position: fixed; left: .9rem; top: 50%; transform: translateY(-50%); z-index: 40; display:none; flex-direction:column; gap:.45rem; }
+  @media (min-width: 1024px) { .dots { display:flex; } }
+  .dots button { width: .55rem; height: .55rem; border-radius: 999px; background: rgba(247,243,235,.28); transition: all .25s; }
+  .dots button[aria-current="true"] { background: var(--gold); height: 1.4rem; }
+  .on-light .dots button { background: rgba(2,44,34,.25); }
+  .on-light .dots button[aria-current="true"] { background: #7a5c1e; }
+  :focus-visible { outline: 2.5px solid var(--gold-l); outline-offset: 2px; }
+  .overview { position: fixed; inset: 0; z-index: 60; background: rgba(1,26,18,.97); overflow-y: auto; padding: 4.5rem 1.5rem 2rem; display: none; }
+  .overview.open { display: block; }
+  .ov-grid { max-width: 76rem; margin: 0 auto; display:grid; gap: .8rem; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+  .ov-grid button { text-align:left; padding: 1rem; border-radius: .8rem; border:1px solid rgba(201,168,76,.25); background: rgba(6,78,59,.35); min-height: 6rem; }
+  .ov-grid button:hover, .ov-grid button[aria-current="true"] { border-color: var(--gold); background: rgba(201,168,76,.12); }
+  .hint { animation: bob 2.2s ease-in-out infinite; }
+  @keyframes bob { 0%,100% { transform: translateY(0) } 50% { transform: translateY(6px) } }
+  @media (prefers-reduced-motion: reduce) {
+    .deck { scroll-behavior: auto; } .rv, .bar-fill, .draw { transition: none !important; opacity: 1 !important; transform: none !important; stroke-dashoffset: 0 !important; } .hint { animation: none; }
+  }
+  @media print {
+    @page { size: 13.333in 7.5in; margin: 0; }
+    html, body { background: #fff; }
+    .deck { height: auto; overflow: visible; scroll-snap-type: none; }
+    .slide { min-height: 7.5in; height: 7.5in; break-after: page; page-break-after: always; padding: .5in .7in; }
+    .topbar, .progress, .ctl, .dots, .overview { display: none !important; }
+    .rv, .bar-fill, .draw { opacity: 1 !important; transform: none !important; stroke-dashoffset: 0 !important; transition: none !important; }
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
 </style>
-  <style>body { box-sizing: border-box; }</style>
-  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
- <meta name="theme-color" content="#022c22">
-
-
+<meta name="theme-color" content="#022c22">
 <!-- bird-chrome:head --><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="assets/MTIT-logo-192.png"><link rel="icon" type="image/png" href="assets/MTIT-logo-192.png"><link rel="stylesheet" href="assets/site-chrome.css"><script defer src="assets/site-chrome.js"></script><!-- /bird-chrome:head --></head>
- <body class="bc-on h-full bg-forest text-cream font-sans"><!-- bird-chrome:bar --><header class="bc-scope bc-bar" role="banner"><div class="bc-in"><a class="bc-brand" href="https://bird-boi.mtit-barmm.com/" aria-label="BIRD 2026–2035 Investment Roadmap — home"><img class="bc-seal" src="assets/MTIT-logo-circle.webp" width="38" height="38" alt="" decoding="async" onerror="this.onerror=null;this.src='assets/MTIT-logo-circle.png'"><span class="bc-word"><strong>BIRD <span>2026–2035</span></strong><small>MTIT · BARMM</small></span></a><nav class="bc-primary" aria-label="Main"><a href="report/executive-summary.html">Report</a><a href="roadmap.html">Roadmap</a><a href="dashboard.html">Dashboard</a><a href="kpi.html">KPIs</a><a href="ieb.html">Ecosystem</a><a href="resources.html">Resources</a></nav><a class="bc-cta" href="https://bird-boi.mtit-barmm.com/platform">Open the Platform</a><details class="bc-menu"><summary aria-label="Open site menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Menu</span></summary><nav class="bc-panel" aria-label="Site menu"><div class="bc-group"><h2>Platform</h2><ul><li><a href="https://bird-boi.mtit-barmm.com/platform"><span>BIRD Strategic Planning Platform<small>SWOT → Systems → Strategy → BSC → PAPs → MEL</small></span></a></li><li><a href="survey-dashboard.html"><span>Validation survey results<small>Closed · n = 76</small></span></a></li><li><a href="user-manual.html"><span>Platform user manual</span></a></li></ul></div><div class="bc-group"><h2>The Report</h2><ul><li><a href="report/executive-summary.html"><span>Executive Summary</span></a></li><li><a href="report/Chapter1.html"><span>Read the report<small>Chapters 1–7</small></span></a></li><li><a href="report/integrated-report.html"><span>Integrated report<small>Single-volume edition</small></span></a></li><li><a href="report/strategic-dashboard.html"><span>Strategic dashboard</span></a></li><li><a href="report/Indexes.html"><span>Subject index</span></a></li></ul></div><div class="bc-group"><h2>Strategy</h2><ul><li><a href="roadmap.html"><span>Investment roadmap</span></a></li><li><a href="options.html"><span>Strategy formulation</span></a></li><li><a href="action-plan.html"><span>One-year action plan 2026</span></a></li><li><a href="strategy-map.html"><span>Strategy map</span></a></li><li><a href="dashboard.html"><span>MEL dashboard</span></a></li><li><a href="kpi.html"><span>KPIs and metrics</span></a></li><li><a href="ieb.html"><span>BEIE ecosystem framework</span></a></li><li><a href="actors-value-network.html"><span>Actors and value network</span></a></li></ul></div><div class="bc-group"><h2>Provinces</h2><ul><li><a href="basilan-outlook.html"><span>Basilan</span></a></li><li><a href="lanao-delsur-outlook.html"><span>Lanao del Sur</span></a></li><li><a href="lds-poa.html"><span>Lanao del Sur · programme of activities</span></a></li><li><a href="maguindanao-delnorte-outlook.html"><span>Maguindanao del Norte</span></a></li><li><a href="maguindanao-delsur-outlook.html"><span>Maguindanao del Sur</span></a></li><li><a href="sga-outlook.html"><span>Special Geographic Area</span></a></li><li><a href="tawi-tawi-outlook.html"><span>Tawi-Tawi</span></a></li><li><a href="tawi-tawi-validation-workshop.html"><span>Tawi-Tawi validation workshop</span></a></li></ul></div><div class="bc-group"><h2>Learn more</h2><ul><li><a href="resources.html"><span>Resource library</span></a></li><li><a aria-current="page" href="slides.html"><span>Presentation slides</span></a></li><li><a href="student-guide.html"><span>BEIE student&#x27;s guide</span></a></li><li><a href="contact.html"><span>Contact us</span></a></li></ul></div></nav></details></div></header><!-- /bird-chrome:bar -->
-  <div class="app-wrapper" id="app">
-   <!-- SLIDE 1: Hero -->
-   <section class="slide grid-overlay relative flex flex-col justify-center items-center px-6 py-16 text-center">
-    <div class="gold-glow absolute inset-0 pointer-events-none"></div>
-    <div class="relative z-10 max-w-4xl mx-auto fade-up">
-     <p class="eyebrow text-gold mb-6">BOI-MTIT · BARMM · BIRD 2026–2035</p>
-     <h1 class="font-serif text-5xl md:text-7xl font-bold leading-tight mb-6" id="main-title">The Emerging <span class="gold-text">Bangsamoro</span><br><em class="text-3xl md:text-4xl font-normal text-mint/80">A Hub for Resilient &amp; Ethical Growth</em></h1>
-     <p class="text-lg text-cream/70 max-w-2xl mx-auto mb-12">Transitioning from post-conflict recovery to the Philippines' premier halal, agro-industrial, and sustainable investment destination.</p>
-     <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-3xl mx-auto">
-      <div class="bg-emerald/50 border border-gold/20 rounded-lg p-4">
-       <p class="font-serif text-2xl font-bold gold-text">₱266.59B</p> <p class="text-xs text-cream/60 mt-1">GRDP 2025</p>
-      </div>
-      <div class="bg-emerald/50 border border-gold/20 rounded-lg p-4">
-       <p class="font-serif text-2xl font-bold gold-text">₱5.1B</p>
-       <p class="text-xs text-cream/60 mt-1">Approvals Jan–Apr 2026</p>
-      </div>
-      <div class="bg-emerald/50 border border-gold/20 rounded-lg p-4">
-       <p class="font-serif text-2xl font-bold gold-text">23.5%</p>
-       <p class="text-xs text-cream/60 mt-1">Family poverty 2023 (↓ from 52.9%)</p>
-      </div>
-      <div class="bg-emerald/50 border border-gold/20 rounded-lg p-4">
-       <p class="font-serif text-2xl font-bold gold-text">4.54M</p>
-       <p class="text-xs text-cream/60 mt-1">Population</p>
-      </div>
-     </div>
-    </div>
-   </section><!-- SLIDE 2: BEIE Framework -->
-   <section class="slide relative px-6 py-16 flex flex-col justify-center">
-    <div class="mint-glow absolute inset-0 pointer-events-none"></div>
-    <div class="relative z-10 max-w-5xl mx-auto">
-     <p class="eyebrow text-mint mb-4">Chapter 2A · Framework</p>
-     <h2 class="font-serif text-4xl md:text-5xl font-bold mb-6">The Bangsamoro Economic &amp; Investment Ecosystem <span class="gold-text">(BEIE)</span></h2>
-     <p class="text-cream/70 text-lg mb-10 max-w-3xl">Sectors are deeply interconnected—not silos. The BEIE maps investment flows across 5 functional clusters unified by a single cross-cutting operating system.</p>
-     <div class="bg-emerald/40 border border-mint/20 rounded-2xl p-8 card-hover">
-      <p class="eyebrow text-gold mb-3">Cross-Cutting Operating System</p>
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-4">
-       <div class="text-center"><span class="text-3xl">⚖️</span>
-        <p class="text-sm mt-2 font-medium">Moral Governance</p>
-       </div>
-       <div class="text-center"><span class="text-3xl">🛡️</span>
-        <p class="text-sm mt-2 font-medium">Resilience</p>
-       </div>
-       <div class="text-center"><span class="text-3xl">🤲</span>
-        <p class="text-sm mt-2 font-medium">Inclusivity</p>
-       </div>
-       <div class="text-center"><span class="text-3xl">🕊️</span>
-        <p class="text-sm mt-2 font-medium">Peace &amp; Security</p>
-       </div>
-      </div>
-     </div>
-    </div>
-   </section><!-- SLIDE 3: 5 Functional Clusters -->
-   <section class="slide bg-emerald/20 px-6 py-16 flex flex-col justify-center">
-    <div class="max-w-6xl mx-auto">
-     <p class="eyebrow text-gold mb-4">Chapter 2B–F · Clusters</p>
-     <h2 class="font-serif text-4xl md:text-5xl font-bold mb-10">The 5 Functional Clusters</h2>
-     <div class="grid grid-cols-1 md:grid-cols-5 gap-4">
-      <div class="bg-forest border border-gold/20 rounded-xl p-5 card-hover">
-       <span class="text-2xl">🌾</span>
-       <h3 class="font-serif text-lg font-bold mt-3 gold-text">Foundations</h3>
-       <p class="text-xs text-cream/60 mt-2">AFF (32.4% GRDP), Green Economy, Carbon Markets</p>
-      </div>
-      <div class="bg-forest border border-gold/20 rounded-xl p-5 card-hover">
-       <span class="text-2xl">🏭</span>
-       <h3 class="font-serif text-lg font-bold mt-3 gold-text">Transformers</h3>
-       <p class="text-xs text-cream/60 mt-2">Halal Manufacturing, Agro-processing, Bangsamoro Halal Park</p>
-      </div>
-      <div class="bg-forest border border-gold/20 rounded-xl p-5 card-hover">
-       <span class="text-2xl">🔧</span>
-       <h3 class="font-serif text-lg font-bold mt-3 gold-text">Enablers</h3>
-       <p class="text-xs text-cream/60 mt-2">ZBIP (₱6.67B), Farm-to-market roads, Digital Infra</p>
-      </div>
-      <div class="bg-forest border border-gold/20 rounded-xl p-5 card-hover">
-       <span class="text-2xl">🌏</span>
-       <h3 class="font-serif text-lg font-bold mt-3 gold-text">Connectors</h3>
-       <p class="text-xs text-cream/60 mt-2">BIMP-EAGA Gateway, UAE Halal Corridor, Eco-tourism</p>
-      </div>
-      <div class="bg-forest border border-gold/20 rounded-xl p-5 card-hover">
-       <span class="text-2xl">🕌</span>
-       <h3 class="font-serif text-lg font-bold mt-3 gold-text">Financiers</h3>
-       <p class="text-xs text-cream/60 mt-2">Islamic Banking, Takaful, Waqf, Microfinance</p>
-      </div>
-     </div>
-    </div>
-   </section><!-- SLIDE 4: SWOT -->
-   <section class="slide bg-cream text-forest px-6 py-16 flex flex-col justify-center">
-    <div class="max-w-6xl mx-auto">
-     <p class="eyebrow text-emerald mb-4">Chapter 3A · Analysis</p>
-     <h2 class="font-serif text-4xl md:text-5xl font-bold mb-10">Quantified SWOT Analysis</h2>
-     <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
-      <div class="bg-white border-2 border-emerald/20 rounded-xl p-5 card-hover">
-       <p class="text-xs font-mono text-emerald/60 uppercase">⬆ Strength · RI 5.0</p>
-       <h3 class="font-serif text-lg font-bold mt-2">Halal Legitimacy</h3>
-       <p class="text-sm text-forest/70 mt-2">Cultural credibility with a 4.54M, largely Muslim population.</p>
-       <p class="font-mono text-xs text-gold mt-3">RI = (I × L) / 5</p>
-      </div>
-      <div class="bg-white border-2 border-red-200 rounded-xl p-5 card-hover">
-       <p class="text-xs font-mono text-red-500 uppercase">⬇ Weakness · Risk 25</p>
-       <h3 class="font-serif text-lg font-bold mt-2">Infrastructure Deficits</h3>
-       <p class="text-sm text-forest/70 mt-2">Energy, Roads, &lt;30% Broadband coverage.</p>
-       <p class="font-mono text-xs text-gold mt-3">Risk = I × L</p>
-      </div>
-      <div class="bg-white border-2 border-emerald/20 rounded-xl p-5 card-hover">
-       <p class="text-xs font-mono text-emerald/60 uppercase">⬆ Opportunity · RI 5.0</p>
-       <h3 class="font-serif text-lg font-bold mt-2">Global Halal Market</h3>
-       <p class="text-sm text-forest/70 mt-2">USD 2.3T market &amp; BIMP-EAGA integration.</p>
-       <p class="font-mono text-xs text-gold mt-3">RI = √(I × L)</p>
-      </div>
-      <div class="bg-white border-2 border-red-200 rounded-xl p-5 card-hover">
-       <p class="text-xs font-mono text-red-500 uppercase">⬇ Threat · VI 5.0</p>
-       <h3 class="font-serif text-lg font-bold mt-2">Climate Vulnerabilities</h3>
-       <p class="text-sm text-forest/70 mt-2">El Niño, ₱346M crop losses.</p>
-       <p class="font-mono text-xs text-gold mt-3">VI = (I² × L) / 25</p>
-      </div>
-     </div>
-    </div>
-   </section><!-- SLIDE 5: Systems Mapping -->
-   <section class="slide grid-overlay px-6 py-16 flex flex-col justify-center">
-    <div class="max-w-4xl mx-auto">
-     <p class="eyebrow text-mint mb-4">Chapter 3B · Systems Thinking</p>
-     <h2 class="font-serif text-4xl md:text-5xl font-bold mb-10">Diagnosing the Ecosystem</h2>
-     <div class="space-y-4">
-      <div class="bg-emerald/30 border-l-4 border-gold rounded-r-lg p-5">
-       <h3 class="font-semibold text-mint">Limits to Growth</h3>
-       <p class="text-sm text-cream/70 mt-1">Infrastructure/Human Capital ceilings. <span class="font-mono text-xs text-gold">Leverage: L10 Stock-Flow</span></p>
-      </div>
-      <div class="bg-emerald/30 border-l-4 border-gold rounded-r-lg p-5">
-       <h3 class="font-semibold text-mint">Fixes that Fail</h3>
-       <p class="text-sm text-cream/70 mt-1">Short-term incentives vs. systemic reform. <span class="font-mono text-xs text-gold">Leverage: L5 Rules</span></p>
-      </div>
-      <div class="bg-emerald/30 border-l-4 border-gold rounded-r-lg p-5">
-       <h3 class="font-semibold text-mint">Tragedy of the Commons</h3>
-       <p class="text-sm text-cream/70 mt-1">Fragmented resource governance. <span class="font-mono text-xs text-gold">Leverage: L4 Self-Organization</span></p>
-      </div>
-      <div class="bg-emerald/30 border-l-4 border-gold rounded-r-lg p-5">
-       <h3 class="font-semibold text-mint">Success to the Successful</h3>
-       <p class="text-sm text-cream/70 mt-1">Mainland vs. Archipelagic inequality. <span class="font-mono text-xs text-gold">Leverage: L5 Rules/Equity</span></p>
-      </div>
-      <div class="bg-emerald/30 border-l-4 border-gold rounded-r-lg p-5">
-       <h3 class="font-semibold text-mint">Growth &amp; Underinvestment</h3>
-       <p class="text-sm text-cream/70 mt-1">Facilitation lagging behind approvals. <span class="font-mono text-xs text-gold">Leverage: L9 Delay Lengths</span></p>
-      </div>
-     </div>
-    </div>
-   </section><!-- SLIDE 5.5: Internal Resilience Drivers -->
-   <section class="slide bg-cream text-forest px-6 py-16 flex flex-col justify-center">
-    <div class="max-w-6xl mx-auto">
-     <p class="eyebrow text-emerald mb-4">Chapter 3C · Resilience</p>
-     <h2 class="font-serif text-4xl md:text-5xl font-bold mb-2" id="resilience-headline">Internal Resilience Drivers</h2>
-     <p class="text-forest/60 text-sm mb-8 font-mono">Buffering capacity of internal assets against external shocks. Scale: 1–5 (higher = stronger structural resilience)</p>
-     <div class="overflow-x-auto">
-      <table class="w-full text-sm">
-       <thead>
-        <tr class="border-b-2 border-emerald/30">
-         <th class="text-left py-3 px-2 font-semibold text-emerald">Strength</th>
-         <th class="text-center py-3 px-2 font-mono text-xs text-emerald/70">Impact</th>
-         <th class="text-center py-3 px-2 font-mono text-xs text-emerald/70">Likelihood</th>
-         <th class="text-center py-3 px-2 font-serif font-bold text-emerald">RI</th>
-         <th class="text-left py-3 px-2 text-xs text-forest/60">Provincial Focus</th>
-        </tr>
-       </thead>
-       <tbody class="divide-y divide-emerald/10">
-        <tr class="hover:bg-emerald/5 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Halal Legitimacy &amp; Cultural Credibility</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-gradient-to-r from-emerald to-mint flex items-center justify-center text-white font-bold text-xs">5</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-gradient-to-r from-emerald to-mint flex items-center justify-center text-white font-bold text-xs">5</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-gold text-lg">5.0</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Mag. del Norte, Lanao del Sur</td>
-        </tr>
-        <tr class="hover:bg-emerald/5 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Domestic Halal Demand</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-gradient-to-r from-emerald to-mint flex items-center justify-center text-white font-bold text-xs">5</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-gradient-to-r from-emerald to-mint flex items-center justify-center text-white font-bold text-xs">5</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-gold text-lg">5.0</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Regional (4.54M base)</td>
-        </tr>
-        <tr class="hover:bg-emerald/5 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Young, Growing Population</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-gradient-to-r from-emerald to-mint flex items-center justify-center text-white font-bold text-xs">5</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-gradient-to-r from-emerald to-mint flex items-center justify-center text-white font-bold text-xs">5</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-gold text-lg">5.0</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Mag. del Norte (4.3% growth)</td>
-        </tr>
-        <tr class="hover:bg-emerald/5 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Strategic Location (BIMP-EAGA)</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-emerald/40 flex items-center justify-center text-forest font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-gradient-to-r from-emerald to-mint flex items-center justify-center text-white font-bold text-xs">5</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-gold text-lg">4.0</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Tawi-Tawi, Basilan</td>
-        </tr>
-        <tr class="hover:bg-emerald/5 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Strong AFF Base</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-emerald/40 flex items-center justify-center text-forest font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-emerald/40 flex items-center justify-center text-forest font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-gold text-lg">3.2</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Basilan (rubber), Tawi-Tawi (seaweed)</td>
-        </tr>
-        <tr class="hover:bg-emerald/5 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Polloc Freeport &amp; Economic Zone</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-emerald/40 flex items-center justify-center text-forest font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-emerald/40 flex items-center justify-center text-forest font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-gold text-lg">3.2</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Maguindanao del Norte</td>
-        </tr>
-        <tr class="hover:bg-emerald/5 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Renewable Energy Endowments</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-emerald/40 flex items-center justify-center text-forest font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-emerald/40 flex items-center justify-center text-forest font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-gold text-lg">3.2</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Lanao del Sur (hydro)</td>
-        </tr>
-       </tbody>
-      </table>
-     </div>
-     <p class="text-xs text-forest/50 mt-6 font-mono">Formula: RI = (Impact × Likelihood) / 5 · Provinces ranked by concentration of strength assets</p>
-    </div>
-   </section><!-- SLIDE 5.6: Internal Risk Exposure -->
-   <section class="slide bg-cream text-forest px-6 py-16 flex flex-col justify-center">
-    <div class="max-w-6xl mx-auto">
-     <p class="eyebrow text-red-500 mb-4">Chapter 3D · Risk Analysis</p>
-     <h2 class="font-serif text-4xl md:text-5xl font-bold mb-2" id="weaknesses-headline">Internal Risk Exposure</h2>
-     <p class="text-forest/60 text-sm mb-8 font-mono">Quantifies exposure to internal deficits that may hinder growth. Scale: 1–25 (higher = critical vulnerabilities requiring immediate mitigation)</p>
-     <div class="overflow-x-auto">
-      <table class="w-full text-sm">
-       <thead>
-        <tr class="border-b-2 border-red-300">
-         <th class="text-left py-3 px-2 font-semibold text-forest">Weakness</th>
-         <th class="text-center py-3 px-2 font-mono text-xs text-forest/70">Impact</th>
-         <th class="text-center py-3 px-2 font-mono text-xs text-forest/70">Likelihood</th>
-         <th class="text-center py-3 px-2 font-serif font-bold text-red-500">Risk Score</th>
-         <th class="text-left py-3 px-2 text-xs text-forest/60">Provincial Focus</th>
-        </tr>
-       </thead>
-       <tbody class="divide-y divide-red-100">
-        <tr class="hover:bg-red-50 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Critical Infrastructure Deficits</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-400 flex items-center justify-center text-white font-bold text-xs">5</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-400 flex items-center justify-center text-white font-bold text-xs">5</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-red-500 text-lg">25.0</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Tawi-Tawi, Basilan, Sulu</td>
-        </tr>
-        <tr class="hover:bg-red-50 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Highest Poverty Incidence</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-400 flex items-center justify-center text-white font-bold text-xs">5</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-400 flex items-center justify-center text-white font-bold text-xs">5</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-red-500 text-lg">25.0</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Sulu (39.5%), Basilan (33.7%)</td>
-        </tr>
-        <tr class="hover:bg-red-50 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Weak Halal Certification System</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-300 flex items-center justify-center text-white font-bold text-xs">5</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-300 flex items-center justify-center text-white font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-red-500 text-lg">20.0</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Regional (BHB bottleneck)</td>
-        </tr>
-        <tr class="hover:bg-red-50 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Lowest Functional Literacy Rate</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-300 flex items-center justify-center text-white font-bold text-xs">5</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-300 flex items-center justify-center text-white font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-red-500 text-lg">20.0</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Sulu, Tawi-Tawi, Basilan</td>
-        </tr>
-        <tr class="hover:bg-red-50 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Minimal Formal Financial Penetration</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-200 flex items-center justify-center text-forest font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-200 flex items-center justify-center text-forest font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-red-500 text-lg">16.0</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Tawi-Tawi, Sulu, Basilan</td>
-        </tr>
-        <tr class="hover:bg-red-50 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Fragmented Policy Frameworks</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-200 flex items-center justify-center text-forest font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-200 flex items-center justify-center text-forest font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-red-500 text-lg">16.0</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Regional (inter-ministerial)</td>
-        </tr>
-        <tr class="hover:bg-red-50 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Limited Agro-Processing / Cold Chain</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-200 flex items-center justify-center text-forest font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-200 flex items-center justify-center text-forest font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-red-500 text-lg">16.0</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Mag. del Sur, Basilan, Tawi-Tawi</td>
-        </tr>
-        <tr class="hover:bg-red-50 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Weak Market Linkages</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-200 flex items-center justify-center text-forest font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-200 flex items-center justify-center text-forest font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-red-500 text-lg">16.0</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Rural municipalities (all provinces)</td>
-        </tr>
-        <tr class="hover:bg-red-50 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Low Technology Adoption</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-orange-300 flex items-center justify-center text-forest font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-orange-200 flex items-center justify-center text-forest font-bold text-xs">3</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-red-500 text-lg">12.0</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Rural areas; Moderate in LDS, MDN</td>
-        </tr>
-        <tr class="hover:bg-red-50 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Underspending in Budget Execution</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-orange-300 flex items-center justify-center text-forest font-bold text-xs">3</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-orange-300 flex items-center justify-center text-forest font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-red-500 text-lg">12.0</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Regional (absorptive capacity)</td>
-        </tr>
-       </tbody>
-      </table>
-     </div>
-     <p class="text-xs text-forest/50 mt-6 font-mono">Formula: Risk = Impact × Likelihood · Red scores (25.0, 20.0) demand urgent infrastructure and poverty mitigation interventions</p>
-    </div>
-   </section><!-- SLIDE 5.7: External Resilience Drivers (Opportunities) -->
-   <section class="slide bg-cream text-forest px-6 py-16 flex flex-col justify-center">
-    <div class="max-w-6xl mx-auto">
-     <p class="eyebrow text-emerald mb-4">Chapter 3E · Opportunities</p>
-     <h2 class="font-serif text-4xl md:text-5xl font-bold mb-2" id="opportunities-headline">External Resilience Drivers</h2>
-     <p class="text-forest/60 text-sm mb-8 font-mono">Measures strategic potential to capitalize on external positive forces. Scale: 1–5 (higher = greater opportunity exploitation potential)</p>
-     <div class="overflow-x-auto">
-      <table class="w-full text-sm">
-       <thead>
-        <tr class="border-b-2 border-emerald/30">
-         <th class="text-left py-3 px-2 font-semibold text-forest">Opportunity</th>
-         <th class="text-center py-3 px-2 font-mono text-xs text-forest/70">Impact</th>
-         <th class="text-center py-3 px-2 font-mono text-xs text-forest/70">Likelihood</th>
-         <th class="text-center py-3 px-2 font-serif font-bold text-emerald">RI</th>
-         <th class="text-left py-3 px-2 text-xs text-forest/60">Provincial Focus</th>
-        </tr>
-       </thead>
-       <tbody class="divide-y divide-emerald/10">
-        <tr class="hover:bg-emerald/5 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Global Halal Market</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-gradient-to-r from-emerald to-mint flex items-center justify-center text-white font-bold text-xs">5</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-gradient-to-r from-emerald to-mint flex items-center justify-center text-white font-bold text-xs">5</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-emerald text-lg">5.0</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Regional (USD 2.3T)</td>
-        </tr>
-        <tr class="hover:bg-emerald/5 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Renewable Energy Investments</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-gradient-to-r from-emerald to-mint flex items-center justify-center text-white font-bold text-xs">5</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-emerald/60 flex items-center justify-center text-white font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-emerald text-lg">4.5</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Lanao del Sur (hydro)</td>
-        </tr>
-        <tr class="hover:bg-emerald/5 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">ASEAN Halal Economy</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-gradient-to-r from-emerald to-mint flex items-center justify-center text-white font-bold text-xs">5</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-emerald/60 flex items-center justify-center text-white font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-emerald text-lg">4.5</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Regional (USD 1.38T)</td>
-        </tr>
-        <tr class="hover:bg-emerald/5 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Islamic Finance Ecosystem</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-gradient-to-r from-emerald to-mint flex items-center justify-center text-white font-bold text-xs">5</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-emerald/60 flex items-center justify-center text-white font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-emerald text-lg">4.5</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Regional (Al-Amanah, CARD)</td>
-        </tr>
-        <tr class="hover:bg-emerald/5 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">BIMP-EAGA Regional Integration</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-emerald/60 flex items-center justify-center text-white font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-emerald/60 flex items-center justify-center text-white font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-emerald text-lg">4.0</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Tawi-Tawi, Basilan</td>
-        </tr>
-        <tr class="hover:bg-emerald/5 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">UAE/GCC Halal Export Corridor</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-emerald/60 flex items-center justify-center text-white font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-emerald/60 flex items-center justify-center text-white font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-emerald text-lg">4.0</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Mag. del Norte, Tawi-Tawi</td>
-        </tr>
-        <tr class="hover:bg-emerald/5 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Carbon Markets &amp; REDD+</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-emerald/60 flex items-center justify-center text-white font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-emerald/40 flex items-center justify-center text-forest font-bold text-xs">3</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-emerald text-lg">3.5</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Lanao del Sur (highlands)</td>
-        </tr>
-        <tr class="hover:bg-emerald/5 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Payment for Ecosystem Services (PES)</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-emerald/60 flex items-center justify-center text-white font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-emerald/40 flex items-center justify-center text-forest font-bold text-xs">3</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-emerald text-lg">3.5</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Lake Lanao, Tawi-Tawi</td>
-        </tr>
-        <tr class="hover:bg-emerald/5 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Post-Conflict Reconstruction</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-emerald/60 flex items-center justify-center text-white font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-emerald/40 flex items-center justify-center text-forest font-bold text-xs">3</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-emerald text-lg">3.5</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Lanao del Sur</td>
-        </tr>
-        <tr class="hover:bg-emerald/5 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Tourism Recovery</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-emerald/40 flex items-center justify-center text-forest font-bold text-xs">3</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-emerald/60 flex items-center justify-center text-white font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-emerald text-lg">3.5</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Basilan, Lanao del Sur</td>
-        </tr>
-       </tbody>
-      </table>
-     </div>
-     <p class="text-xs text-forest/50 mt-6 font-mono">Formula: RI = √(Impact × Likelihood) · Square root moderates extreme values, balancing attractiveness with feasibility</p>
-    </div>
-   </section><!-- SLIDE 5.8: External Vulnerability Factors (Threats) -->
-   <section class="slide bg-cream text-forest px-6 py-16 flex flex-col justify-center">
-    <div class="max-w-6xl mx-auto">
-     <p class="eyebrow text-red-500 mb-4">Chapter 3F · Threats</p>
-     <h2 class="font-serif text-4xl md:text-5xl font-bold mb-2" id="threats-headline">External Vulnerability Factors</h2>
-     <p class="text-forest/60 text-sm mb-8 font-mono">Reflects severity of external negative forces, emphasizing catastrophic potential of high-impact threats. Scale: 1–5 (higher = existential or systemic risks)</p>
-     <div class="overflow-x-auto">
-      <table class="w-full text-sm">
-       <thead>
-        <tr class="border-b-2 border-red-300">
-         <th class="text-left py-3 px-2 font-semibold text-forest">Threat</th>
-         <th class="text-center py-3 px-2 font-mono text-xs text-forest/70">Impact</th>
-         <th class="text-center py-3 px-2 font-mono text-xs text-forest/70">Likelihood</th>
-         <th class="text-center py-3 px-2 font-serif font-bold text-red-500">VI</th>
-         <th class="text-left py-3 px-2 text-xs text-forest/60">Provincial Focus</th>
-        </tr>
-       </thead>
-       <tbody class="divide-y divide-red-100">
-        <tr class="hover:bg-red-50 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Climate Change Vulnerabilities</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-400 flex items-center justify-center text-white font-bold text-xs">5</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-400 flex items-center justify-center text-white font-bold text-xs">5</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-red-500 text-lg">5.0</td>
-         <td class="py-3 px-2 text-xs text-forest/60">All provinces (4.2% AFF contraction)</td>
-        </tr>
-        <tr class="hover:bg-red-50 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Competition from Halal Hubs</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-400 flex items-center justify-center text-white font-bold text-xs">5</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-300 flex items-center justify-center text-white font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-red-500 text-lg">4.0</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Regional (Malaysia, Indonesia)</td>
-        </tr>
-        <tr class="hover:bg-red-50 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Standards Recognition Risk</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-400 flex items-center justify-center text-white font-bold text-xs">5</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-300 flex items-center justify-center text-white font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-red-500 text-lg">4.0</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Regional (OIC/SMIIC alignment)</td>
-        </tr>
-        <tr class="hover:bg-red-50 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Political Transition Uncertainties</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-300 flex items-center justify-center text-white font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-300 flex items-center justify-center text-white font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-red-500 text-lg">2.6</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Regional (parliamentary elections)</td>
-        </tr>
-        <tr class="hover:bg-red-50 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Infrastructure Cost Overruns</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-300 flex items-center justify-center text-white font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-300 flex items-center justify-center text-white font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-red-500 text-lg">2.6</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Regional (project delays)</td>
-        </tr>
-        <tr class="hover:bg-red-50 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Market Price Volatility</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-300 flex items-center justify-center text-white font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-300 flex items-center justify-center text-white font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-red-500 text-lg">2.6</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Basilan (rubber), Tawi-Tawi (seaweed)</td>
-        </tr>
-        <tr class="hover:bg-red-50 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Risk of Fragmented Mandates</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-300 flex items-center justify-center text-white font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-300 flex items-center justify-center text-white font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-red-500 text-lg">2.6</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Regional (inter-ministerial silos)</td>
-        </tr>
-        <tr class="hover:bg-red-50 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Residual Security Incidents</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-300 flex items-center justify-center text-white font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-200 flex items-center justify-center text-forest font-bold text-xs">3</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-red-500 text-lg">1.9</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Mag. del Sur, Sulu</td>
-        </tr>
-        <tr class="hover:bg-red-50 transition-colors">
-         <td class="py-3 px-2 font-semibold text-forest">Limited National Coordination</td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-300 flex items-center justify-center text-white font-bold text-xs">4</span></td>
-         <td class="text-center py-3 px-2"><span class="inline-block w-6 h-6 rounded-full bg-red-200 flex items-center justify-center text-forest font-bold text-xs">3</span></td>
-         <td class="text-center py-3 px-2 font-serif font-bold text-red-500 text-lg">1.9</td>
-         <td class="py-3 px-2 text-xs text-forest/60">Regional (funding gaps)</td>
-        </tr>
-       </tbody>
-      </table>
-     </div>
-     <p class="text-xs text-forest/50 mt-6 font-mono">Formula: VI = (Impact² × Likelihood) / 25 · Emphasizes catastrophic potential; scores 4.0+ indicate systemic risk concentration</p>
-    </div>
-   </section><!-- SLIDE 6: Strategy -->
-   <section class="slide px-6 py-16 flex flex-col justify-center">
-    <div class="gold-glow absolute inset-0 pointer-events-none"></div>
-    <div class="relative z-10 max-w-4xl mx-auto">
-     <p class="eyebrow text-gold mb-4">Chapter 4 · Strategy</p>
-     <h2 class="font-serif text-4xl md:text-5xl font-bold mb-4">Integrated Ecosystem Development <span class="gold-text">(IEDS)</span></h2>
-     <p class="text-cream/70 mb-10">The only pathway to ₱550B GRDP by resolving all systemic bottlenecks through coherent sequencing.</p>
-     <div class="space-y-4 mb-8">
-      <div>
-       <div class="flex justify-between text-sm mb-1"><span>Economic Impact</span><span class="text-gold font-bold">9.5</span>
-       </div>
-       <div class="score-bar-bg h-3">
-        <div class="score-bar-fill" style="width:95%"></div>
-       </div>
-      </div>
-      <div>
-       <div class="flex justify-between text-sm mb-1"><span>Systems Leverage</span><span class="text-gold font-bold">10.0</span>
-       </div>
-       <div class="score-bar-bg h-3">
-        <div class="score-bar-fill" style="width:100%"></div>
-       </div>
-      </div>
-      <div>
-       <div class="flex justify-between text-sm mb-1"><span>Identity Alignment</span><span class="text-gold font-bold">9.0</span>
-       </div>
-       <div class="score-bar-bg h-3">
-        <div class="score-bar-fill" style="width:90%"></div>
-       </div>
-      </div>
-      <div>
-       <div class="flex justify-between text-sm mb-1"><span>Feasibility</span><span class="text-gold font-bold">8.0</span>
-       </div>
-       <div class="score-bar-bg h-3">
-        <div class="score-bar-fill" style="width:80%"></div>
-       </div>
-      </div>
-     </div>
-     <div class="text-center bg-emerald/40 border border-gold/30 rounded-xl p-6">
-      <p class="font-mono text-sm text-gold/80 uppercase tracking-widest">Composite Score</p>
-      <p class="font-serif text-5xl font-bold gold-text mt-2">8.83 / 10</p>
-     </div>
-    </div>
-   </section><!-- SLIDE 7: KPIs -->
-   <section class="slide grid-overlay px-6 py-16 flex flex-col justify-center">
-    <div class="max-w-5xl mx-auto">
-     <p class="eyebrow text-mint mb-4">Chapter 5 · Metrics</p>
-     <h2 class="font-serif text-4xl md:text-5xl font-bold mb-10">Global Benchmarks &amp; 2035 Targets</h2>
-     <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
-      <div class="bg-emerald/40 border border-mint/20 rounded-xl p-5 text-center card-hover">
-       <p class="font-mono text-xs text-mint/70 uppercase">OIC/SMIIC</p>
-       <p class="font-serif text-xl font-bold mt-2">21-Day</p>
-       <p class="text-xs text-cream/60 mt-1">Halal Certification</p>
-      </div>
-      <div class="bg-emerald/40 border border-mint/20 rounded-xl p-5 text-center card-hover">
-       <p class="font-mono text-xs text-mint/70 uppercase">ESG</p>
-       <p class="font-serif text-xl font-bold mt-2">&lt;20%</p>
-       <p class="text-xs text-cream/60 mt-1">Poverty Incidence</p>
-      </div>
-      <div class="bg-emerald/40 border border-mint/20 rounded-xl p-5 text-center card-hover">
-       <p class="font-mono text-xs text-mint/70 uppercase">PDP</p>
-       <p class="font-serif text-xl font-bold mt-2">5–6% p.a.</p>
-       <p class="text-xs text-cream/60 mt-1">GRDP Growth</p>
-      </div>
-      <div class="bg-emerald/40 border border-mint/20 rounded-xl p-5 text-center card-hover">
-       <p class="font-mono text-xs text-mint/70 uppercase">SDGs</p>
-       <p class="font-serif text-xl font-bold mt-2">75%+</p>
-       <p class="text-xs text-cream/60 mt-1">Functional Literacy</p>
-      </div>
-      <div class="bg-emerald/40 border border-mint/20 rounded-xl p-5 text-center card-hover">
-       <p class="font-mono text-xs text-mint/70 uppercase">BIRD</p>
-       <p class="font-serif text-xl font-bold mt-2">₱550B+</p>
-       <p class="text-xs text-cream/60 mt-1">GRDP by 2035</p>
-      </div>
-      <div class="bg-emerald/40 border border-mint/20 rounded-xl p-5 text-center card-hover">
-       <p class="font-mono text-xs text-mint/70 uppercase">BIRD</p>
-       <p class="font-serif text-xl font-bold mt-2">5,000+</p>
-       <p class="text-xs text-cream/60 mt-1">Halal-Certified MSMEs</p>
-      </div>
-     </div>
-    </div>
-   </section><!-- SLIDE 8: Balanced Scorecard -->
-   <section class="slide bg-cream text-forest px-6 py-16 flex flex-col justify-center">
-    <div class="max-w-5xl mx-auto">
-     <p class="eyebrow text-emerald mb-4">Chapter 6 · Scorecard</p>
-     <h2 class="font-serif text-4xl md:text-5xl font-bold mb-10">Balanced Scorecard Alignment</h2>
-     <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-      <div class="bg-white border border-emerald/20 rounded-xl p-6 card-hover">
-       <span class="text-2xl">💰</span>
-       <h3 class="font-serif text-xl font-bold mt-3">Financial</h3>
-       <p class="text-sm text-forest/70 mt-2">₱15B p.a. approvals, ₱40B+ exports, ₱20B+ Islamic assets</p>
-      </div>
-      <div class="bg-white border border-emerald/20 rounded-xl p-6 card-hover">
-       <span class="text-2xl">🤝</span>
-       <h3 class="font-serif text-xl font-bold mt-3">Stakeholder</h3>
-       <p class="text-sm text-forest/70 mt-2">85% project retention, &lt;20% poverty, 20,000+ jobs</p>
-      </div>
-      <div class="bg-white border border-emerald/20 rounded-xl p-6 card-hover">
-       <span class="text-2xl">⚙️</span>
-       <h3 class="font-serif text-xl font-bold mt-3">Internal Process</h3>
-       <p class="text-sm text-forest/70 mt-2">1-day digital registration, &gt;90% budget execution, OIC MRA signed</p>
-      </div>
-      <div class="bg-white border border-emerald/20 rounded-xl p-6 card-hover">
-       <span class="text-2xl">🧠</span>
-       <h3 class="font-serif text-xl font-bold mt-3">Learning &amp; Growth</h3>
-       <p class="text-sm text-forest/70 mt-2">100+ Halal officers, 75%+ literacy, 200+ LGU carbon/PES trained</p>
-      </div>
-     </div>
-    </div>
-   </section><!-- SLIDE 9: Implementation Phases -->
-   <section class="slide px-6 py-16 flex flex-col justify-center">
-    <div class="max-w-6xl mx-auto">
-     <p class="eyebrow text-gold mb-4">Chapter 7 · Phases</p>
-     <h2 class="font-serif text-4xl md:text-5xl font-bold mb-4">Three-Phase Architecture</h2>
-     <p class="text-cream/60 font-mono text-sm mb-10">₱120–160B Total Investment</p>
-     <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-      <div class="bg-emerald/40 border border-gold/30 rounded-xl p-6 card-hover">
-       <p class="font-mono text-xs text-gold uppercase">Phase 1 · 2026–2028</p>
-       <p class="font-serif text-2xl font-bold gold-text mt-2">₱35–45B</p>
-       <h3 class="font-semibold mt-3 text-mint">Foundation Building</h3>
-       <p class="text-sm text-cream/60 mt-2">Enact Forestry Code, Operationalize BHB, ZBIP milestones, 1-day digital registration.</p>
-      </div>
-      <div class="bg-emerald/40 border border-gold/30 rounded-xl p-6 card-hover">
-       <p class="font-mono text-xs text-gold uppercase">Phase 2 · 2029–2031</p>
-       <p class="font-serif text-2xl font-bold gold-text mt-2">₱50–65B</p>
-       <h3 class="font-semibold mt-3 text-mint">Acceleration</h3>
-       <p class="text-sm text-cream/60 mt-2">Halal Park operational, REDD+ registered, Islamic banking in all capitals, 5,000 MSMEs certified.</p>
-      </div>
-      <div class="bg-emerald/40 border border-gold/30 rounded-xl p-6 card-hover">
-       <p class="font-mono text-xs text-gold uppercase">Phase 3 · 2032–2035</p>
-       <p class="font-serif text-2xl font-bold gold-text mt-2">₱35–50B</p>
-       <h3 class="font-semibold mt-3 text-mint">Consolidation</h3>
-       <p class="text-sm text-cream/60 mt-2">OIC MRA signed, ₱500M+ carbon revenue, GRDP ₱550B+, Full BIMP-EAGA integration.</p>
-      </div>
-     </div>
-    </div>
-   </section><!-- SLIDE 10: Governance -->
-   <section class="slide grid-overlay px-6 py-16 flex flex-col justify-center">
-    <div class="max-w-4xl mx-auto">
-     <p class="eyebrow text-mint mb-4">Chapter 7 · Governance</p>
-     <h2 class="font-serif text-4xl md:text-5xl font-bold mb-10">Bangsamoro Investment Command Center <span class="gold-text">(BICC)</span></h2>
-     <div class="space-y-5">
-      <div class="flex items-start gap-4">
-       <span class="gold-text text-xl">✦</span>
-       <p class="text-cream/80">Establish BICC for real-time tracking and cross-agency synchronization.</p>
-      </div>
-      <div class="flex items-start gap-4">
-       <span class="gold-text text-xl">✦</span>
-       <p class="text-cream/80">Inter-Agency MOAs to prevent the "Tragedy of the Commons".</p>
-      </div>
-      <div class="flex items-start gap-4">
-       <span class="gold-text text-xl">✦</span>
-       <p class="text-cream/80">Trigger-based budgeting and quarterly MEL Dashboard reviews.</p>
-      </div>
-      <div class="flex items-start gap-4">
-       <span class="gold-text text-xl">✦</span>
-       <p class="text-cream/80">Provincial Equity Mandate: Minimum 30% infrastructure budget for lagging archipelagic provinces.</p>
-      </div>
-     </div>
-    </div>
-   </section><!-- SLIDE 11: Policy Recommendations -->
-   <section class="slide bg-cream text-forest px-6 py-16 flex flex-col justify-center">
-    <div class="max-w-6xl mx-auto">
-     <p class="eyebrow text-emerald mb-4">Chapter 8 · Action</p>
-     <h2 class="font-serif text-4xl md:text-5xl font-bold mb-10">The Call to Action</h2>
-     <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-      <div class="bg-white border border-emerald/20 rounded-xl p-6">
-       <h3 class="font-serif text-lg font-bold text-emerald mb-3">For Policymakers</h3>
-       <ul class="text-sm text-forest/70 space-y-2">
-        <li>• Enact Forestry Code &amp; JMC 2026-01</li>
-        <li>• Fast-track BHIDP</li>
-        <li>• Institutionalize BICC</li>
-       </ul>
-      </div>
-      <div class="bg-white border border-emerald/20 rounded-xl p-6">
-       <h3 class="font-serif text-lg font-bold text-emerald mb-3">For Planners</h3>
-       <ul class="text-sm text-forest/70 space-y-2">
-        <li>• Infrastructure-first sequencing</li>
-        <li>• Provincial value-chain mapping</li>
-        <li>• MSME digitalization</li>
-       </ul>
-      </div>
-      <div class="bg-white border border-emerald/20 rounded-xl p-6">
-       <h3 class="font-serif text-lg font-bold text-emerald mb-3">For Investors</h3>
-       <ul class="text-sm text-forest/70 space-y-2">
-        <li>• Halal agro-processing (Matanog)</li>
-        <li>• Green Economy / REDD+</li>
-        <li>• Islamic Fintech &amp; Eco-tourism</li>
-       </ul>
-      </div>
-     </div>
-    </div>
-   </section><!-- SLIDE 12: Contact -->
-   <section class="slide relative px-6 py-16 flex flex-col justify-center items-center text-center">
-    <div class="gold-glow absolute inset-0 pointer-events-none"></div>
-    <div class="relative z-10 max-w-3xl mx-auto">
-     <p class="eyebrow text-gold mb-6">Invest · Partner · Grow</p>
-     <h2 class="font-serif text-4xl md:text-6xl font-bold mb-6" id="conclusion-title">Invest in the Emerging <span class="gold-text">Bangsamoro</span></h2>
-     <p class="text-lg text-cream/70 mb-8">The window of opportunity is open. The peace dividend is real. Decisive action is now required.</p>
-     <div class="gold-rule w-32 mx-auto mb-8"></div>
-     <p class="text-cream/60 text-sm mb-8" id="contact-info">BOI-MTIT · Cotabato City · <span id="email-display">boi@bangsamoro.gov.ph</span></p>
-     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-      <button class="gold-gradient text-forest font-semibold px-8 py-3 rounded-lg hover:opacity-90 transition-opacity">Download Full Roadmap</button> <button class="border-2 border-gold/50 text-gold px-8 py-3 rounded-lg hover:bg-gold/10 transition-colors">Contact Investment Facilitation</button>
-     </div>
-    </div>
-   </section>
+<body>
+<a href="#s1" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[70] focus:bg-gold focus:text-forest focus:px-3 focus:py-2 focus:rounded">Skip to slides</a>
+<div class="progress" aria-hidden="true"><span id="progress"></span></div>
+
+<header class="topbar">
+  <a href="https://bird-boi.mtit-barmm.com/" class="flex items-center gap-2 rounded-full bg-deep/70 border border-gold/25 pl-1 pr-3 py-1 hover:border-gold/60" aria-label="BIRD 2026–2035 — home">
+    <img src="assets/MTIT-logo-circle.webp" width="30" height="30" alt="" decoding="async" onerror="this.onerror=null;this.src='assets/MTIT-logo-circle.png'">
+    <span class="text-xs font-semibold leading-tight"><span class="gold-text">BIRD</span> 2026–2035<span class="block text-[10px] text-cream/60 font-normal">Presentation slides</span></span>
+  </a>
+  <nav class="hidden md:flex items-center gap-1 text-xs" aria-label="Related">
+    <a class="px-3 py-1.5 rounded-full bg-deep/70 border border-gold/20 hover:border-gold/60" href="report/executive-summary.html">Report</a>
+    <a class="px-3 py-1.5 rounded-full bg-deep/70 border border-gold/20 hover:border-gold/60" href="resources.html">Resources</a>
+    <a class="px-3 py-1.5 rounded-full bg-gold text-forest font-semibold hover:bg-gold-light" href="https://bird-boi.mtit-barmm.com/platform">Open the Platform</a>
+  </nav>
+</header>
+
+<nav class="dots" id="dots" aria-label="Slides"></nav>
+
+<div class="ctl" role="toolbar" aria-label="Slide controls">
+  <button type="button" id="prev" aria-label="Previous slide"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+  <span class="count" id="count" aria-live="polite">01 / 19</span>
+  <button type="button" id="next" aria-label="Next slide"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+  <button type="button" id="ovBtn" aria-label="All slides (O)" aria-expanded="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></button>
+  <button type="button" id="fsBtn" aria-label="Full screen (F)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+  <button type="button" id="printBtn" aria-label="Print or save as PDF"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4v-7h16v7h-2M7 14h10v7H7z"/></svg></button>
+</div>
+
+<div class="overview" id="overview" role="dialog" aria-modal="true" aria-label="All slides">
+  <div class="max-w-[76rem] mx-auto flex items-center justify-between mb-4">
+    <p class="eyebrow text-gold">All slides · press a slide to jump · Esc to close</p>
+    <button type="button" id="ovClose" class="px-3 py-1.5 rounded-full border border-gold/40 text-sm hover:bg-gold/10">Close</button>
   </div>
-  <script>
-    lucide.createIcons();
+  <div class="ov-grid" id="ovGrid"></div>
+</div>
 
-    const defaultConfig = {
-      presentation_title: 'The Emerging Bangsamoro',
-      contact_email: 'boi@bangsamoro.gov.ph',
-      background_color: '#022c22',
-      surface_color: '#064e3b',
-      text_color: '#f7f3eb',
-      primary_action_color: '#c9a84c',
-      secondary_action_color: '#6ee7b7',
-      font_family: 'Cormorant Garamond',
-      font_size: 16
-    };
+<main class="deck" id="deck" aria-roledescription="carousel" aria-label="BIRD 2026–2035 presentation">
 
-    function applyConfig(config) {
-      const app = document.getElementById('app');
-      app.style.color = config.text_color || defaultConfig.text_color;
+<!-- 1 · TITLE -->
+<section class="slide slide-deep" id="s1" data-title="The Emerging Bangsamoro" aria-roledescription="slide">
+  <img src="assets/slides/vision.webp" alt="" class="absolute inset-y-0 right-0 h-full w-full md:w-[54%] object-cover object-right opacity-25 md:opacity-70" decoding="async">
+  <div class="absolute inset-0" style="background:linear-gradient(90deg,#011a12 0%,#011a12 46%,rgba(1,26,18,.55) 64%,rgba(1,26,18,.05) 100%)"></div>
+  <div class="inner">
+    <p class="eyebrow text-gold mb-5 rv">BOI-MTIT · BARMM · Bangsamoro Investment Roadmap Development</p>
+    <h1 class="font-serif font-bold leading-[.98] text-[clamp(2.8rem,1.6rem+5vw,5.8rem)] max-w-4xl rv d1">The Emerging <span class="gold-text">Bangsamoro</span></h1>
+    <p class="font-serif italic text-mint/90 text-[clamp(1.4rem,1rem+1.4vw,2.3rem)] mt-3 rv d2">A hub for resilient and ethical growth · 2026–2035</p>
+    <blockquote class="lede text-cream/80 mt-6 border-l-2 border-gold pl-4 rv d3">By 2035, the Bangsamoro Autonomous Region in Muslim Mindanao will be recognised as Southeast Asia’s leading hub for resilient, ethical, inclusive and sustainable investments.</blockquote>
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mt-10 max-w-4xl rv d4">
+      <div class="card p-4 backdrop-blur-sm"><p class="font-serif text-3xl font-bold gold-text">₱266.59B</p><p class="text-xs text-cream/70 mt-1">GRDP 2025 · five provinces, constant 2018 prices</p></div>
+      <div class="card p-4 backdrop-blur-sm"><p class="font-serif text-3xl font-bold gold-text">₱5.1B</p><p class="text-xs text-cream/70 mt-1">Investment approvals, January–April 2026</p></div>
+      <div class="card p-4 backdrop-blur-sm"><p class="font-serif text-3xl font-bold gold-text">23.5%</p><p class="text-xs text-cream/70 mt-1">Family poverty, full-year 2023 (52.9% in 2018)</p></div>
+      <div class="card p-4 backdrop-blur-sm"><p class="font-serif text-3xl font-bold gold-text">≈4.54M</p><p class="text-xs text-cream/70 mt-1">Population 2024, excluding Sulu</p></div>
+    </div>
+    <p class="mt-10 text-xs text-cream/60 flex items-center gap-2 rv d5"><span class="hint inline-block">↓</span> Scroll, swipe or press → · <kbd class="font-mono">O</kbd> for all slides · <kbd class="font-mono">F</kbd> for full screen</p>
+  </div>
+</section>
 
-      const email = document.getElementById('email-display');
-      if (email) email.textContent = config.contact_email || defaultConfig.contact_email;
+<!-- 2 · WHERE BARMM STANDS -->
+<section class="slide slide-light" id="s2" data-title="Where BARMM stands" aria-roledescription="slide">
+  <div class="inner">
+    <p class="eyebrow text-emerald mb-3 rv">Chapter 1–2 · Context</p>
+    <h2 class="h-slide mb-3 rv d1">Growth is back. The gaps are human and structural.</h2>
+    <p class="lede text-forest/70 mb-8 rv d2">Growth reached 5.0% in 2025 and family poverty more than halved since 2018 — but literacy, power and connectivity still cap what investment can achieve.</p>
+    <div class="grid md:grid-cols-3 gap-5">
+      <div class="card p-5 rv d2">
+        <p class="eyebrow text-emerald/80 mb-3">Economic structure · 2024 GRDP</p>
+        <div class="flex h-9 rounded-lg overflow-hidden text-[11px] font-bold text-forest" role="img" aria-label="Services 42.0 percent, agriculture forestry and fishing 32.4 percent, industry 25.6 percent">
+          <div class="bar-fill flex items-center pl-2" style="width:42%;background:#6ee7b7">42.0</div>
+          <div class="bar-fill flex items-center pl-2" style="width:32.4%;background:#c9a84c">32.4</div>
+          <div class="bar-fill flex items-center pl-2" style="width:25.6%;background:#38bdf8">25.6</div>
+        </div>
+        <div class="flex flex-wrap gap-3 mt-3 text-xs text-forest/70">
+          <span class="flex items-center gap-1"><i class="w-2.5 h-2.5 rounded-sm" style="background:#6ee7b7"></i>Services</span>
+          <span class="flex items-center gap-1"><i class="w-2.5 h-2.5 rounded-sm" style="background:#c9a84c"></i>Agriculture, forestry, fishing</span>
+          <span class="flex items-center gap-1"><i class="w-2.5 h-2.5 rounded-sm" style="background:#38bdf8"></i>Industry</span>
+        </div>
+        <p class="font-serif text-4xl font-bold mt-6 text-emerald">5.0%</p><p class="text-sm text-forest/70">GRDP growth, 2025</p>
+      </div>
+      <div class="card p-5 rv d3">
+        <p class="eyebrow text-emerald/80 mb-3">Poverty incidence · families</p>
+        <svg viewBox="0 0 300 170" class="w-full" role="img" aria-label="Family poverty: 52.9 percent in 2018, 28.0 percent in 2021, 23.5 percent full-year 2023; target below 20 percent by 2035">
+          <line x1="20" y1="150" x2="290" y2="150" stroke="#022c22" stroke-opacity=".2"/>
+          <line x1="20" y1="94" x2="290" y2="94" stroke="#c9a84c" stroke-dasharray="4 4"/><text x="288" y="88" text-anchor="end" font-size="10" fill="#7a5c1e" font-family="Space Mono">&lt;20% target 2035</text>
+          <g font-family="DM Sans" font-weight="700">
+            <rect data-grow="y" style="transform-origin:bottom;transform-box:fill-box;transform:scaleY(0)" x="40" y="10" width="54" height="140" rx="6" fill="#fb7185"/><text x="67" y="30" text-anchor="middle" font-size="14" fill="#fff">52.9</text><text x="67" y="166" text-anchor="middle" font-size="11" fill="#022c22" fill-opacity=".7">2018</text>
+            <rect data-grow="y" style="transform-origin:bottom;transform-box:fill-box;transform:scaleY(0)" x="123" y="76" width="54" height="74" rx="6" fill="#f59e0b"/><text x="150" y="96" text-anchor="middle" font-size="14" fill="#fff">28.0</text><text x="150" y="166" text-anchor="middle" font-size="11" fill="#022c22" fill-opacity=".7">2021</text>
+            <rect data-grow="y" style="transform-origin:bottom;transform-box:fill-box;transform:scaleY(0)" x="206" y="88" width="54" height="62" rx="6" fill="#064e3b"/><text x="233" y="108" text-anchor="middle" font-size="14" fill="#fff">23.5</text><text x="233" y="166" text-anchor="middle" font-size="11" fill="#022c22" fill-opacity=".7">2023</text>
+          </g>
+        </svg>
+        <p class="text-xs text-forest/60 mt-1">Full-year measures, PSA. 2023 is the full-year official figure.</p>
+      </div>
+      <div class="card p-5 rv d4">
+        <p class="eyebrow text-emerald/80 mb-3">Literacy · BARMM vs national, 2024</p>
+        <div class="space-y-4 text-sm">
+          <div><div class="flex justify-between mb-1"><span class="font-semibold">Basic literacy</span><span class="font-mono text-xs">81.0% · nat. 90.0%</span></div>
+            <div class="relative h-3 rounded-full bg-forest/10"><div class="bar-fill absolute inset-y-0 left-0 rounded-full bg-emerald" style="width:81%"></div><div class="absolute -top-1 h-5 w-0.5 bg-gold" style="left:90%"></div></div></div>
+          <div><div class="flex justify-between mb-1"><span class="font-semibold">Functional literacy</span><span class="font-mono text-xs">64.7% · nat. 70.8%</span></div>
+            <div class="relative h-3 rounded-full bg-forest/10"><div class="bar-fill absolute inset-y-0 left-0 rounded-full bg-emerald" style="width:64.7%"></div><div class="absolute -top-1 h-5 w-0.5 bg-gold" style="left:70.8%"></div></div></div>
+        </div>
+        <p class="text-sm text-forest/75 mt-5">Lowest basic literacy of any region. Household electrification is about <strong>39–40%</strong> of potential connections in electric-cooperative areas; broadband coverage is below <strong>30%</strong>.</p>
+        <p class="text-xs text-forest/55 mt-2">Gold tick = national rate. Sources: PSA 2024 FLEMMS; NEA 2023.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-      const resilienceHeadline = document.getElementById('resilience-headline');
-      if (resilienceHeadline) resilienceHeadline.textContent = config.resilience_headline || 'Internal Resilience Drivers';
+<!-- 3 · BEIE -->
+<section class="slide slide-dark grid-overlay" id="s3" data-title="The BEIE Framework" aria-roledescription="slide">
+  <div class="inner grid lg:grid-cols-[1.05fr_1fr] gap-10 items-center">
+    <div>
+      <p class="eyebrow text-mint mb-3 rv">Chapter 2 · Framework</p>
+      <h2 class="h-slide mb-4 rv d1">One ecosystem, not five silos: the <span class="gold-text">BEIE</span></h2>
+      <p class="lede text-cream/75 mb-7 rv d2">The Bangsamoro Economic &amp; Investment Ecosystem maps how value moves through five functional clusters, held together by a cross-cutting operating system. A gap in any ring constrains the whole.</p>
+      <div class="grid grid-cols-2 gap-3 rv d3">
+        <div class="card p-4"><p class="text-sm font-semibold text-gold-light">⚖ Moral Governance</p><p class="text-xs text-cream/65 mt-1">Transparency, accountability, Islamic ethics</p></div>
+        <div class="card p-4"><p class="text-sm font-semibold text-gold-light">🛡 Resilience</p><p class="text-xs text-cream/65 mt-1">Climate, hazards and shocks</p></div>
+        <div class="card p-4"><p class="text-sm font-semibold text-gold-light">🤲 Inclusivity</p><p class="text-xs text-cream/65 mt-1">Islands, women, youth, MSMEs</p></div>
+        <div class="card p-4"><p class="text-sm font-semibold text-gold-light">🕊 Peace &amp; Security</p><p class="text-xs text-cream/65 mt-1">The peace dividend as an asset</p></div>
+      </div>
+    </div>
+    <figure class="rv d2">
+      <svg viewBox="0 0 440 440" class="w-full max-w-[30rem] mx-auto" role="img" aria-label="BEIE rings: Moral Governance at the centre, then Foundations, Transformers, Enablers, Connectors and Financiers">
+        <defs><radialGradient id="core" cx="50%" cy="45%"><stop offset="0" stop-color="#e8c560"/><stop offset="1" stop-color="#7a5c1e"/></radialGradient>
+          <path id="arcF" d="M220 220 m-86 0 a86 86 0 1 1 172 0"/><path id="arcT" d="M220 220 m-118 0 a118 118 0 1 1 236 0"/><path id="arcE" d="M220 220 m-150 0 a150 150 0 1 1 300 0"/><path id="arcC" d="M220 220 m-182 0 a182 182 0 1 1 364 0"/><path id="arcFi" d="M220 220 m-212 0 a212 212 0 1 1 424 0"/></defs>
+        <g fill="none" stroke-width="26">
+          <circle cx="220" cy="220" r="212" stroke="#2dd4bf" stroke-opacity=".22"/>
+          <circle cx="220" cy="220" r="182" stroke="#c084fc" stroke-opacity=".22"/>
+          <circle cx="220" cy="220" r="150" stroke="#38bdf8" stroke-opacity=".22"/>
+          <circle cx="220" cy="220" r="118" stroke="#e8c560" stroke-opacity=".22"/>
+          <circle cx="220" cy="220" r="86" stroke="#34d399" stroke-opacity=".25"/>
+        </g>
+        <g fill="none" stroke-width="2" stroke-dasharray="3 7">
+          <circle class="draw" style="--len:1335" cx="220" cy="220" r="212" stroke="#2dd4bf"/><circle class="draw" style="--len:1145" cx="220" cy="220" r="182" stroke="#c084fc"/><circle class="draw" style="--len:945" cx="220" cy="220" r="150" stroke="#38bdf8"/><circle class="draw" style="--len:745" cx="220" cy="220" r="118" stroke="#e8c560"/><circle class="draw" style="--len:545" cx="220" cy="220" r="86" stroke="#34d399"/>
+        </g>
+        <g font-family="Space Mono" font-size="11" font-weight="700" letter-spacing="2" text-anchor="middle">
+          <text dy="4"><textPath href="#arcF" startOffset="50%" fill="#34d399">FOUNDATIONS</textPath></text>
+          <text dy="4"><textPath href="#arcT" startOffset="50%" fill="#e8c560">TRANSFORMERS</textPath></text>
+          <text dy="4"><textPath href="#arcE" startOffset="50%" fill="#38bdf8">ENABLERS</textPath></text>
+          <text dy="4"><textPath href="#arcC" startOffset="50%" fill="#c084fc">CONNECTORS</textPath></text>
+          <text dy="4"><textPath href="#arcFi" startOffset="50%" fill="#2dd4bf">FINANCIERS</textPath></text>
+        </g>
+        <circle cx="220" cy="220" r="62" fill="url(#core)"/>
+        <text x="220" y="212" text-anchor="middle" font-size="24" fill="#022c22">⚖</text>
+        <text x="220" y="236" text-anchor="middle" font-family="DM Sans" font-weight="700" font-size="12" fill="#022c22">MORAL</text>
+        <text x="220" y="251" text-anchor="middle" font-family="DM Sans" font-weight="700" font-size="12" fill="#022c22">GOVERNANCE</text>
+      </svg>
+      <figcaption class="src text-center mt-2">Source: BIRD Report Chapter 2 · Strat Planner Pro (Silva, 2026)</figcaption>
+    </figure>
+  </div>
+</section>
 
-      const weaknessesHeadline = document.getElementById('weaknesses-headline');
-      if (weaknessesHeadline) weaknessesHeadline.textContent = config.weaknesses_headline || 'Internal Risk Exposure';
+<!-- 4 · CLUSTERS -->
+<section class="slide slide-deep" id="s4" data-title="Five functional clusters" aria-roledescription="slide">
+  <div class="inner">
+    <p class="eyebrow text-gold mb-3 rv">Chapter 2 · Table 2-5</p>
+    <h2 class="h-slide mb-3 rv d1">Five clusters — and the urgency outruns readiness in every one</h2>
+    <p class="lede text-cream/70 mb-8 rv d2">Stakeholders rated each cluster’s readiness and urgency (1–5). The gap is widest in Enablers, the binding cluster.</p>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-4" id="clusterCards"></div>
+    <p class="src mt-6 rv d5">BIRD Validation Survey (2026), n = 76 consented responses; 63–73 valid answers per cluster. Dot = readiness, ring = urgency.</p>
+  </div>
+</section>
 
-      const opportunitiesHeadline = document.getElementById('opportunities-headline');
-      if (opportunitiesHeadline) opportunitiesHeadline.textContent = config.opportunities_headline || 'External Resilience Drivers';
+<!-- 5 · THROUGHPUT -->
+<section class="slide slide-dark grid-overlay" id="s5" data-title="The throughput reality" aria-roledescription="slide">
+  <div class="inner">
+    <p class="eyebrow text-mint mb-3 rv">Chapter 2 · Table 2-16</p>
+    <h2 class="h-slide mb-3 rv d1">Gaps multiply along the chain: <span class="gold-text">69% ready</span> becomes <span class="gold-text">11.5% throughput</span></h2>
+    <p class="lede text-cream/70 mb-8 rv d2">Value passes through the clusters in sequence, so readiness gaps compound instead of averaging out. The weakest link caps the whole system.</p>
+    <div class="card p-5 md:p-7 rv d3">
+      <svg id="throughput" viewBox="0 0 1000 300" class="w-full" role="img" aria-label="Cumulative throughput: Foundations 69.0 percent, Enablers 46.0, Transformers 31.2, Connectors 22.6, Financiers 16.0, operating systems applied 11.5 percent"></svg>
+    </div>
+    <p class="src mt-4 rv d4">Readiness ratings from the BIRD Validation Survey (2026). The multiplicative model is an illustrative systems heuristic, not an econometric estimate.</p>
+  </div>
+</section>
 
-      const threatsHeadline = document.getElementById('threats-headline');
-      if (threatsHeadline) threatsHeadline.textContent = config.threats_headline || 'External Vulnerability Factors';
-    }
+<!-- 6 · SWOT OVERVIEW -->
+<section class="slide slide-light" id="s6" data-title="Quantified SWOT" aria-roledescription="slide">
+  <div class="inner">
+    <p class="eyebrow text-emerald mb-3 rv">Chapter 3 · Table 3-2</p>
+    <h2 class="h-slide mb-3 rv d1">A scored SWOT, not a list: 55 factors rated by stakeholders</h2>
+    <p class="lede text-forest/70 mb-7 rv d2">Each factor was rated for Impact and Likelihood (1–5) in the Validation Survey and scored with a formula suited to its family.</p>
+    <div class="grid md:grid-cols-2 gap-4" id="swotQuad"></div>
+    <p class="src mt-5 rv d5">Register: 14 strengths, 14 weaknesses, 14 opportunities, 13 threats. Cluster codes: F Foundations · T Transformers · E Enablers · C Connectors · Fi Financiers · OS Operating systems.</p>
+  </div>
+</section>
 
-    window.elementSdk.init({
-      defaultConfig,
-      onConfigChange: async (config) => { applyConfig(config); },
-      mapToCapabilities: (config) => ({
-        recolorables: [
-          { get: () => config.background_color || defaultConfig.background_color, set: (v) => { config.background_color = v; window.elementSdk.setConfig({ background_color: v }); } },
-          { get: () => config.surface_color || defaultConfig.surface_color, set: (v) => { config.surface_color = v; window.elementSdk.setConfig({ surface_color: v }); } },
-          { get: () => config.text_color || defaultConfig.text_color, set: (v) => { config.text_color = v; window.elementSdk.setConfig({ text_color: v }); } },
-          { get: () => config.primary_action_color || defaultConfig.primary_action_color, set: (v) => { config.primary_action_color = v; window.elementSdk.setConfig({ primary_action_color: v }); } },
-          { get: () => config.secondary_action_color || defaultConfig.secondary_action_color, set: (v) => { config.secondary_action_color = v; window.elementSdk.setConfig({ secondary_action_color: v }); } }
-        ],
-        borderables: [],
-        fontEditable: {
-          get: () => config.font_family || defaultConfig.font_family,
-          set: (v) => { config.font_family = v; window.elementSdk.setConfig({ font_family: v }); }
-        },
-        fontSizeable: {
-          get: () => config.font_size || defaultConfig.font_size,
-          set: (v) => { config.font_size = v; window.elementSdk.setConfig({ font_size: v }); }
-        }
-      }),
-      mapToEditPanelValues: (config) => new Map([
-        ['presentation_title', config.presentation_title || defaultConfig.presentation_title],
-        ['contact_email', config.contact_email || defaultConfig.contact_email],
-        ['resilience_headline', config.resilience_headline || 'Internal Resilience Drivers'],
-        ['weaknesses_headline', config.weaknesses_headline || 'Internal Risk Exposure'],
-        ['opportunities_headline', config.opportunities_headline || 'External Resilience Drivers'],
-        ['threats_headline', config.threats_headline || 'External Vulnerability Factors']
-      ])
+<!-- 7 · S + O -->
+<section class="slide slide-light" id="s7" data-title="Strengths and opportunities" aria-roledescription="slide">
+  <div class="inner">
+    <p class="eyebrow text-emerald mb-3 rv">Chapter 3 · Resilience drivers</p>
+    <h2 class="h-slide mb-7 rv d1">What BARMM can build on</h2>
+    <div class="grid lg:grid-cols-2 gap-6">
+      <div class="card p-5 rv d2"><div class="flex items-baseline justify-between mb-3"><h3 class="font-serif text-2xl font-bold text-emerald">Strengths</h3><span class="font-mono text-xs text-forest/60">RI = (I × L) / 5 · scale 0–5</span></div><div id="barsS"></div></div>
+      <div class="card p-5 rv d3"><div class="flex items-baseline justify-between mb-3"><h3 class="font-serif text-2xl font-bold text-emerald">Opportunities</h3><span class="font-mono text-xs text-forest/60">RI = √(I × L) · scale 0–5</span></div><div id="barsO"></div></div>
+    </div>
+    <p class="src mt-5 rv d4">Top ten of each family, BIRD Report Table 3-2. Bar colour = BEIE cluster.</p>
+  </div>
+</section>
+
+<!-- 8 · W + T -->
+<section class="slide slide-light" id="s8" data-title="Weaknesses and threats" aria-roledescription="slide">
+  <div class="inner">
+    <p class="eyebrow text-red-600 mb-3 rv">Chapter 3 · Risk exposure</p>
+    <h2 class="h-slide mb-7 rv d1">What holds the system back — mostly in <span style="color:#0284c7">Enablers</span></h2>
+    <div class="grid lg:grid-cols-2 gap-6">
+      <div class="card p-5 rv d2"><div class="flex items-baseline justify-between mb-3"><h3 class="font-serif text-2xl font-bold text-red-700">Weaknesses</h3><span class="font-mono text-xs text-forest/60">Risk = I × L · scale 1–25</span></div><div id="barsW"></div></div>
+      <div class="card p-5 rv d3"><div class="flex items-baseline justify-between mb-3"><h3 class="font-serif text-2xl font-bold text-red-700">Threats</h3><span class="font-mono text-xs text-forest/60">VI = (I² × L) / 25 · scale 0–5</span></div><div id="barsT"></div></div>
+    </div>
+    <p class="src mt-5 rv d4">Top ten of each family, BIRD Report Table 3-2. Seven of the ten highest weakness risks sit in Enablers.</p>
+  </div>
+</section>
+
+<!-- 9 · ARCHETYPES -->
+<section class="slide slide-dark grid-overlay" id="s9" data-title="Systems archetypes" aria-roledescription="slide">
+  <div class="inner">
+    <p class="eyebrow text-mint mb-3 rv">Chapter 2 · Systems diagnosis</p>
+    <h2 class="h-slide mb-3 rv d1">Six recurring traps — validated by stakeholders</h2>
+    <p class="lede text-cream/70 mb-7 rv d2">Each cluster behaves like a known systems archetype. Respondents rated how accurately each describes BARMM.</p>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4" id="archCards"></div>
+    <div class="mt-6 flex flex-wrap items-center gap-3 rv d5">
+      <a href="https://bird-boi.mtit-barmm.com/platform" class="text-sm px-4 py-2 rounded-full bg-gold text-forest font-semibold hover:bg-gold-light">Explore the interactive causal loop diagrams →</a>
+      <span class="src">Share rating each archetype “very” or “somewhat” accurate for its cluster. BIRD Validation Survey (2026).</span>
+    </div>
+  </div>
+</section>
+
+<!-- 10 · ICEBERG -->
+<section class="slide slide-light" id="s10" data-title="Below the waterline" aria-roledescription="slide">
+  <div class="inner grid lg:grid-cols-[1.1fr_1fr] gap-8 items-center">
+    <figure class="rv d1 order-2 lg:order-1">
+      <img src="assets/slides/iceberg.webp" alt="Iceberg model: events above the waterline, then patterns, structures and mental models below" class="w-full rounded-2xl shadow-lg" loading="lazy" decoding="async" width="1400" height="760">
+      <figcaption class="src mt-2">85% of respondents agreed the Iceberg Model describes BARMM’s investment system (mean 4.26 / 5).</figcaption>
+    </figure>
+    <div class="order-1 lg:order-2">
+      <p class="eyebrow text-emerald mb-3 rv">Chapter 2 · A.5 Deep presencing</p>
+      <h2 class="h-slide mb-5 rv d1">Change the structures and beliefs, not just the events</h2>
+      <ol class="space-y-3">
+        <li class="card p-4 rv d2"><p class="chip bg-sky-100 text-sky-800">1 · EVENTS</p><p class="text-sm mt-1.5 text-forest/80">Approvals rise; capital arrives with incentives and leaves when they end; budget execution stays below 80%.</p></li>
+        <li class="card p-4 rv d3"><p class="chip bg-emerald-100 text-emerald-800">2 · PATTERNS</p><p class="text-sm mt-1.5 text-forest/80">Surges then slowdowns; gaps between announcement and delivery; recurring certification and aftercare delays.</p></li>
+        <li class="card p-4 rv d4"><p class="chip bg-amber-100 text-amber-800">3 · STRUCTURES</p><p class="text-sm mt-1.5 text-forest/80">Incentives decoupled from capacity; fragmented delivery; weak feedback from investors to policy.</p></li>
+        <li class="card p-4 rv d5 border-2 !border-gold"><p class="chip bg-forest text-gold-light">4 · MENTAL MODELS · HIGHEST LEVERAGE</p><p class="text-sm mt-1.5 text-forest/80">“Incentives first” and “approvals = success”. The shift is to <strong>governance first</strong>, measured by retention, impact and inclusion.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 11 · STRATEGY -->
+<section class="slide slide-deep" id="s11" data-title="Choosing the strategy" aria-roledescription="slide">
+  <div class="inner grid lg:grid-cols-2 gap-10 items-center">
+    <div>
+      <p class="eyebrow text-gold mb-3 rv">Chapter 3 · Tables 3-8 and 3-9</p>
+      <h2 class="h-slide mb-4 rv d1">The Integrated Ecosystem Development Strategy <span class="gold-text">(IEDS)</span></h2>
+      <p class="lede text-cream/70 mb-7 rv d2">Four strategic options were scored on seven weighted criteria. IEDS ranks first under every weighting tested, because it is the only option that works on all clusters at once.</p>
+      <div class="space-y-3 rv d3" id="optionBars"></div>
+      <p class="src mt-4 rv d4">Composite = Σ(score × weight). HEDS: halal-led · IFES: Islamic finance-led · GEMS: green economy-led.</p>
+    </div>
+    <figure class="card p-5 rv d2">
+      <svg id="radar" viewBox="-50 0 520 380" class="w-full" role="img" aria-label="Radar chart of the seven criteria scores for IEDS compared with HEDS"></svg>
+      <div class="flex justify-center gap-5 text-xs text-cream/75 mt-1">
+        <span class="flex items-center gap-1.5"><i class="w-3 h-3 rounded-sm bg-gold"></i>IEDS · 8.83</span>
+        <span class="flex items-center gap-1.5"><i class="w-3 h-3 rounded-sm border-2 border-mint"></i>HEDS · 7.53 (runner-up)</span>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<!-- 12 · LEVERAGE POINTS -->
+<section class="slide slide-dark grid-overlay" id="s12" data-title="Five Critical Leverage Points" aria-roledescription="slide">
+  <div class="inner">
+    <p class="eyebrow text-mint mb-3 rv">Chapter 3 · Section B</p>
+    <h2 class="h-slide mb-3 rv d1">Five Critical Leverage Points</h2>
+    <p class="lede text-cream/70 mb-8 rv d2">Where a small, well-placed intervention shifts the whole system. Each one weakens a named archetype.</p>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
+      <div class="card p-5 rv d1"><p class="font-serif text-5xl font-bold gold-text">LP1</p><h3 class="font-semibold mt-2">Halal certification integrity</h3><p class="text-xs text-cream/60 mt-2">OIC/SMIIC accreditation as the market-access gateway</p><p class="chip mt-4 bg-white/10 text-mint">vs Fixes that Fail</p></div>
+      <div class="card p-5 rv d2"><p class="font-serif text-5xl font-bold gold-text">LP2</p><h3 class="font-semibold mt-2">Infrastructure–energy–connectivity nexus</h3><p class="text-xs text-cream/60 mt-2">Raise the ceiling: power, ports, broadband, skills</p><p class="chip mt-4 bg-white/10 text-mint">vs Limits to Growth</p></div>
+      <div class="card p-5 rv d3"><p class="font-serif text-5xl font-bold gold-text">LP3</p><h3 class="font-semibold mt-2">Governance–investor confidence</h3><p class="text-xs text-cream/60 mt-2">Facilitation, aftercare and moral governance</p><p class="chip mt-4 bg-white/10 text-mint">vs Growth &amp; Underinvestment</p></div>
+      <div class="card p-5 rv d4"><p class="font-serif text-5xl font-bold gold-text">LP4</p><h3 class="font-semibold mt-2">Islamic finance ecosystem</h3><p class="text-xs text-cream/60 mt-2">Institutions, products, literacy, pipelines</p><p class="chip mt-4 bg-white/10 text-mint">vs Shifting the Burden</p></div>
+      <div class="card p-5 rv d5"><p class="font-serif text-5xl font-bold gold-text">LP5</p><h3 class="font-semibold mt-2">Green economy revenue</h3><p class="text-xs text-cream/60 mt-2">Forestry Code, PES and carbon revenue for LGUs</p><p class="chip mt-4 bg-white/10 text-mint">vs Tragedy of the Commons</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 13 · GRDP PATH -->
+<section class="slide slide-light" id="s13" data-title="The growth path to 2035" aria-roledescription="slide">
+  <div class="inner">
+    <p class="eyebrow text-emerald mb-3 rv">Chapter 4 · Table 4-2 · Table 7.6</p>
+    <h2 class="h-slide mb-3 rv d1">Doubling the economy: ₱266.59B to <span style="color:#7a5c1e">₱550B+</span> by 2035</h2>
+    <p class="lede text-forest/70 mb-6 rv d2">A constant path of about 7.5% a year from the five-province 2025 base, with two gates to test progress.</p>
+    <div class="card p-4 md:p-6 rv d3"><svg id="grdp" viewBox="0 0 1000 380" class="w-full" role="img" aria-label="GRDP path: 266.59 billion pesos in 2025, 331 billion by 2028, 383 billion by 2030 and 550 billion or more by 2035, constant 2018 prices"></svg></div>
+    <p class="src mt-4 rv d4">₱B at constant 2018 prices, five provinces. Milestones: ₱331B (2028 gate), ₱383B (2030 checkpoint). Total investment requirement ₱0.99–1.13 trillion (ICOR 3.5–4.0).</p>
+  </div>
+</section>
+
+<!-- 14 · TARGETS -->
+<section class="slide slide-deep" id="s14" data-title="2035 targets" aria-roledescription="slide">
+  <div class="inner">
+    <p class="eyebrow text-gold mb-3 rv">Chapters 3–5 · KPI architecture</p>
+    <h2 class="h-slide mb-3 rv d1">From today’s baseline to 2035</h2>
+    <p class="lede text-cream/70 mb-7 rv d2">Headline targets, benchmarked to OIC/SMIIC, ESG, the PDP and the SDGs.</p>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3" id="targets"></div>
+    <p class="src mt-5 rv d5">Several baselines are flagged for verification before adoption (Chapter 7, Table 7.6). Halal certification benchmark: Malaysia, 15 days.</p>
+  </div>
+</section>
+
+<!-- 15 · BSC -->
+<section class="slide slide-light" id="s15" data-title="Balanced Scorecard" aria-roledescription="slide">
+  <div class="inner">
+    <p class="eyebrow text-emerald mb-3 rv">Chapter 5 · Balanced Scorecard</p>
+    <h2 class="h-slide mb-3 rv d1">How capabilities become results</h2>
+    <p class="lede text-forest/70 mb-8 rv d2">27 strategic objectives across four perspectives, read as a causal chain from learning to financial results.</p>
+    <div class="grid lg:grid-cols-4 gap-3 items-stretch relative">
+      <div class="card p-5 rv d1 border-t-4 !border-t-sky-500"><p class="eyebrow text-sky-700">Learning &amp; Growth · 20%</p><p class="text-sm mt-3 text-forest/80">Functional literacy 75%+ · 200+ LGU staff trained on carbon and PES · halal and Islamic finance expertise</p></div>
+      <div class="card p-5 rv d2 border-t-4 !border-t-emerald-600"><p class="eyebrow text-emerald-700">Internal Process · 25%</p><p class="text-sm mt-3 text-forest/80">One-day digital business registration · budget execution above 90% · OIC/SMIIC mutual recognition</p></div>
+      <div class="card p-5 rv d3 border-t-4 !border-t-amber-500"><p class="eyebrow text-amber-700">Stakeholder · 25%</p><p class="text-sm mt-3 text-forest/80">85%+ investment retention · poverty below 20% · at least 20,000 jobs</p></div>
+      <div class="card p-5 rv d4 border-t-4 !border-t-[#7a5c1e]"><p class="eyebrow" style="color:#7a5c1e">Financial · 30%</p><p class="text-sm mt-3 text-forest/80">₱15B+ approvals a year · ₱40B+ exports · ₱20B+ Islamic banking assets · ₱550B+ GRDP</p></div>
+      <svg class="hidden lg:block absolute inset-x-0 -bottom-9 w-full h-8 pointer-events-none" viewBox="0 0 1000 30" preserveAspectRatio="none" aria-hidden="true"><path class="draw" style="--len:1000" d="M60 15 H950" stroke="#c9a84c" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c9a84c"/></marker></defs></svg>
+    </div>
+    <p class="src mt-12 rv d5">Weights are a proposed management convention, not a causal estimate (Chapter 5).</p>
+  </div>
+</section>
+
+<!-- 16 · PHASES -->
+<section class="slide slide-dark grid-overlay" id="s16" data-title="Three phases" aria-roledescription="slide">
+  <div class="inner">
+    <p class="eyebrow text-gold mb-3 rv">Chapter 1 · Table 1-2 · Chapter 6</p>
+    <h2 class="h-slide mb-3 rv d1">Three phases, sequenced so each unlocks the next</h2>
+    <p class="lede text-cream/70 mb-8 rv d2">An indicative public catalytic envelope of <strong class="text-gold-light">₱120–160B</strong> — a planning parameter, not an appropriation — to leverage about 6–9× in total investment.</p>
+    <div class="grid lg:grid-cols-3 gap-4">
+      <article class="card p-5 rv d2"><div class="flex items-center justify-between"><p class="chip bg-gold text-forest">PHASE 1 · 2026–2028</p><p class="font-serif text-2xl font-bold gold-text">₱35–45B</p></div>
+        <div class="h-2 rounded-full bg-white/10 mt-3"><div class="bar-fill h-full rounded-full bg-gold" style="width:62%"></div></div>
+        <h3 class="font-semibold text-mint mt-4">Foundation Building · governance and enablers</h3>
+        <ul class="text-sm text-cream/75 mt-2 space-y-1.5 list-disc pl-4"><li>Enact the Forestry Code; sign JMC No. 2026-01</li><li>Operationalise OIC/SMIIC-aligned halal certification</li><li>One-day digital business registration</li><li>Advance the Zamboanga–Basilan interconnection; establish BIF-Net</li></ul></article>
+      <article class="card p-5 rv d3"><div class="flex items-center justify-between"><p class="chip bg-gold text-forest">PHASE 2 · 2029–2031</p><p class="font-serif text-2xl font-bold gold-text">₱50–65B</p></div>
+        <div class="h-2 rounded-full bg-white/10 mt-3"><div class="bar-fill h-full rounded-full bg-gold" style="width:100%"></div></div>
+        <h3 class="font-semibold text-mint mt-4">Acceleration · transformers and green economy</h3>
+        <ul class="text-sm text-cream/75 mt-2 space-y-1.5 list-disc pl-4"><li>Operationalise the Bangsamoro Halal Park</li><li>Register REDD+; activate payments for ecosystem services</li><li>Islamic banking in all provincial capitals</li><li>Cold-chain and logistics hubs; functional literacy towards 70%</li></ul></article>
+      <article class="card p-5 rv d4"><div class="flex items-center justify-between"><p class="chip bg-gold text-forest">PHASE 3 · 2032–2035</p><p class="font-serif text-2xl font-bold gold-text">₱35–50B</p></div>
+        <div class="h-2 rounded-full bg-white/10 mt-3"><div class="bar-fill h-full rounded-full bg-gold" style="width:69%"></div></div>
+        <h3 class="font-semibold text-mint mt-4">Consolidation &amp; global integration</h3>
+        <ul class="text-sm text-cream/75 mt-2 space-y-1.5 list-disc pl-4"><li>OIC endorsement and an SMIIC mutual recognition arrangement</li><li>₱500M+ annual green revenue; deeper BIMP-EAGA integration</li><li>₱550B+ GRDP; poverty below 20%</li><li>90% electrification (100% by 2040); 85% broadband</li></ul></article>
+    </div>
+    <p class="src mt-5 rv d5">Bars scaled to the upper end of each envelope. Total investment requirement ₱0.99–1.13 trillion.</p>
+  </div>
+</section>
+
+<!-- 17 · GOVERNANCE -->
+<section class="slide slide-deep" id="s17" data-title="Delivery and governance" aria-roledescription="slide">
+  <div class="inner grid lg:grid-cols-[1fr_1.1fr] gap-10 items-center">
+    <div>
+      <p class="eyebrow text-mint mb-3 rv">Chapters 6–7 · Delivery</p>
+      <h2 class="h-slide mb-4 rv d1">Delivery that learns as it goes</h2>
+      <p class="lede text-cream/70 rv d2">A coordination network, a single performance hub and a quarterly review rhythm — so that evidence, not announcements, steers the roadmap.</p>
+    </div>
+    <ol class="space-y-3">
+      <li class="card p-4 flex gap-4 rv d1"><span class="font-serif text-3xl font-bold gold-text w-8 shrink-0">1</span><div><h3 class="font-semibold">BIF-Net coordination</h3><p class="text-sm text-cream/70">One investment facilitation network with shared protocols across ministries and LGUs.</p></div></li>
+      <li class="card p-4 flex gap-4 rv d2"><span class="font-serif text-3xl font-bold gold-text w-8 shrink-0">2</span><div><h3 class="font-semibold">Investment Command Center (BICC) as a function</h3><p class="text-sm text-cream/70">Real-time tracking and performance management — a delivery unit, not another approval body.</p></div></li>
+      <li class="card p-4 flex gap-4 rv d3"><span class="font-serif text-3xl font-bold gold-text w-8 shrink-0">3</span><div><h3 class="font-semibold">Inter-agency agreements on shared resources</h3><p class="text-sm text-cream/70">Joint management of watersheds, fisheries and forests, against the Tragedy of the Commons.</p></div></li>
+      <li class="card p-4 flex gap-4 rv d4"><span class="font-serif text-3xl font-bold gold-text w-8 shrink-0">4</span><div><h3 class="font-semibold">Quarterly MEL reviews and trigger-based budgeting</h3><p class="text-sm text-cream/70">Report against fixed 2035 targets, so goals do not drift.</p></div></li>
+      <li class="card p-4 flex gap-4 rv d5"><span class="font-serif text-3xl font-bold gold-text w-8 shrink-0">5</span><div><h3 class="font-semibold">Provincial equity</h3><p class="text-sm text-cream/70">Proposed minimum 30% allocation for lagging and island areas — to be validated before adoption (Chapter 7).</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 18 · CALL TO ACTION -->
+<section class="slide slide-light" id="s18" data-title="The call to action" aria-roledescription="slide">
+  <div class="inner">
+    <p class="eyebrow text-emerald mb-3 rv">Chapter 7 · Policy recommendations</p>
+    <h2 class="h-slide mb-8 rv d1">The call to action</h2>
+    <div class="grid md:grid-cols-3 gap-5">
+      <div class="card p-6 rv d2"><p class="text-3xl" aria-hidden="true">🏛</p><h3 class="font-serif text-2xl font-bold text-emerald mt-2 mb-3">For policymakers</h3><ul class="text-sm text-forest/80 space-y-2"><li>• Enact the Forestry Code; sign JMC No. 2026-01</li><li>• Fast-track the Bangsamoro Halal Industry Development Plan</li><li>• Institutionalise BIF-Net and the BICC function</li></ul></div>
+      <div class="card p-6 rv d3"><p class="text-3xl" aria-hidden="true">🧭</p><h3 class="font-serif text-2xl font-bold text-emerald mt-2 mb-3">For planners</h3><ul class="text-sm text-forest/80 space-y-2"><li>• Sequence infrastructure ahead of scale-up</li><li>• Map provincial value chains</li><li>• Digitalise MSMEs and investment services</li></ul></div>
+      <div class="card p-6 rv d4"><p class="text-3xl" aria-hidden="true">📈</p><h3 class="font-serif text-2xl font-bold text-emerald mt-2 mb-3">For investors</h3><ul class="text-sm text-forest/80 space-y-2"><li>• Halal agro-processing at the Bangsamoro Halal Park (Matanog)</li><li>• Green economy, PES and REDD+</li><li>• Islamic fintech and eco-tourism</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- 19 · CLOSE -->
+<section class="slide slide-deep" id="s19" data-title="Invest in the Emerging Bangsamoro" aria-roledescription="slide">
+  <img src="assets/slides/beie.webp" alt="" class="absolute inset-0 w-full h-full object-cover opacity-[.07] blur-[3px] scale-105" loading="lazy" decoding="async">
+  <div class="inner text-center">
+    <p class="eyebrow text-gold mb-5 rv">Invest · Partner · Grow</p>
+    <h2 class="font-serif font-bold text-[clamp(2.4rem,1.4rem+4vw,4.8rem)] leading-tight rv d1">Invest in the Emerging <span class="gold-text">Bangsamoro</span></h2>
+    <p class="lede text-cream/75 mx-auto mt-5 rv d2">The window of opportunity is open. The peace dividend is real. Decisive, sequenced action is now required.</p>
+    <div class="mx-auto my-8 h-0.5 w-32" style="background:linear-gradient(90deg,transparent,#c9a84c,transparent)"></div>
+    <p class="text-cream/70 text-sm rv d3">BOI-MTIT · Cotabato City · <a class="underline decoration-gold/50 hover:text-gold-light" href="mailto:boi@bangsamoro.gov.ph">boi@bangsamoro.gov.ph</a></p>
+    <div class="flex flex-col sm:flex-row gap-3 justify-center mt-8 rv d4">
+      <a href="report/executive-summary.html" class="px-7 py-3 rounded-lg font-semibold text-forest" style="background:linear-gradient(135deg,#7a5c1e,#c9a84c,#e8c560)">Read the roadmap</a>
+      <a href="https://bird-boi.mtit-barmm.com/platform" class="px-7 py-3 rounded-lg border-2 border-gold/60 text-gold-light hover:bg-gold/10">Open the Platform</a>
+      <a href="contact.html" class="px-7 py-3 rounded-lg border-2 border-cream/25 text-cream hover:bg-white/5">Contact investment facilitation</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  var CL = { F: 'var(--c-F)', T: 'var(--c-T)', E: 'var(--c-E)', C: 'var(--c-C)', Fi: 'var(--c-Fi)', OS: 'var(--c-OS)' };
+  var CLHEX = { F: '#10b981', T: '#c9a84c', E: '#0ea5e9', C: '#a855f7', Fi: '#14b8a6', OS: '#f43f5e' };
+  var NS = 'http://www.w3.org/2000/svg';
+  function el(tag, attrs, parent, text) {
+    var e = document.createElementNS(NS, tag);
+    for (var k in attrs) e.setAttribute(k, attrs[k]);
+    if (text != null) e.textContent = text;
+    if (parent) parent.appendChild(e);
+    return e;
+  }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+
+  // ── Data (BIRD Report: Table 2-5, Table 2-16, Table 3-2, Tables 3-8/3-9, Table 4-2) ──
+  var CLUSTERS = [
+    { code: 'F', name: 'Foundations', sub: 'Agriculture, fisheries, forestry, energy, environment', ready: 3.45, urg: 3.70, arch: 'Tragedy of the Commons', icon: 'M12 21V10M12 10C12 6 9 4 5 4c0 4 3 6 7 6zm0 0c0-4 3-6 7-6 0 4-3 6-7 6z' },
+    { code: 'T', name: 'Transformers', sub: 'Halal manufacturing, agro-processing, logistics', ready: 3.40, urg: 3.69, arch: 'Growth and Underinvestment', icon: 'M3 21V11l5 3V11l5 3V7l8 4v10H3zM7 17h2m3 0h2m3 0h2' },
+    { code: 'E', name: 'Enablers', sub: 'Infrastructure, power, digital, health, skills', ready: 3.33, urg: 4.04, arch: 'Limits to Growth', icon: 'M13 2L4 14h7l-1 8 9-12h-7l1-8z' },
+    { code: 'C', name: 'Connectors', sub: 'Trade, tourism, BIMP-EAGA, digital links', ready: 3.61, urg: 3.94, arch: 'Success to the Successful', icon: 'M12 3a9 9 0 100 18 9 9 0 000-18zM3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18' },
+    { code: 'Fi', name: 'Financiers', sub: 'Islamic banking, takaful, waqf, microfinance', ready: 3.55, urg: 3.88, arch: 'Shifting the Burden', icon: 'M4 10h16M6 10v8m4-8v8m4-8v8m4-8v8M3 21h18M12 3l9 5H3l9-5z' }
+  ];
+  var CHAIN = [['C1 Foundations', 3.45, 69.0, 69.0], ['C3 Enablers', 3.33, 66.6, 46.0], ['C2 Transformers', 3.40, 68.0, 31.2], ['C4 Connectors', 3.61, 72.2, 22.6], ['C5 Financiers', 3.55, 71.0, 16.0], ['Operating systems', 3.58, 71.6, 11.5]];
+  var SWOT = {
+    S: [['Seaweed dominance', 3.71, 'F'], ['Agriculture, fisheries and forestry base', 3.69, 'F'], ['Cultural heritage', 3.59, 'T'], ['Peace dividend', 3.50, 'OS'], ['BIMP-EAGA location', 3.50, 'C'], ['Policy recognition', 3.45, 'OS'], ['Polloc Freeport', 3.43, 'T'], ['Young population', 3.37, 'E'], ['Domestic halal demand', 3.36, 'T'], ['Islamic finance framework', 3.29, 'Fi']],
+    W: [['Low literacy', 18.19, 'E'], ['Malnutrition', 17.84, 'E'], ['Infrastructure deficits', 17.41, 'E'], ['Poverty', 17.15, 'E'], ['Skills mismatch', 16.96, 'E'], ['Underspending', 16.85, 'OS'], ['Low technology adoption', 16.62, 'E'], ['Cold chain gaps', 16.42, 'T'], ['Weak market linkages', 16.41, 'T'], ['Land tenure', 15.92, 'F']],
+    O: [['Global halal market', 4.13, 'C'], ['Renewable energy investment', 4.12, 'F'], ['Digital leapfrogging', 4.10, 'E'], ['BIMP-EAGA integration', 4.08, 'C'], ['ASEAN halal economy', 4.05, 'C'], ['Climate-adaptation finance', 4.03, 'OS'], ['Mindanao–Sabah landbridge', 4.02, 'C'], ['Payment for ecosystem services', 3.99, 'F'], ['Islamic finance ecosystem', 3.99, 'Fi'], ['Forestry Code', 3.97, 'F']],
+    T: [['Security incidents', 3.20, 'OS'], ['Commodity price volatility', 3.19, 'C'], ['Climate change', 3.14, 'OS'], ['Infrastructure cost overruns', 3.07, 'E'], ['Drifting goals', 3.03, 'OS'], ['National coordination gaps', 2.91, 'OS'], ['Halal hub competition', 2.88, 'C'], ['Economic downturn', 2.86, 'C'], ['Political transition', 2.85, 'OS'], ['Cyber insecurity', 2.80, 'E']]
+  };
+  var ARCH = [
+    { cl: 'OS', cluster: 'Operating systems', name: 'Fixes that Fail', pct: 96, very: 37, loops: ['B', 'R'], lev: 'Tie incentives to performance; publish delivery data.' },
+    { cl: 'F', cluster: 'C1 Foundations', name: 'Tragedy of the Commons', pct: 99, very: 55, loops: ['R', 'B'], lev: 'Co-manage watersheds and fisheries; price ecological risk.' },
+    { cl: 'T', cluster: 'C2 Transformers', name: 'Growth and Underinvestment', pct: 95, very: 51, loops: ['R', 'B'], lev: 'Invest ahead of demand in certification, labs and cold chain.' },
+    { cl: 'E', cluster: 'C3 Enablers', name: 'Limits to Growth', pct: 99, very: 46, loops: ['R', 'B'], lev: 'Sequence power, connectivity and skills before scale-up.' },
+    { cl: 'C', cluster: 'C4 Connectors', name: 'Success to the Successful', pct: 99, very: 39, loops: ['R', 'R'], lev: 'Design corridors for inclusion; track performance by province.' },
+    { cl: 'Fi', cluster: 'C5 Financiers', name: 'Shifting the Burden', pct: 96, very: 28, loops: ['B', 'B', 'R'], lev: 'Build Islamic finance institutions, not permanent stopgaps.' }
+  ];
+  var OPTIONS = [['IEDS', 'Integrated Ecosystem Development', 8.83], ['HEDS', 'Halal Ecosystem Development', 7.53], ['IFES', 'Islamic Finance Ecosystem', 7.46], ['GEMS', 'Green Economy Mainstreaming', 7.16]];
+  var CRITERIA = [['Economic impact', 20, 9.5, 8.0], ['Feasibility', 18, 8.0, 7.0], ['Risk–return', 16, 7.5, 6.5], ['Identity alignment', 15, 9.0, 9.5], ['Systems leverage', 15, 10.0, 7.0], ['Inclusivity', 10, 9.0, 7.0], ['Sustainability', 6, 9.0, 7.5]];
+  var TARGETS = [
+    ['GRDP (five provinces)', '₱266.59B', '2025', '₱550B+', 'gold'], ['Investment approvals', '₱5.0B', '2025', '₱15B+ a year', 'gold'],
+    ['Family poverty', '23.5%', 'full-year 2023', 'below 20%', 'mint'], ['Functional literacy', '64.7%', '2024', '75%+', 'mint'],
+    ['Halal certification time', '45–60 days', 'today', '≤21 days', 'gold'], ['Halal-certified MSMEs', '~500', 'baseline', '5,000+', 'gold'],
+    ['Exports', '<₱10B', 'baseline', '₱40B+', 'gold'], ['Islamic banking assets', '<₱2B', 'baseline', '₱20B+', 'gold'],
+    ['Household electrification', '~39–40%', 'EC areas, NEA 2023', '90% (100% by 2040)', 'mint'], ['Broadband coverage', '<30%', 'baseline', '85%', 'mint'],
+    ['Green revenue (carbon + PES)', 'zero', 'baseline', '₱500M+ a year', 'mint'], ['Jobs', '—', '', 'at least 20,000', 'mint']
+  ];
+
+  // Cluster cards with readiness–urgency dumbbell
+  var cc = document.getElementById('clusterCards');
+  CLUSTERS.forEach(function (c, i) {
+    var x = function (v) { return 10 + (v - 3) / 1.2 * 180; };
+    cc.insertAdjacentHTML('beforeend',
+      '<article class="card p-5 rv d' + (i + 1) + '" style="border-top:3px solid ' + CL[c.code] + '">' +
+      '<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="' + CL[c.code] + '" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + c.icon + '"/></svg>' +
+      '<h3 class="font-serif text-2xl font-bold mt-3">' + c.name + '</h3><p class="text-xs text-cream/60 mt-1 min-h-[2.4rem]">' + esc(c.sub) + '</p>' +
+      '<svg viewBox="0 0 200 44" class="w-full mt-3" role="img" aria-label="Readiness ' + c.ready.toFixed(2) + ', urgency ' + c.urg.toFixed(2) + '">' +
+      '<line x1="10" y1="20" x2="190" y2="20" stroke="rgba(247,243,235,.15)" stroke-width="2"/>' +
+      '<line x1="' + x(c.ready) + '" y1="20" x2="' + x(c.urg) + '" y2="20" stroke="' + CLHEX[c.code] + '" stroke-width="4" stroke-linecap="round"/>' +
+      '<circle cx="' + x(c.ready) + '" cy="20" r="6" fill="' + CLHEX[c.code] + '"/><circle cx="' + x(c.urg) + '" cy="20" r="6" fill="#011a12" stroke="' + CLHEX[c.code] + '" stroke-width="2.5"/>' +
+      '<text x="' + x(c.ready) + '" y="42" text-anchor="middle" font-size="10" fill="#f7f3eb" font-family="Space Mono">' + c.ready.toFixed(2) + '</text>' +
+      '<text x="' + x(c.urg) + '" y="42" text-anchor="middle" font-size="10" fill="#e8c560" font-family="Space Mono">' + c.urg.toFixed(2) + '</text></svg>' +
+      '<p class="text-[11px] text-cream/55 mt-1">Gap ' + (c.urg - c.ready).toFixed(2) + (c.code === 'E' ? ' · <strong class="text-gold-light">widest</strong>' : '') + '</p>' +
+      '<p class="chip mt-3 bg-white/10 text-mint">' + c.arch + '</p></article>');
+  });
+
+  // Throughput funnel
+  (function () {
+    var svg = document.getElementById('throughput'); var W = 1000, colW = W / CHAIN.length, maxH = 210, top = 30;
+    CHAIN.forEach(function (r, i) {
+      var cx = i * colW + colW / 2, h = maxH * r[3] / 100, bw = colW * 0.62;
+      var g = el('g', {}, svg);
+      el('rect', { x: cx - bw / 2, y: top, width: bw, height: maxH, rx: 10, fill: 'rgba(247,243,235,.05)', stroke: 'rgba(201,168,76,.18)' }, g);
+      var bar = el('rect', { x: cx - bw / 2, y: top + maxH - h, width: bw, height: h, rx: 10, fill: i === CHAIN.length - 1 ? '#e8c560' : (i === 1 ? '#38bdf8' : '#6ee7b7'), 'fill-opacity': i === CHAIN.length - 1 ? 1 : .85, style: 'transform-origin:bottom;transform-box:fill-box;transform:scaleY(0)' }, g);
+      bar.dataset.grow = 'y';
+      el('text', { x: cx, y: top + maxH - h - 10, 'text-anchor': 'middle', 'font-family': 'Cormorant Garamond', 'font-size': 30, 'font-weight': 700, fill: '#f7f3eb' }, g, r[3].toFixed(1) + '%');
+      el('text', { x: cx, y: top + maxH + 26, 'text-anchor': 'middle', 'font-size': 14, 'font-weight': 700, fill: '#f7f3eb' }, g, r[0]);
+      el('text', { x: cx, y: top + maxH + 44, 'text-anchor': 'middle', 'font-size': 11, fill: '#a3bfb3', 'font-family': 'Space Mono' }, g, 'ready ' + r[2].toFixed(1) + '%');
+      if (i < CHAIN.length - 1) el('text', { x: (i + 1) * colW, y: top + maxH / 2, 'text-anchor': 'middle', 'font-size': 22, fill: '#c9a84c' }, svg, '×');
     });
-  </script>
- <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a0b339d39222db23',t:'MTc4MTM3NjA0OS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script>document.addEventListener('DOMContentLoaded',function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target)}})},{threshold:.15});document.querySelectorAll('[data-reveal],.metric-card,.phase-card,.chart-card').forEach(function(el){io.observe(el)})});</script>
+  })();
+
+  // SWOT quadrant overview
+  (function () {
+    var Q = [['S', 'Strengths', 'RI = (I × L) / 5', 'emerald', 14], ['W', 'Weaknesses', 'Risk = I × L', 'red', 14], ['O', 'Opportunities', 'RI = √(I × L)', 'emerald', 14], ['T', 'Threats', 'VI = (I² × L) / 25', 'red', 13]];
+    var box = document.getElementById('swotQuad');
+    Q.forEach(function (q, i) {
+      var good = q[3] === 'emerald';
+      var top3 = SWOT[q[0]].slice(0, 3).map(function (r) { return '<li class="flex justify-between gap-3 py-1.5 border-b border-forest/10 last:border-0"><span>' + esc(r[0]) + ' <span class="chip ml-1" style="background:' + CLHEX[r[2]] + '22;color:' + CLHEX[r[2]] + '">' + r[2] + '</span></span><span class="font-mono font-bold ' + (good ? 'text-emerald-700' : 'text-red-600') + '">' + r[1].toFixed(2) + '</span></li>'; }).join('');
+      box.insertAdjacentHTML('beforeend', '<div class="card p-5 rv d' + (i + 2) + '" style="border-left:5px solid ' + (good ? '#10b981' : '#ef4444') + '"><div class="flex items-baseline justify-between"><h3 class="font-serif text-2xl font-bold">' + (good ? '⬆ ' : '⬇ ') + q[1] + '</h3><span class="font-mono text-xs text-[#7a5c1e]">' + q[2] + '</span></div><ul class="text-sm mt-2">' + top3 + '</ul><p class="text-xs text-forest/55 mt-2">' + q[4] + ' items in the register · top three shown</p></div>');
+    });
+  })();
+
+  // SWOT bar charts
+  function bars(id, rows, max, good) {
+    var html = rows.map(function (r) {
+      var w = (r[1] / max * 100).toFixed(1);
+      return '<div class="grid grid-cols-[minmax(0,11rem)_1fr_3.2rem] items-center gap-3 py-1 text-sm"><span class="truncate" title="' + esc(r[0]) + '">' + esc(r[0]) + '</span>' +
+        '<span class="h-3.5 rounded-full bg-forest/[.06] overflow-hidden"><span class="bar-fill block h-full rounded-full" style="width:' + w + '%;background:' + CLHEX[r[2]] + '"></span></span>' +
+        '<span class="font-mono text-xs font-bold text-right ' + (good ? 'text-emerald-700' : 'text-red-600') + '">' + r[1].toFixed(2) + '</span></div>';
+    }).join('');
+    var legend = '<div class="flex flex-wrap gap-2 mt-3">' + Object.keys(CLHEX).map(function (k) { return '<span class="chip" style="background:' + CLHEX[k] + '1f;color:' + CLHEX[k] + '">' + k + '</span>'; }).join('') + '</div>';
+    document.getElementById(id).innerHTML = html + legend;
+  }
+  bars('barsS', SWOT.S, 5, true); bars('barsO', SWOT.O, 5, true); bars('barsW', SWOT.W, 25, false); bars('barsT', SWOT.T, 5, false);
+
+  // Archetype cards with mini loop glyphs
+  (function () {
+    var box = document.getElementById('archCards');
+    ARCH.forEach(function (a, i) {
+      var glyph = a.loops.map(function (k, j) {
+        var cx = 26 + j * 40, col = k === 'R' ? '#e8c560' : '#38bdf8';
+        return '<circle cx="' + cx + '" cy="24" r="16" fill="none" stroke="' + col + '" stroke-width="2.2" stroke-dasharray="72 28"/><path d="M' + (cx + 11) + ' 10 l6 1 -3 5z" fill="' + col + '"/><text x="' + cx + '" y="29" text-anchor="middle" font-size="13" font-weight="800" fill="' + col + '">' + k + '</text>';
+      }).join('');
+      box.insertAdjacentHTML('beforeend', '<article class="card p-5 rv d' + (i % 5 + 1) + '"><div class="flex items-start justify-between gap-3"><div><p class="chip" style="background:' + CLHEX[a.cl] + '26;color:' + CLHEX[a.cl] + '">' + a.cluster + '</p><h3 class="font-serif text-2xl font-bold mt-2 leading-tight">' + a.name + '</h3></div>' +
+        '<svg width="' + (a.loops.length * 40 + 12) + '" height="48" viewBox="0 0 ' + (a.loops.length * 40 + 12) + ' 48" aria-hidden="true" class="shrink-0">' + glyph + '</svg></div>' +
+        '<div class="flex items-center gap-3 mt-4"><div class="flex-1 h-2.5 rounded-full bg-white/10 overflow-hidden relative"><span class="bar-fill absolute inset-y-0 left-0 rounded-full bg-mint/70" style="width:' + a.pct + '%"></span><span class="bar-fill absolute inset-y-0 left-0 rounded-full bg-gold" style="width:' + a.very + '%"></span></div><span class="font-mono text-xs"><strong class="text-gold-light">' + a.pct + '%</strong> accurate</span></div>' +
+        '<p class="text-[11px] text-cream/55 mt-1">' + a.very + '% “very accurately”' + (a.very < 30 ? ' · weakest endorsement' : '') + '</p>' +
+        '<p class="text-sm text-cream/80 mt-3"><span class="text-mint font-semibold">Leverage: </span>' + esc(a.lev) + '</p></article>');
+    });
+  })();
+
+  // Option bars
+  document.getElementById('optionBars').innerHTML = OPTIONS.map(function (o, i) {
+    return '<div><div class="flex justify-between text-sm mb-1"><span><strong class="' + (i ? '' : 'text-gold-light') + '">' + o[0] + '</strong> <span class="text-cream/60">' + o[1] + '</span></span><span class="font-mono font-bold ' + (i ? 'text-cream/80' : 'text-gold-light') + '">' + o[2].toFixed(2) + '</span></div>' +
+      '<div class="h-3 rounded-full bg-white/10 overflow-hidden"><div class="bar-fill h-full rounded-full" style="width:' + (o[2] * 10) + '%;background:' + (i ? 'rgba(110,231,183,.55)' : 'linear-gradient(90deg,#7a5c1e,#c9a84c,#e8c560)') + '"></div></div></div>';
+  }).join('');
+
+  // Radar
+  (function () {
+    var svg = document.getElementById('radar'), cx = 210, cy = 188, R = 130, n = CRITERIA.length;
+    function pt(i, v) { var a = -Math.PI / 2 + i * 2 * Math.PI / n; return [cx + Math.cos(a) * R * v / 10, cy + Math.sin(a) * R * v / 10]; }
+    [2, 4, 6, 8, 10].forEach(function (v) { el('polygon', { points: CRITERIA.map(function (_, i) { return pt(i, v).join(','); }).join(' '), fill: 'none', stroke: 'rgba(247,243,235,' + (v === 10 ? .3 : .1) + ')' }, svg); });
+    CRITERIA.forEach(function (c, i) {
+      var p = pt(i, 10), l = pt(i, 12.1);
+      el('line', { x1: cx, y1: cy, x2: p[0], y2: p[1], stroke: 'rgba(247,243,235,.12)' }, svg);
+      var t = el('text', { x: l[0], y: l[1], 'text-anchor': Math.abs(l[0] - cx) < 10 ? 'middle' : (l[0] > cx ? 'start' : 'end'), 'font-size': 12, fill: '#f7f3eb', 'font-weight': 600 }, svg);
+      el('tspan', { x: l[0], dy: 0 }, t, c[0]); el('tspan', { x: l[0], dy: 14, fill: '#a3bfb3', 'font-size': 10, 'font-family': 'Space Mono', 'font-weight': 400 }, t, c[1] + '% · ' + c[2].toFixed(1));
+    });
+    el('polygon', { points: CRITERIA.map(function (c, i) { return pt(i, c[3]).join(','); }).join(' '), fill: 'rgba(110,231,183,.08)', stroke: '#6ee7b7', 'stroke-width': 2, 'stroke-dasharray': '5 4' }, svg);
+    el('polygon', { class: 'draw', style: '--len:900', points: CRITERIA.map(function (c, i) { return pt(i, c[2]).join(','); }).join(' '), fill: 'rgba(201,168,76,.22)', stroke: '#e8c560', 'stroke-width': 2.5 }, svg);
+    CRITERIA.forEach(function (c, i) { var p = pt(i, c[2]); el('circle', { cx: p[0], cy: p[1], r: 4, fill: '#e8c560' }, svg); });
+  })();
+
+  // GRDP path chart
+  (function () {
+    var svg = document.getElementById('grdp'), L = 70, Rr = 970, T = 30, B = 320, y0 = 200, y1 = 600;
+    var X = function (yr) { return L + (yr - 2025) / 10 * (Rr - L); }, Y = function (v) { return B - (v - y0) / (y1 - y0) * (B - T); };
+    [['Phase 1', 2026, 2028.5], ['Phase 2', 2028.5, 2031.5], ['Phase 3', 2031.5, 2035]].forEach(function (p, i) {
+      el('rect', { x: X(p[1] - .5), y: T, width: X(p[2]) - X(p[1] - .5), height: B - T, fill: i % 2 ? 'rgba(201,168,76,.07)' : 'rgba(6,78,59,.05)' }, svg);
+      el('text', { x: (X(p[1] - .5) + X(p[2])) / 2, y: B - 10, 'text-anchor': 'middle', 'font-size': 12, 'font-family': 'Space Mono', fill: '#064e3b', 'fill-opacity': .7 }, svg, p[0]);
+    });
+    [200, 300, 400, 500, 600].forEach(function (v) { el('line', { x1: L, x2: Rr, y1: Y(v), y2: Y(v), stroke: 'rgba(2,44,34,.08)' }, svg); el('text', { x: L - 10, y: Y(v) + 4, 'text-anchor': 'end', 'font-size': 12, fill: '#022c22', 'fill-opacity': .55 }, svg, '₱' + v + 'B'); });
+    for (var yr = 2025; yr <= 2035; yr++) el('text', { x: X(yr), y: B + 24, 'text-anchor': 'middle', 'font-size': 12, fill: '#022c22', 'fill-opacity': .6 }, svg, yr);
+    var pts = []; for (var t = 0; t <= 10; t += .25) pts.push([X(2025 + t), Y(Math.min(550, 266.59 * Math.pow(1.0751, t)))]);
+    var d = 'M' + pts.map(function (p) { return p[0].toFixed(1) + ' ' + p[1].toFixed(1); }).join(' L');
+    el('path', { d: d + ' L' + X(2035) + ' ' + B + ' L' + X(2025) + ' ' + B + ' Z', fill: 'rgba(201,168,76,.12)' }, svg);
+    el('path', { d: d, fill: 'none', stroke: '#7a5c1e', 'stroke-width': 4, 'stroke-linecap': 'round', class: 'draw', style: '--len:1100' }, svg);
+    [[2025, 266.59, '₱266.59B', '2025 base'], [2028, 331, '₱331B', '2028 gate'], [2030, 383, '₱383B', '2030 checkpoint'], [2035, 550, '₱550B+', '2035 target']].forEach(function (m, i) {
+      var x = X(m[0]), y = Y(m[1]);
+      el('circle', { cx: x, cy: y, r: i === 3 ? 10 : 7, fill: i === 3 ? '#c9a84c' : '#fff', stroke: '#7a5c1e', 'stroke-width': 3 }, svg);
+      var anchor = i === 3 ? 'end' : 'start', dx = i === 3 ? -16 : (i === 0 ? 4 : -6), dy = i === 0 ? 34 : (i === 3 ? 30 : -30);
+      el('text', { x: x + dx, y: y + dy, 'text-anchor': anchor, 'font-family': 'Cormorant Garamond', 'font-size': i === 3 ? 34 : 26, 'font-weight': 700, fill: '#022c22' }, svg, m[2]);
+      el('text', { x: x + dx, y: y + dy + 17, 'text-anchor': anchor, 'font-size': 12, 'font-family': 'Space Mono', fill: '#7a5c1e' }, svg, m[3]);
+    });
+  })();
+
+  // Targets
+  document.getElementById('targets').innerHTML = TARGETS.map(function (t, i) {
+    return '<div class="card p-4 rv d' + (i % 5 + 1) + '"><p class="eyebrow text-cream/60 !text-[.62rem]">' + esc(t[0]) + '</p>' +
+      '<div class="flex items-end gap-2 mt-2"><span class="text-sm text-cream/60 line-through decoration-cream/25">' + esc(t[1]) + '</span><span class="text-gold">→</span>' +
+      '<span class="font-serif text-2xl font-bold leading-none ' + (t[4] === 'gold' ? 'gold-text' : 'text-mint') + '">' + esc(t[3]) + '</span></div>' +
+      (t[2] ? '<p class="text-[10px] text-cream/45 mt-1 font-mono">baseline: ' + esc(t[2]) + '</p>' : '') + '</div>';
+  }).join('');
+
+  // ── Deck navigation ─────────────────────────────────────────────
+  var deck = document.getElementById('deck');
+  var slides = Array.prototype.slice.call(document.querySelectorAll('.slide'));
+  var N = slides.length, cur = 0;
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var count = document.getElementById('count'), prog = document.getElementById('progress');
+  var dots = document.getElementById('dots'), ovGrid = document.getElementById('ovGrid'), ov = document.getElementById('overview'), ovBtn = document.getElementById('ovBtn');
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  slides.forEach(function (s, i) {
+    s.setAttribute('aria-label', (i + 1) + ' of ' + N + ': ' + s.dataset.title);
+    var b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', 'Slide ' + (i + 1) + ': ' + s.dataset.title); b.title = s.dataset.title;
+    b.addEventListener('click', function () { go(i); }); dots.appendChild(b);
+    var o = document.createElement('button'); o.type = 'button';
+    o.innerHTML = '<span class="font-mono text-xs text-gold">' + pad(i + 1) + '</span><span class="block font-serif text-lg font-bold mt-1 leading-tight">' + esc(s.dataset.title) + '</span>';
+    o.addEventListener('click', function () { closeOv(); go(i); }); ovGrid.appendChild(o);
+  });
+  function setCur(i) {
+    cur = i; count.textContent = pad(i + 1) + ' / ' + pad(N);
+    prog.style.width = ((i + 1) / N * 100) + '%';
+    Array.prototype.forEach.call(dots.children, function (d, j) { d.setAttribute('aria-current', j === i ? 'true' : 'false'); });
+    Array.prototype.forEach.call(ovGrid.children, function (d, j) { d.setAttribute('aria-current', j === i ? 'true' : 'false'); });
+    document.body.classList.toggle('on-light', slides[i].classList.contains('slide-light'));
+    if (history.replaceState) history.replaceState(null, '', '#' + slides[i].id);
+  }
+  function go(i) { i = Math.max(0, Math.min(N - 1, i)); slides[i].scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); }
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      var rb = e.rootBounds ? e.rootBounds.height : window.innerHeight;
+      if (e.isIntersecting && (e.intersectionRatio >= 0.5 || e.intersectionRect.height >= rb * 0.45)) {
+        e.target.classList.add('is-in');
+        e.target.querySelectorAll('[data-grow="y"]').forEach(function (r) { r.style.transform = 'scaleY(1)'; r.style.transition = 'transform 1s cubic-bezier(.16,1,.3,1) .2s'; });
+        setCur(slides.indexOf(e.target));
+      }
+    });
+  }, { root: deck, threshold: [0, 0.15, 0.3, 0.5, 0.75] });
+  slides.forEach(function (s) { io.observe(s); });
+  document.getElementById('prev').addEventListener('click', function () { go(cur - 1); });
+  document.getElementById('next').addEventListener('click', function () { go(cur + 1); });
+  function openOv() { ov.classList.add('open'); ovBtn.setAttribute('aria-expanded', 'true'); var b = ovGrid.children[cur]; if (b) b.focus(); }
+  function closeOv() { ov.classList.remove('open'); ovBtn.setAttribute('aria-expanded', 'false'); ovBtn.focus(); }
+  ovBtn.addEventListener('click', function () { ov.classList.contains('open') ? closeOv() : openOv(); });
+  document.getElementById('ovClose').addEventListener('click', closeOv);
+  function fullscreen() { if (!document.fullscreenElement) { if (document.documentElement.requestFullscreen) document.documentElement.requestFullscreen().catch(function () {}); } else if (document.exitFullscreen) document.exitFullscreen(); }
+  document.getElementById('fsBtn').addEventListener('click', fullscreen);
+  document.getElementById('printBtn').addEventListener('click', function () { slides.forEach(function (s) { s.classList.add('is-in'); }); window.print(); });
+  document.addEventListener('keydown', function (e) {
+    if (e.target && /input|textarea|select/i.test(e.target.tagName)) return;
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    var k = e.key;
+    if (ov.classList.contains('open')) { if (k === 'Escape' || k === 'o' || k === 'O') { e.preventDefault(); closeOv(); } return; }
+    if (k === 'ArrowRight' || k === 'ArrowDown' || k === 'PageDown' || (k === ' ' && !e.shiftKey)) { e.preventDefault(); go(cur + 1); }
+    else if (k === 'ArrowLeft' || k === 'ArrowUp' || k === 'PageUp' || (k === ' ' && e.shiftKey)) { e.preventDefault(); go(cur - 1); }
+    else if (k === 'Home') { e.preventDefault(); go(0); }
+    else if (k === 'End') { e.preventDefault(); go(N - 1); }
+    else if (k === 'o' || k === 'O') { e.preventDefault(); openOv(); }
+    else if (k === 'f' || k === 'F') { e.preventDefault(); fullscreen(); }
+  });
+  var start = slides.findIndex ? slides.findIndex(function (s) { return '#' + s.id === location.hash; }) : -1;
+  setCur(start > 0 ? start : 0);
+  if (start > 0) slides[start].scrollIntoView({ behavior: 'auto' });
+  window.addEventListener('beforeprint', function () { slides.forEach(function (s) { s.classList.add('is-in'); }); });
+})();
+</script>
 </body>
 </html>
