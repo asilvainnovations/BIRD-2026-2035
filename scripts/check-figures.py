@@ -8,7 +8,7 @@ historical (e.g. "earlier drafts", "superseded", "before Sulu's exclusion").
 Usage: python3 scripts/check-figures.py        (exit 1 on any finding)
 """
 from __future__ import annotations
-import re, sys
+import html, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -17,8 +17,12 @@ FILES = (
     + [p for p in (ROOT / "public" / "report").glob("*.html")]
     + [p for p in (ROOT / "src").rglob("*.ts*")]
     + [p for p in (ROOT / "supabase" / "functions").rglob("index.ts")]
+    + [p for p in (ROOT / "src").rglob("*.js*")]
+    + [ROOT / "public" / "manifest.json", ROOT / "public" / "assets" / "site-chrome.js"]
+    + [p for p in ROOT.glob("*.md")]
+    + [p for p in (ROOT / "docs").glob("*.md") if p.name != "DATA_REGISTER.md"]  # the register records old values on purpose
 )
-SKIP = {"integrated-report.html"}  # generated from the parts; checked through them
+SKIP = {"integrated-report.html", "corpus.json"}  # generated from the parts; checked through them
 
 # (label, pattern, words that make a nearby match acceptable)
 HISTORICAL = r"earlier draft|superseded|supersedes|before Sulu|pre-exclusion|included Sulu|predates|first[- ]semester|1H 2023|Region IX|not \"Q1|never quote|do not use|values in circulation|Values in circulation"
@@ -39,6 +43,13 @@ RULES = [
     ("island provinces framed as having no voice (both validated at provincial workshops)",
      r"[Nn]o [Vv]oice|[Zz]ero (?:validation-survey )?respondents|ZERO\b[^\n]{0,20}respondents|returned none|island quotas|0 of 76|moved to 26 October|Validation respondents from Basilan",
      r"(?!)"),
+    ("80%-of-impact claim for the headline KPIs (Chapter 5 G.1 disclaims it)",
+     r"(?:drive|drives|driving|explain|explains|collectively explain)[^\n<]{0,40}80\s?% of (?:the )?(?:strategic |IEDS'?s? (?:expected )?)?impact",
+     r"not a claim|does not establish|not establish|should not be interpreted"),
+    ("retired ₱55B roadmap budget (use the ₱120–160B public envelope)", r"(?:₱|PHP\s?)55\s?B\b|₱55 billion", HISTORICAL + r"|single ₱55B|retired"),
+    ("pre-Chapter 5 scorecard codes (use F1–F6, S1–S7, P1–P7, L1–L7)", r"bscCode: '(?:IP|LG)\d|'(?:IP|LG)\d / |\b(?:IP|LG)[1-7]–(?:IP|LG)[1-7]", HISTORICAL),
+    ("BBOI named as data owner (custody: A. Silva / BOI-MTIT)", r"owner: '[^']*BBOI|'BBOI Chair'|Data sources: PSA, BBOI", r"(?!)"),
+    ("old 2030 checkpoints for exports (₱26B) and halal MSMEs (3,000)", r"target2030: '₱20B'|~ 2,000 by 2030|target2030: '2,000\+'", HISTORICAL),
     ("mainland share of the survey sample is 64% (49 of 76), not 78%", r"78\s?% of (?:the )?(?:sample|respondents)", r"(?!)"),
 ]
 
@@ -47,6 +58,11 @@ def text_of(path: Path) -> str:
     if path.suffix == ".html":
         s = re.sub(r"<style\b.*?</style>", " ", s, flags=re.S)
         s = re.sub(r"<[^>]+>", " ", s)
+        # Decode entities (&ndash; &#8369; &nbsp; …) so a figure written as
+        # "2029&ndash;2032" is checked exactly like "2029–2032".
+        s = html.unescape(s)
+    # One space for every non-breaking / thin / narrow space.
+    s = re.sub(r"[\u00a0\u2009\u202f\u2007]", " ", s)
     return s
 
 def main() -> int:

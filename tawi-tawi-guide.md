@@ -66,7 +66,7 @@ Use only these figures on the day. They supersede the GDP table and the April 20
 2. BEIE Framework: Foundations, Transformers, Enablers, Connectors and Financiers, anchored by moral governance.
 3. Strategic objectives most relevant to Tawi-Tawi: SO-1 halal and agro-industrial value chains; SO-2 renewable energy and natural capital; SO-3 BIMP-EAGA gateway.
 4. Strategic options ranked by the survey: IEDS > HEDS > IFES > GEMS.
-5. Capital: ₱120–160 billion over three phases as public catalytic capital, targeting 11–14× private leverage. These are indicative ranges, not appropriations.
+5. Capital: ₱120–160 billion over three phases as public catalytic capital, with an indicative leverage of about 6–9× (₱0.99–1.13 trillion total investment requirement; Chapters 6–7). These are indicative ranges, not appropriations.
 6. The Tawi-Tawi diagnosis to test: Limits to Growth (raw seaweed exports, island logistics) and Success to the Successful (resources follow mainland capacity).
 
 Population: the outlook gives 482,645 (2024 census); the outlook web page gives 439,000 (2020). Quote the 2024 figure only after checking the PSA release.

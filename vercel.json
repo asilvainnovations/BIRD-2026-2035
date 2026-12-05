@@ -40,5 +40,17 @@
       "source": "/(.*)",
       "destination": "/platform.html"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/strategy-map.html",
+      "destination": "/mel-dashboard",
+      "permanent": true
+    },
+    {
+      "source": "/strategy-map",
+      "destination": "/mel-dashboard",
+      "permanent": true
+    }
   ]
 }
