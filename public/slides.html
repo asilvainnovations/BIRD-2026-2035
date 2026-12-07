@@ -4,7 +4,7 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-2CNG7D15Q7"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2CNG7D15Q7');</script>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Presentation slides · BIRD 2026–2035 | BOI-MTIT BARMM</title>
 <meta name="description" content="BIRD 2026–2035 presentation slides: the Bangsamoro Investment Roadmap in 83 slides, one per screen — diagnosis, strategy, targets and implementation.">
 <meta name="keywords" content="BIRD slides, Bangsamoro investment roadmap presentation, BARMM, BIRD 2026-2035">
@@ -35,9 +35,9 @@
   body { color: var(--cream); font-family: 'DM Sans', sans-serif; -webkit-font-smoothing: antialiased; }
   /* Deck: mobile-first, one column. Sections may be taller than the screen, so snapping is "proximity". */
   .deck { height: 100dvh; overflow-y: auto; overflow-x: hidden; scroll-snap-type: y proximity; scroll-behavior: smooth; overscroll-behavior: contain; }
-  .slide { position: relative; min-height: 100svh; scroll-snap-align: start; display: flex; flex-direction: column; justify-content: center; padding: 4.75rem 1rem 5.75rem; overflow: hidden; box-sizing: border-box; }
-  @media (min-width: 768px) { .slide { padding: 5.5rem 2rem 5.5rem; } }
-  @media (min-width: 1024px) { .slide { padding: 5.5rem 3rem 5rem; } }
+  .slide { position: relative; min-height: 100svh; scroll-snap-align: start; display: flex; flex-direction: column; justify-content: center; padding: 4.75rem 1rem calc(7rem + env(safe-area-inset-bottom, 0px)); overflow: hidden; box-sizing: border-box; }
+  @media (min-width: 768px) { .slide { padding: 5.5rem 2rem calc(7rem + env(safe-area-inset-bottom, 0px)); } }
+  @media (min-width: 1024px) { .slide { padding: 5.5rem 3rem calc(6.5rem + env(safe-area-inset-bottom, 0px)); } }
   .slide-dark { background: var(--forest); }
   .slide-deep { background: radial-gradient(ellipse at 20% 0%, rgba(201,168,76,.14), transparent 55%), var(--deep); }
   .slide-light { background: var(--cream); color: var(--ink); }
@@ -126,12 +126,12 @@
   .topbar > * { pointer-events: auto; }
   .progress { position: fixed; inset: 0 0 auto 0; height: 3px; z-index: 50; background: rgba(201,168,76,.15); }
   .progress > span { display:block; height:100%; width:0; background: linear-gradient(90deg,#7a5c1e,#c9a84c,#e8c560); transition: width .35s ease; }
-  .ctl { position: fixed; right: .75rem; bottom: .75rem; z-index: 40; display:flex; align-items:center; gap:.25rem; padding:.3rem; border-radius: 999px; background: rgba(1,26,18,.88); border:1px solid rgba(201,168,76,.3); backdrop-filter: blur(8px); }
+  .ctl { position: fixed; right: .75rem; bottom: calc(.75rem + env(safe-area-inset-bottom, 0px)); z-index: 40; display:flex; align-items:center; gap:.25rem; padding:.3rem; border-radius: 999px; background: rgba(1,26,18,.88); border:1px solid rgba(201,168,76,.3); backdrop-filter: blur(8px); }
   .ctl button { min-width: 2.75rem; height: 2.75rem; border-radius: 999px; display:inline-flex; align-items:center; justify-content:center; color: var(--cream); font-size: .8rem; }
   .ctl button:hover { background: rgba(201,168,76,.16); color: var(--gold-l); }
   .ctl .count { font-family:'Space Mono',monospace; font-size:.72rem; padding: 0 .3rem; color: var(--gold-l); min-width: 4.4rem; text-align:center; }
   .ctl .wide-only { display: none; }
-  @media (min-width: 640px) { .ctl { right: 1rem; bottom: 1rem; } .ctl .wide-only { display: inline-flex; } }
+  @media (min-width: 640px) { .ctl { right: 1rem; bottom: calc(1rem + env(safe-area-inset-bottom, 0px)); } .ctl .wide-only { display: inline-flex; } }
   :focus-visible { outline: 2.5px solid var(--gold-l); outline-offset: 2px; }
   .overview { position: fixed; inset: 0; z-index: 60; background: rgba(1,26,18,.97); overflow-y: auto; padding: 0 1rem 2rem; display: none; }
   .overview.open { display: block; }
@@ -223,6 +223,9 @@
   .terr-site { cursor:pointer; }
   .terr-flow { fill:none; stroke-linecap:round; stroke-dasharray:6 6; animation:terrflow 1.4s linear infinite; }
   @keyframes terrflow { to { stroke-dashoffset:-24; } }
+  .terr-stats { margin-bottom: 0; }
+  .terr-stat + .terr-stat { margin-top: .6rem; }
+  .terr-stats dd { margin: 0; }
   .terr-kpi { display:inline-block; font-size:.7rem; padding:.15rem .5rem; border-radius:999px; background:rgba(110,231,183,.12); color:#a7f3d0; margin:.15rem .2rem 0 0; }
   @media (prefers-reduced-motion: reduce) { .terr-flow { animation:none; } }
 
@@ -1453,7 +1456,7 @@
       <div class="film"><video data-film muted loop playsinline controls preload="metadata" width="1280" height="720" poster="assets/slides/74-choose-bangsamoro.webp" aria-label="Choose Bangsamoro, 8-second film" aria-describedby="i74-desc"><source src="assets/slides/choose-bangsamoro.mp4" type="video/mp4"></video></div>
       <figcaption id="i74-desc" class="sr-only">Opening frame: Still from the Choose Bangsamoro film: logo, the line &#x27;A future-ready, resilient, culturally-rooted Bangsamoro&#x27;, a wooded rock island with longtail boats, and the MTIT seal.</figcaption>
     </figure>
-    <ul class="pts txt rv d3"><li>Film from the Ministry of Trade, Investments and Tourism (MTIT) and its Bureau of Investments, Bangsamoro Government Center, Cotabato City.</li><li>Its message: a future-ready, resilient, culturally rooted Bangsamoro.</li><li>Press play to watch the film.</li></ul>
+    <ul class="pts txt rv d3"><li>Film from the Ministry of Trade, Investments and Tourism (MTIT), Bangsamoro Government Center, Cotabato City.</li><li>Its message: a future-ready, resilient, culturally rooted Bangsamoro.</li></ul>
   </div>
 </section>
 
@@ -1840,7 +1843,7 @@
       tabs.appendChild(b); tabBtns.push({ n: t.n, b: b });
     });
 
-    function stat(label, val) { return '<div><p class="eyebrow text-cream/55" style="font-size:.58rem">' + label + '</p><p class="font-semibold text-sm mt-0.5">' + esc(val) + '</p></div>'; }
+    function stat(label, val) { return '<div class="terr-stat"><dt class="eyebrow text-cream/55" style="font-size:.58rem">' + label + '</dt><dd class="font-semibold text-sm mt-0.5">' + esc(val) + '</dd></div>'; }
     function select(n) {
       sel = n;
       tabBtns.forEach(function (t) { t.b.setAttribute('aria-pressed', String(t.n === n)); });
@@ -1872,7 +1875,7 @@
         '<p class="text-gold-light font-semibold mt-1">' + esc(p.role) + '</p>' +
         '<p class="text-xs text-cream/60 mt-0.5">Anchor: ' + esc(p.anchor) + '</p>' +
         '<p class="text-sm text-cream/75 mt-3">' + esc(p.ctx) + '</p>' +
-        '<div class="grid grid-cols-2 gap-3 mt-4">' + stat('Family poverty 2025', p.pov) + stat('GDP 2023', p.gdp) + stat('Land area', p.area.toLocaleString('en') + ' km²') + stat('Local governments', p.munis + ' municipalities' + (p.cities ? ', ' + p.cities + ' city' : '')) + '</div>' +
+        '<dl class="terr-stats mt-4">' + stat('Family poverty 2025', p.pov) + stat('GDP 2023', p.gdp) + stat('Land area', p.area.toLocaleString('en') + ' km²') + stat('Local governments', p.munis + ' municipalities' + (p.cities ? ', ' + p.cities + ' city' : '')) + '</dl>' +
         (p.kpi.length ? '<p class="eyebrow text-cream/55 mt-4 mb-1" style="font-size:.58rem">BIRD indicators this role moves</p><div>' + p.kpi.map(function (k) { return '<span class="terr-kpi">' + esc(k) + '</span>'; }).join('') + '</div>' : '') +
         (p.n === 'Tawi-Tawi' ? '<p class="text-[11px] text-cream/50 mt-3">Zoomed to the Sibutu–Bongao–Tandubas chain; zoom out (−) to see Mapun and the Turtle Islands.</p>' : '') +
         (here.length ? '<p class="eyebrow text-cream/55 mt-4 mb-1" style="font-size:.58rem">Masterplan sites here · ' + here.length + '</p><div class="flex flex-wrap gap-x-3 gap-y-1 text-[11px] text-cream/75">' +
