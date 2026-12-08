@@ -17,6 +17,20 @@ After editing `Code.gs`, use **Deploy → Manage deployments → Edit → Versio
 
 If "Anyone" is missing in step 4, your Google Workspace admin blocks public web apps. Deploy from a personal Google account that owns a copy of the sheet, or ask the admin to allow it.
 
+## Question context
+
+Each question shows the roadmap facts a participant needs for their territory: role, anchor, economy and cluster strength; the raw material, processing gap and value-chain options (Chapter 2, Tables 2-12, 2-13 and 2-17); the masterplan sites with status and source; and the official list of cities and municipalities. Links open the matching slide, the provincial outlook and the 3D map.
+
+This context is generated from the repo's own data, not typed into the page:
+
+```bash
+python3 scripts/lidepo-consultation-data.py --write   # rebuilds the #ctxData block in public/lidepo-consultation.html
+```
+
+Sources: `public/assets/barmm_3d_map.csv`, the `#terrData` block in `public/slides.html`, and the Chapter 2 tables transcribed in the script. Rerun it after any of these change.
+
+The question items and their rules live in `QUESTIONS` in `Code.gs`. When they change, paste the new `Code.gs` and publish a **new version** of the existing deployment, or the web app will reject the new items.
+
 ## Page views
 
 | URL | Who | What |

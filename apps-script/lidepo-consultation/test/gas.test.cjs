@@ -4,7 +4,20 @@ const P='abcdef12-3456-7890-abcd-ef1234567890', P2='bbbbbbbb-3456-7890-abcd-ef12
 const prof={respondent_type:'LEDIPO',territory:'Tawi-Tawi',lgu:'Bongao',sector:'Agriculture and fishery'};
 const env=makeEnv('2468');
 t('state defaults',()=>{ const r=env.get({action:'state'}); assert.ok(r.ok); assert.equal(r.state.session,'LEDIPO14'); assert.equal(r.state.current_q,'W0'); assert.deepEqual(r.state.closed,[]); });
-t('submit scale + choice',()=>{ const r=env.post({action:'submit',session:'LEDIPO14',participant:P,channel:'app',profile:prof,answers:[{q:'P1',item:'score',score:4},{q:'R1',item:'score',text:'Partly'},{q:'R1',item:'why',text:'Shipping first'}]}); assert.ok(r.ok,JSON.stringify(r)); assert.equal(r.saved,3); });
+t('submit scale + choice',()=>{ const r=env.post({action:'submit',session:'LEDIPO14',participant:P,channel:'app',profile:prof,answers:[{q:'P1',item:'score',score:4},{q:'R1',item:'score',text:'Partly'},{q:'R1',item:'why',text:'Our main value chain is missing'},{q:'R1',item:'note',text:'Shipping first'}]}); assert.ok(r.ok,JSON.stringify(r)); assert.equal(r.saved,4); });
+t('new items: not sure, flags, stage, territory chain',()=>{
+  const base={action:'submit',session:'LEDIPO14',participant:P,profile:prof};
+  assert.ok(env.post({...base,answers:[{q:'P2',item:'score',score:null,text:'Not sure'}]}).ok);
+  assert.equal(env.post({...base,answers:[{q:'P2',item:'score',score:null,text:'Maybe'}]}).error,'bad_score');
+  assert.ok(env.post({...base,answers:[{q:'C1',item:'A1',score:1},{q:'C1',item:'none',score:0}]}).ok);
+  assert.equal(env.post({...base,answers:[{q:'C1',item:'A1',score:2}]}).error,'bad_score');
+  assert.ok(env.post({...base,answers:[{q:'R4',item:'site',text:'Sitangkai hybrid solar plant'},{q:'R4',item:'stage',text:'Already operating'}]}).ok);
+  assert.equal(env.post({...base,answers:[{q:'R4',item:'stage',text:'Almost'}]}).error,'bad_choice');
+  assert.ok(env.post({...base,answers:[{q:'R2',item:'score',text:'Seaweed'}]}).ok);
+  assert.equal(env.post({...base,answers:[{q:'R2',item:'score',text:'   '}]}).error,'empty_text');
+  assert.equal(env.post({...base,answers:[{q:'R1',item:'why',text:'Shipping first'}]}).error,'bad_choice');
+  assert.equal(env.post({...base,answers:[{q:'R3',item:'score',text:'Power',score:3}]}).error,'bad_score');
+});
 t('rejects bad question / item / score / choice',()=>{
   const base={action:'submit',session:'LEDIPO14',participant:P,profile:prof};
   assert.equal(env.post({...base,answers:[{q:'ZZ',item:'score',score:1}]}).error,'bad_question');

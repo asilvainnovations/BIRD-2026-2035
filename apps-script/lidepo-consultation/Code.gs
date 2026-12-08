@@ -5,6 +5,8 @@
  * (tabs: Responses, State, Log, README). Serves the page
  * public/lidepo-consultation.html.
  *
+ * Question items and their rules are listed in QUESTIONS below; they mirror the page's question set.
+ *
  * Endpoints (all return JSON):
  *   GET  ?action=state&session=LEDIPO14     → current facilitator state
  *   GET  ?action=results&session=LEDIPO14   → latest answer per participant × question × item
@@ -23,26 +25,27 @@ const TAB = { RESP: 'Responses', STATE: 'State', LOG: 'Log' };
 const HEADERS = ['received_at','session','participant','channel','respondent_type','territory','lgu','sector','question','item','score','text','client_at'];
 const DEFAULT_SESSION = 'LEDIPO14';
 
-// Question register: id → { kind, items (allowed item keys), min, max }
+// Question register: id → items, each with its own rule.
+//   choice: text must be one of the listed choices · text: free text up to max · scale: 1–5, or a listed text such as "Not sure" · flag: 0 or 1
+const R1_WHY = ['The role is right but too narrow', 'A different hub or anchor should lead', 'Our main value chain is missing', 'The order or timing is wrong', 'We should link to a different trade corridor', 'Other'];
+const CONSTRAINTS = ['Power', 'Roads or ports', 'Permits and processing', 'Land tenure', 'Finance', 'Skills', 'Security', 'Other'];
+const STAGES = ['Idea only', 'Site identified', 'Land status clear', 'Feasibility study done', 'Investor talks started', 'Already operating'];
+const MISSED = ['A value chain or product', 'A project or site', 'A constraint we face', 'A partner or institution', 'A risk: conflict, climate or prices', 'A role or capacity of our LGU', 'Nothing major'];
+const SCALE = { t: 'scale', min: 1, max: 5, texts: ['Not sure'] };
+const FLAG = { t: 'flag' };
 const QUESTIONS = {
-  W0: { kind: 'text',   items: ['text'] },
-  R1: { kind: 'choice', items: ['score', 'why'], choices: ['Yes', 'Partly', 'No'] },
-  R2: { kind: 'text',   items: ['text'] },
-  R3: { kind: 'choice', items: ['score', 'other'], choices: ['Power', 'Roads or ports', 'Permits and processing', 'Land tenure', 'Finance', 'Skills', 'Security', 'Other'] },
-  R4: { kind: 'text',   items: ['name', 'location', 'land'] },
-  R5: { kind: 'text',   items: ['text'] },
-  P1: { kind: 'scale',  items: ['score'], min: 1, max: 5 },
-  P2: { kind: 'scale',  items: ['score'], min: 1, max: 5 },
-  P3: { kind: 'scale',  items: ['score'], min: 1, max: 5 },
-  P4: { kind: 'scale',  items: ['score'], min: 1, max: 5 },
-  P5: { kind: 'scale',  items: ['score'], min: 1, max: 5 },
-  P6: { kind: 'scale',  items: ['score'], min: 1, max: 5 },
-  C1: { kind: 'multi',  items: ['A1', 'A2', 'A3', 'A4', 'A5'], min: 0, max: 1 }
+  W0: { text: { t: 'text', max: 40 } },
+  R1: { score: { t: 'choice', choices: ['Yes', 'Partly', 'No'] }, why: { t: 'choice', choices: R1_WHY }, note: { t: 'text', max: 160 } },
+  R2: { score: { t: 'text', max: 120 }, other: { t: 'text', max: 120 } },   // options are territory-specific, shown from the page's context data
+  R3: { score: { t: 'choice', choices: CONSTRAINTS }, other: { t: 'text', max: 120 } },
+  R4: { site: { t: 'text', max: 200 }, stage: { t: 'choice', choices: STAGES }, other: { t: 'text', max: 160 } },
+  R5: { score: { t: 'choice', choices: MISSED }, text: { t: 'text', max: 160 } },
+  P1: { score: SCALE }, P2: { score: SCALE }, P3: { score: SCALE }, P4: { score: SCALE }, P5: { score: SCALE }, P6: { score: SCALE },
+  C1: { A1: FLAG, A2: FLAG, A3: FLAG, A4: FLAG, A5: FLAG, none: FLAG }
 };
 const TERRITORIES = ['Maguindanao del Norte','Maguindanao del Sur','Lanao del Sur','Basilan','Tawi-Tawi','Special Geographic Area','Cotabato City','Outside BARMM'];
 const TYPES = ['LEDIPO','Other LGU official','MTIT-BOI or BARMM ministry','National agency','Private sector','Academe or civil society','Other'];
 const SECTORS = ['Agriculture and fishery','Halal industry','Tourism','Energy','Infrastructure and logistics','Finance','Trade and services','General or cross-sector'];
-const MAX_TEXT = 500;
 const MAX_ANSWERS_PER_CALL = 40;
 const CACHE_STATE_S = 4;
 const CACHE_RESULTS_S = 3;
@@ -158,17 +161,24 @@ function submit_(body) {
     const def = QUESTIONS[q];
     if (!def) return { ok: false, error: 'bad_question', q: q };
     if (state.closed.indexOf(q) >= 0) return { ok: false, error: 'closed', q: q, state: state };
-    const item = String(a.item || def.items[0]);
-    if (def.items.indexOf(item) < 0) return { ok: false, error: 'bad_item', q: q, item: item };
-    let score = '';
-    if (a.score !== null && a.score !== undefined && a.score !== '') {
-      score = Number(a.score);
-      const lo = def.min === undefined ? 0 : def.min, hi = def.max === undefined ? 5 : def.max;
-      if (!isFinite(score) || score < lo || score > hi || Math.round(score) !== score) return { ok: false, error: 'bad_score', q: q };
-    }
-    let text = safeText_(a.text, MAX_TEXT);
-    if (def.kind === 'choice' && item === 'score') {
-      if (def.choices.indexOf(text) < 0) return { ok: false, error: 'bad_choice', q: q };
+    const item = String(a.item || Object.keys(def)[0]);
+    const rule = def[item];
+    if (!rule) return { ok: false, error: 'bad_item', q: q, item: item };
+    const hasScore = !(a.score === null || a.score === undefined || a.score === '');
+    let score = hasScore ? Number(a.score) : '';
+    let text = safeText_(a.text, rule.t === 'text' ? rule.max : 160);   // rule.max is a score bound for scales, not a length
+    if (rule.t === 'scale') {
+      if (hasScore) {
+        if (!isFinite(score) || Math.round(score) !== score || score < rule.min || score > rule.max) return { ok: false, error: 'bad_score', q: q };
+        text = '';
+      } else if (rule.texts.indexOf(text) < 0) return { ok: false, error: 'bad_score', q: q };
+    } else if (rule.t === 'flag') {
+      if (score !== 0 && score !== 1) return { ok: false, error: 'bad_score', q: q };
+      text = '';
+    } else {
+      if (hasScore) return { ok: false, error: 'bad_score', q: q };
+      if (rule.t === 'choice' && rule.choices.indexOf(text) < 0) return { ok: false, error: 'bad_choice', q: q, item: item };
+      if (rule.t === 'text' && !text) return { ok: false, error: 'empty_text', q: q, item: item };
     }
     rows.push([now, session, participant, channel, profile.respondent_type, profile.territory, profile.lgu, profile.sector,
       q, item, score, text, safeText_(a.client_at, 40)]);
