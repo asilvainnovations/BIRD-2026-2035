@@ -114,6 +114,54 @@
   .vd-ok { display: inline-block; margin-left: .25rem; font-size: .66rem; text-transform: uppercase; letter-spacing: .05em; color: #065f46; background: #dcfce7; border-radius: 999px; padding: 0 .4rem; }
   .vd-src { margin-top: .6rem; font-size: .78rem; line-height: 1.45; color: #4b6058; font-weight: 500; }
 
+
+  /* Pipeline leak (₱100 → ₱11.50) */
+  .leak { margin: 1.1rem auto 0; max-width: 60rem; background: #fff; border: 1px solid rgba(6,78,59,.14); border-radius: 1rem; padding: 1.1rem 1.2rem; box-shadow: 0 12px 28px -18px rgba(2,44,34,.35); }
+  .lk-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .6rem; margin-bottom: .9rem; }
+  .lk-big { font-family: 'Poppins', sans-serif; font-weight: 800; font-size: clamp(2rem, 1.5rem + 2vw, 3.2rem); line-height: 1; color: var(--ink); }
+  .lk-gold { color: #9a6a00; }
+  .lk-arrow { font-size: 1.8rem; color: #5b7069; }
+  .lk-cap { flex-basis: 100%; font-size: 1rem; color: #2b443b; }
+  .lk-row { display: grid; grid-template-columns: minmax(8.5rem, 26%) 1fr 4.6rem; gap: .8rem; align-items: center; margin: .42rem 0; }
+  .lk-lab { font-weight: 700; color: var(--ink); line-height: 1.15; }
+  .lk-lab small { display: block; font-weight: 500; font-size: .76rem; color: #5b7069; }
+  .lk-trk { height: 1.15rem; border-radius: 999px; background: rgba(6,78,59,.09); overflow: hidden; }
+  .lk-fill { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #0f766e, #14b8a6); }
+  .lk-full { background: rgba(6,78,59,.28); }
+  .lk-last { background: linear-gradient(90deg, #9a7424, #e8c560); }
+  .lk-val { font-family: 'Poppins', sans-serif; font-weight: 700; text-align: right; color: var(--ink); }
+  .lk-start .lk-lab { color: #5b7069; }
+  .lk-src { margin-top: .8rem; font-size: .8rem; line-height: 1.45; color: #4b6058; font-weight: 500; }
+  /* Recommendations and asks */
+  .ask-grid { display: grid; grid-template-columns: 1fr; gap: 1rem; margin-top: 1.1rem; max-width: 72rem; }
+  @media (min-width: 900px) { .ask-grid { grid-template-columns: 1fr 1fr; } }
+  .ask-col { background: #fff; border: 1px solid rgba(6,78,59,.14); border-radius: 1rem; padding: 1.1rem 1.2rem; box-shadow: 0 12px 28px -18px rgba(2,44,34,.35); }
+  .ask-col h3 { font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 1.15rem; color: var(--ink); margin-bottom: .6rem; }
+  .ask-col ol { list-style: decimal; margin: 0; padding-left: 1.3rem; display: grid; gap: .55rem; color: #1f3a31; font-size: 1.02rem; line-height: 1.4; }
+  .ask-col ol b { color: var(--ink); }
+  .ask-col ol li::marker { color: #9a7424; font-family: 'Poppins', sans-serif; font-weight: 700; }
+  .ask-gold { border: 2px solid #c9a84c; background: linear-gradient(180deg, #fffaf0, #fff); }
+  .ask-note { margin-top: .7rem; font-size: .82rem; color: #5b7069; font-weight: 500; }
+  /* Consultation slide */
+  .cs-grid { display: grid; grid-template-columns: 1fr; gap: 1rem; margin-top: 1.1rem; max-width: 72rem; align-items: start; }
+  @media (min-width: 900px) { .cs-grid { grid-template-columns: auto 1fr; } }
+  .cs-join { display: flex; flex-direction: column; align-items: center; gap: .7rem; background: #022c22; color: #f7f3eb; border-radius: 1rem; padding: 1.1rem; text-decoration: none; border: 2px solid #c9a84c; }
+  .cs-qr svg { display: block; width: min(220px, 60vw); height: auto; border-radius: .6rem; }
+  .cs-url { font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 1.15rem; text-align: center; }
+  .cs-url small { font-family: 'Roboto Condensed', sans-serif; font-weight: 500; font-size: .78rem; color: #b7c9c1; }
+  .cs-rounds { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; counter-reset: r; }
+  .cs-rounds li { counter-increment: r; position: relative; background: #fff; border: 1px solid rgba(6,78,59,.14); border-radius: .9rem; padding: .75rem 1rem .75rem 3.2rem; box-shadow: 0 1px 2px rgba(2,44,34,.06); }
+  .cs-rounds li::before { content: counter(r); position: absolute; left: .9rem; top: .7rem; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: #c9a84c; color: #1d1606; font-family: 'Poppins', sans-serif; font-weight: 800; display: grid; place-items: center; font-size: .9rem; }
+  .cs-rounds b { font-family: 'Poppins', sans-serif; color: var(--ink); display: block; }
+  .cs-rounds span { color: #2b443b; font-size: .95rem; }
+  .cs-rules { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; align-items: center; margin-top: 1rem; font-size: .95rem; color: #2b443b; }
+  .cs-rules b { padding: .1rem .55rem; border-radius: 999px; margin-right: .25rem; }
+  .cs-ok { background: #ccfbf1; color: #115e59; } .cs-am { background: #fdf3d8; color: #7a5200; } .cs-no { background: #ffedd5; color: #9a3412; }
+  .cs-pres { margin-left: auto; font-weight: 700; color: #7a5200; }
+  .cta-brand-pair { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; max-width: 46rem; margin: 1.6rem auto 0; }
+  .cta-brand-pair img { width: 100%; height: auto; border-radius: .8rem; border: 2px solid rgba(201,168,76,.55); }
+  @media (max-width: 560px) { .cta-brand-pair { grid-template-columns: 1fr; } }
+
   /* Films */
   .film { border-radius: 1rem; overflow: hidden; border: 1px solid rgba(201,168,76,.3); background: #000; max-width: 64rem; margin: 0 auto; }
   .film video { display: block; width: 100%; height: auto; aspect-ratio: 16/9; background: #000; max-height: 70vh; }
@@ -383,7 +431,7 @@
     <figure class="shot rv d2">
       <button type="button" class="zoom-btn" data-full="assets/slides/1-cover.webp" data-caption="The Emerging Bangsamoro: A Hub for Resilient and Ethical Growth"><span class="sr-only">Open a larger view: </span><img src="assets/slides/1-cover.webp" srcset="assets/slides/960/1-cover.webp 960w, assets/slides/1-cover.webp 1834w" sizes="(min-width: 1024px) 64rem, 100vw" width="1834" height="1024" alt="Cover slide: Investment Roadmap 2026–2035, with the BARMM seal, the Ministry of Trade, Investments and Tourism logo and a gold mosque skyline." decoding="async" fetchpriority="high"><span class="zoom-hint" aria-hidden="true">⤢ Tap to zoom</span></button>
     </figure>
-    <ul class="pts txt rv d3"><li>The Bangsamoro Investment Roadmap covers 2026 to 2035.</li><li>Prepared for the Ministry of Trade, Investments and Tourism (MTIT), BARMM.</li></ul>
+    <ul class="pts txt rv d3"><li><b>The question for this hour:</b> why is a region this rich still this poor?</li><li>The Bangsamoro Investment Roadmap covers 2026 to 2035.</li><li>Prepared for the Ministry of Trade, Investments and Tourism (MTIT), BARMM.</li></ul>
     <p class="start-hint txt rv d4"><span class="hint" aria-hidden="true">↓</span> Scroll, swipe or press → · <kbd class="font-mono">O</kbd> lists all slides</p>
   </div>
 </section>
@@ -503,16 +551,16 @@
 </section>
 
 <!-- 07 · National incentives -->
-<section class="slide slide-light" id="i07" data-title="Aligning Regional Projects With the SIPP" aria-roledescription="slide">
+<section class="slide slide-light" id="i07" data-title="Aligning With the 2026 SIPP and CREATE MORE" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
       <p class="eyebrow ey-light mb-2 rv">07 · National incentives</p>
-      <h2 class="h-slide rv d1">Aligning Regional Projects With the SIPP</h2>
+      <h2 class="h-slide rv d1">Aligning With the 2026 SIPP and CREATE MORE</h2>
     </div>
     <figure class="shot rv d2">
-      <button type="button" class="zoom-btn" data-full="assets/slides/7-BIRD_alignment_with_SIPP.webp" data-caption="Aligning Regional Projects With the SIPP"><span class="sr-only">Open a larger view: </span><img src="assets/slides/7-BIRD_alignment_with_SIPP.webp" srcset="assets/slides/960/7-BIRD_alignment_with_SIPP.webp 960w, assets/slides/7-BIRD_alignment_with_SIPP.webp 1834w" sizes="(min-width: 1024px) 64rem, 100vw" width="1834" height="1024" alt="Pyramid of the Strategic Investment Priority Plan (SIPP) under the CREATE Act: Tier 1 base structure, Tier 2 value chain gaps, Tier 3 innovation." decoding="async" loading="lazy"><span class="zoom-hint" aria-hidden="true">⤢ Tap to zoom</span></button>
+      <button type="button" class="zoom-btn" data-full="assets/slides/7-BIRD_alignment_with_SIPP.webp" data-caption="Aligning With the 2026 SIPP and CREATE MORE"><span class="sr-only">Open a larger view: </span><img src="assets/slides/7-BIRD_alignment_with_SIPP.webp" srcset="assets/slides/960/7-BIRD_alignment_with_SIPP.webp 960w, assets/slides/7-BIRD_alignment_with_SIPP.webp 1834w" sizes="(min-width: 1024px) 64rem, 100vw" width="1834" height="1024" alt="Pyramid of the Strategic Investment Priority Plan (SIPP) under the CREATE Act: Tier 1 base structure, Tier 2 value chain gaps, Tier 3 innovation." decoding="async" loading="lazy"><span class="zoom-hint" aria-hidden="true">⤢ Tap to zoom</span></button>
     </figure>
-    <ul class="pts txt rv d3"><li>The SIPP lists priority activities that qualify for fiscal and non-fiscal incentives under the CREATE Act.</li><li>Tier 1: jobs and industrial support. Tier 2: value chain gaps such as import substitution and green economy. Tier 3: R&amp;D and high-tech manufacturing.</li></ul>
+    <ul class="pts txt rv d3"><li>CREATE MORE (Republic Act 12066) sets the national tax incentives: income tax holiday, special corporate income tax, enhanced deductions, and duty and VAT incentives.</li><li>The 2026 SIPP (Memorandum Order No. 47) decides which activities qualify. Its BARMM-specific list has only two items: halal tourism and Islamic bank operations. BIRD recommends an evidence-backed submission to widen it.</li><li>The draft Bangsamoro Investment Code (22 April 2026) should be harmonised before enactment and bring in CREATE MORE by reference, not restate it.</li></ul>
   </div>
 </section>
 
@@ -532,7 +580,7 @@
 
 <section class="slide slide-light" id="s6" data-title="Quantified SWOT" aria-roledescription="slide">
   <div class="inner">
-    <p class="eyebrow text-emerald mb-3 rv">Chapter 3 · Table 3-2</p>
+    <p class="eyebrow text-emerald mb-3 rv">09 · Chapter 3 · Table 3-2</p>
     <h2 class="h-slide mb-3 rv d1">A Scored SWOT, Not a List: 55 Factors Rated by Stakeholders</h2>
     <p class="lede text-forest/70 mb-7 rv d2">Each factor was rated for Impact and Likelihood (1–5) in the Validation Survey and scored with a formula suited to its family.</p>
     <div class="stack" id="swotQuad"></div>
@@ -542,7 +590,7 @@
 
 <section class="slide slide-light" id="s7" data-title="Strengths and opportunities" aria-roledescription="slide">
   <div class="inner">
-    <p class="eyebrow text-emerald mb-3 rv">Chapter 3 · Resilience drivers</p>
+    <p class="eyebrow text-emerald mb-3 rv">10 · Chapter 3 · Resilience drivers</p>
     <h2 class="h-slide mb-7 rv d1">What BARMM Can Build On</h2>
     <div class="stack">
       <div class="card p-5 rv d2"><div class="mb-3"><h3 class="font-serif text-2xl font-bold text-emerald">Strengths</h3><span class="block font-mono text-xs text-forest/60 mt-1">RI = (I × L) / 5 · scale 0–5</span></div><div id="barsS"></div></div>
@@ -554,7 +602,7 @@
 
 <section class="slide slide-light" id="s8" data-title="Weaknesses and threats" aria-roledescription="slide">
   <div class="inner">
-    <p class="eyebrow text-red-600 mb-3 rv">Chapter 3 · Risk exposure</p>
+    <p class="eyebrow text-red-600 mb-3 rv">11 · Chapter 3 · Risk exposure</p>
     <h2 class="h-slide mb-7 rv d1">What Holds the System Back — Mostly in <span style="color:#0284c7">Enablers</span></h2>
     <div class="stack">
       <div class="card p-5 rv d2"><div class="mb-3"><h3 class="font-serif text-2xl font-bold text-red-700">Weaknesses</h3><span class="block font-mono text-xs text-forest/60 mt-1">Risk = I × L · scale 1–25</span></div><div id="barsW"></div></div>
@@ -568,7 +616,7 @@
 <section class="slide slide-light" id="i09" data-title="Why the Roadmap Uses a Systems-Based Frame" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">09 · Systems approach</p>
+      <p class="eyebrow ey-light mb-2 rv">12 · Systems approach</p>
       <h2 class="h-slide rv d1">Why the Roadmap Uses a Systems-Based Frame</h2>
     </div>
     <figure class="shot rv d2">
@@ -582,7 +630,7 @@
 <section class="slide slide-light" id="i10" data-title="Treat Structures, Not Just Symptoms" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">10 · Systems approach</p>
+      <p class="eyebrow ey-light mb-2 rv">13 · Systems approach</p>
       <h2 class="h-slide rv d1">Treat Structures, Not Just Symptoms</h2>
     </div>
     <figure class="shot rv d2">
@@ -596,13 +644,16 @@
 <section class="slide slide-light" id="i11" data-title="Why Fragmented Efforts Fail: The Pipeline Leak" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">11 · Systems approach</p>
+      <p class="eyebrow ey-light mb-2 rv">14 · Systems approach</p>
       <h2 class="h-slide rv d1">Why Fragmented Efforts Fail: The Pipeline Leak</h2>
     </div>
-    <figure class="shot rv d2">
-      <button type="button" class="zoom-btn" data-full="assets/slides/11-why_fragmented_efforts_fail.webp" data-caption="Why Fragmented Efforts Fail: The Pipeline Leak"><span class="sr-only">Open a larger view: </span><img src="assets/slides/11-why_fragmented_efforts_fail.webp" srcset="assets/slides/960/11-why_fragmented_efforts_fail.webp 960w, assets/slides/11-why_fragmented_efforts_fail.webp 1834w" sizes="(min-width: 1024px) 64rem, 100vw" width="1834" height="1024" alt="Pipeline diagram of the five BEIE clusters with readiness ratings that compound into a low system throughput; the weakest link is the Enablers cluster." decoding="async" loading="lazy"><span class="zoom-hint" aria-hidden="true">⤢ Tap to zoom</span></button>
+    <figure class="leak rv d2" role="img" aria-label="Of every 100 pesos of potential, about 69 pesos pass Foundations, 46 pass Enablers, 31.20 pass Transformers, 22.60 pass Connectors, 16 pass Financiers and about 11.50 remain after the operating systems.">
+      <div class="lk-head"><span class="lk-big">₱100</span><span class="lk-arrow" aria-hidden="true">→</span><span class="lk-big lk-gold">₱11.50</span><span class="lk-cap">Of every ₱100 of potential, about ₱11.50 reaches the end of the chain</span></div>
+      <div class="lk-row lk-start"><span class="lk-lab">Potential</span><span class="lk-trk"><span class="lk-fill lk-full" style="width:100%"></span></span><span class="lk-val">₱100</span></div>
+      <div class="lk-row"><span class="lk-lab">Foundations<small>readiness 3.45 / 5</small></span><span class="lk-trk"><span class="lk-fill" style="width:69.0%"></span></span><span class="lk-val">₱69</span></div><div class="lk-row"><span class="lk-lab">Enablers<small>readiness 3.33 / 5</small></span><span class="lk-trk"><span class="lk-fill" style="width:46.0%"></span></span><span class="lk-val">₱46</span></div><div class="lk-row"><span class="lk-lab">Transformers<small>readiness 3.40 / 5</small></span><span class="lk-trk"><span class="lk-fill" style="width:31.2%"></span></span><span class="lk-val">₱31.20</span></div><div class="lk-row"><span class="lk-lab">Connectors<small>readiness 3.61 / 5</small></span><span class="lk-trk"><span class="lk-fill" style="width:22.6%"></span></span><span class="lk-val">₱22.60</span></div><div class="lk-row"><span class="lk-lab">Financiers<small>readiness 3.55 / 5</small></span><span class="lk-trk"><span class="lk-fill" style="width:16.0%"></span></span><span class="lk-val">₱16</span></div><div class="lk-row"><span class="lk-lab">Operating systems<small>readiness 3.58 / 5</small></span><span class="lk-trk"><span class="lk-fill lk-last" style="width:11.5%"></span></span><span class="lk-val">₱11.50</span></div>
+      <figcaption class="lk-src">Each cluster looks about 69% ready on its own; multiplied along the chain, the gaps compound. Illustrative systems heuristic, not an official statistic. Source: Chapter 2, Table 2-16; BIRD Validation Survey 2026 (63–73 valid answers per cluster).</figcaption>
     </figure>
-    <ul class="pts txt rv d3"><li>Readiness ratings across the five clusters compound; they do not average out.</li><li>The weakest cluster, Enablers, limits the whole pipeline, so weak links cap results.</li><li>Across the five clusters, readiness of about 46–72% compounds to roughly 11.5% system throughput (Chapter 2, Table 2-16; BIRD Validation Survey 2026).</li></ul>
+    <ul class="pts txt rv d3"><li>Value passes through the clusters in a chain, so readiness gaps multiply rather than average out.</li><li>The weakest link, Enablers (power, roads, ports, internet and skills), caps the whole pipeline.</li><li>Fixing one sector alone never works: the leak moves to the next weakest link.</li></ul>
   </div>
 </section>
 
@@ -610,7 +661,7 @@
 <section class="slide slide-light" id="i12" data-title="System Traps and Where to Intervene" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">12 · Systems approach</p>
+      <p class="eyebrow ey-light mb-2 rv">15 · Systems approach</p>
       <h2 class="h-slide rv d1">System Traps and Where to Intervene</h2>
     </div>
     <figure class="shot rv d2">
@@ -622,7 +673,7 @@
 
 <section class="slide slide-light" id="s9" data-title="Systems archetypes" aria-roledescription="slide">
   <div class="inner">
-    <p class="eyebrow text-mint mb-3 rv">Chapter 2 · Systems diagnosis</p>
+    <p class="eyebrow text-mint mb-3 rv">16 · Chapter 2 · Systems diagnosis</p>
     <h2 class="h-slide mb-3 rv d1">Six Recurring Traps — Validated by Stakeholders</h2>
     <p class="lede text-cream/70 mb-4 rv d2">Each cluster acts like a known systems trap. Pick one to see its loops and how it plays out to 2035.</p>
     <div class="arch-tabs rv d3" id="archTabs" role="group" aria-label="Choose a systems trap"></div>
@@ -634,7 +685,7 @@
 <section class="slide slide-light" id="i13" data-title="The Investment-Development Virtuous Cycle" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">13 · Systems dynamics</p>
+      <p class="eyebrow ey-light mb-2 rv">17 · Systems dynamics</p>
       <h2 class="h-slide rv d1">The Investment-Development Virtuous Cycle</h2>
     </div>
     <figure class="shot rv d2">
@@ -648,7 +699,7 @@
 <section class="slide slide-light" id="i14" data-title="Two Linked Loops Make Growth Compound" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">14 · Systems dynamics</p>
+      <p class="eyebrow ey-light mb-2 rv">18 · Systems dynamics</p>
       <h2 class="h-slide rv d1">Two Linked Loops Make Growth Compound</h2>
     </div>
     <figure class="shot rv d2">
@@ -662,7 +713,7 @@
 <section class="slide slide-light" id="i15" data-title="The Bangsamoro Economic and Investment Ecosystem" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">15 · BEIE framework</p>
+      <p class="eyebrow ey-light mb-2 rv">19 · BEIE framework</p>
       <h2 class="h-slide rv d1">The Bangsamoro Economic and Investment Ecosystem</h2>
     </div>
     <figure class="shot rv d2">
@@ -676,7 +727,7 @@
 <section class="slide slide-light" id="i16" data-title="Four Cross-Cutting Operating Systems Anchor the BEIE" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">16 · Operating systems</p>
+      <p class="eyebrow ey-light mb-2 rv">20 · Operating systems</p>
       <h2 class="h-slide rv d1">Four Cross-Cutting Operating Systems Anchor the BEIE</h2>
     </div>
     <figure class="shot rv d2">
@@ -690,7 +741,7 @@
 <section class="slide slide-light" id="i17" data-title="Trust Is the Currency of Investment" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">17 · Operating systems</p>
+      <p class="eyebrow ey-light mb-2 rv">21 · Operating systems</p>
       <h2 class="h-slide rv d1">Trust Is the Currency of Investment</h2>
     </div>
     <figure class="shot rv d2">
@@ -700,11 +751,11 @@
   </div>
 </section>
 
-<!-- 18 · LP1 -->
+<!-- 18 · LP3 -->
 <section class="slide slide-light" id="i18" data-title="Fixes That Fail: Quick Incentives, Slow Reform" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">18 · LP1</p>
+      <p class="eyebrow ey-light mb-2 rv">22 · LP3</p>
       <h2 class="h-slide rv d1">Fixes That Fail: Quick Incentives, Slow Reform</h2>
     </div>
     <figure class="shot rv d2">
@@ -718,7 +769,7 @@
 <section class="slide slide-light" id="i19" data-title="Escalation: Rival Mobilisation Erodes the Investment Climate" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">19 · Systems archetype</p>
+      <p class="eyebrow ey-light mb-2 rv">23 · Systems archetype</p>
       <h2 class="h-slide rv d1">Escalation: Rival Mobilisation Erodes the Investment Climate</h2>
     </div>
     <figure class="shot rv d2">
@@ -732,7 +783,7 @@
 <section class="slide slide-light" id="i20" data-title="The Big Man Archetype: Patronage Traps Development" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">20 · Systems archetype</p>
+      <p class="eyebrow ey-light mb-2 rv">24 · Systems archetype</p>
       <h2 class="h-slide rv d1">The Big Man Archetype: Patronage Traps Development</h2>
     </div>
     <figure class="shot rv d2">
@@ -746,7 +797,7 @@
 <section class="slide slide-light" id="i21" data-title="The Five Clusters of the BEIE Engine" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">21 · BEIE clusters</p>
+      <p class="eyebrow ey-light mb-2 rv">25 · BEIE clusters</p>
       <h2 class="h-slide rv d1">The Five Clusters of the BEIE Engine</h2>
     </div>
     <figure class="shot rv d2">
@@ -760,7 +811,7 @@
 <section class="slide slide-light" id="i22" data-title="Foundations: The Infrastructure-First Resource Base" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">22 · Foundations</p>
+      <p class="eyebrow ey-light mb-2 rv">26 · Foundations</p>
       <h2 class="h-slide rv d1">Foundations: The Infrastructure-First Resource Base</h2>
     </div>
     <div class="rep rv d2" role="group" aria-label="Four quadrants: Agri-Fisheries, Energy, Forestry and Environment, with the key claim for each.">
@@ -774,7 +825,7 @@
 <section class="slide slide-light" id="i23" data-title="Draft JMC 2026-01 Turns Conservation Into Local Revenue" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">23 · LP5</p>
+      <p class="eyebrow ey-light mb-2 rv">27 · LP5</p>
       <h2 class="h-slide rv d1">Draft JMC 2026-01 Turns Conservation Into Local Revenue</h2>
     </div>
     <figure class="shot rv d2">
@@ -788,7 +839,7 @@
 <section class="slide slide-light" id="i24" data-title="Tragedy of the Commons: Shared Resources Run Out" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">24 · LP5</p>
+      <p class="eyebrow ey-light mb-2 rv">28 · LP5</p>
       <h2 class="h-slide rv d1">Tragedy of the Commons: Shared Resources Run Out</h2>
     </div>
     <figure class="shot rv d2">
@@ -802,7 +853,7 @@
 <section class="slide slide-light" id="i25" data-title="Transformers Turn Raw Inputs Into High-Value Halal Exports" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">25 · Transformers</p>
+      <p class="eyebrow ey-light mb-2 rv">29 · Transformers</p>
       <h2 class="h-slide rv d1">Transformers Turn Raw Inputs Into High-Value Halal Exports</h2>
     </div>
     <figure class="shot rv d2">
@@ -816,7 +867,7 @@
 <section class="slide slide-light" id="i26" data-title="The Halal Industry Advantage" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">26 · Halal industry</p>
+      <p class="eyebrow ey-light mb-2 rv">30 · Halal industry</p>
       <h2 class="h-slide rv d1">The Halal Industry Advantage</h2>
     </div>
     <figure class="shot rv d2">
@@ -830,7 +881,7 @@
 <section class="slide slide-light" id="i27" data-title="Two Zone Hubs: Polloc Now, WOW Matanog Next" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">27 · Economic zones</p>
+      <p class="eyebrow ey-light mb-2 rv">31 · Economic zones</p>
       <h2 class="h-slide rv d1">Two Zone Hubs: Polloc Now, WOW Matanog Next</h2>
     </div>
     <figure class="shot rv d2">
@@ -840,11 +891,11 @@
   </div>
 </section>
 
-<!-- 28 · LP3 -->
+<!-- 28 · LP1 -->
 <section class="slide slide-light" id="i28" data-title="Growth and Underinvestment: Demand Outruns Capacity" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">28 · LP3</p>
+      <p class="eyebrow ey-light mb-2 rv">32 · LP1</p>
       <h2 class="h-slide rv d1">Growth and Underinvestment: Demand Outruns Capacity</h2>
     </div>
     <figure class="shot rv d2">
@@ -858,7 +909,7 @@
 <section class="slide slide-light" id="i29" data-title="Enablers: The Support Architecture for Value Creation" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">29 · Enablers</p>
+      <p class="eyebrow ey-light mb-2 rv">33 · Enablers</p>
       <h2 class="h-slide rv d1">Enablers: The Support Architecture for Value Creation</h2>
     </div>
     <figure class="shot rv d2">
@@ -872,7 +923,7 @@
 <section class="slide slide-light" id="i30" data-title="Digital Transformation (BEGMP) Bridges the Digital Divide" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">30 · Digital</p>
+      <p class="eyebrow ey-light mb-2 rv">34 · Digital</p>
       <h2 class="h-slide rv d1">Digital Transformation (BEGMP) Bridges the Digital Divide</h2>
     </div>
     <figure class="shot rv d2">
@@ -886,7 +937,7 @@
 <section class="slide slide-light" id="i31" data-title="Enablers: Lifting MSMEs Through Three Steps" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">31 · MSME sector</p>
+      <p class="eyebrow ey-light mb-2 rv">35 · MSME sector</p>
       <h2 class="h-slide rv d1">Enablers: Lifting MSMEs Through Three Steps</h2>
     </div>
     <figure class="shot rv d2">
@@ -900,7 +951,7 @@
 <section class="slide slide-light" id="i32" data-title="Enablers: Human Capital and Social Protection" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">32 · Human capital</p>
+      <p class="eyebrow ey-light mb-2 rv">36 · Human capital</p>
       <h2 class="h-slide rv d1">Enablers: Human Capital and Social Protection</h2>
     </div>
     <figure class="shot rv d2">
@@ -914,7 +965,7 @@
 <section class="slide slide-light" id="i33" data-title="Limits to Growth: Investment Hits an Infrastructure Ceiling" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">33 · LP2</p>
+      <p class="eyebrow ey-light mb-2 rv">37 · LP2</p>
       <h2 class="h-slide rv d1">Limits to Growth: Investment Hits an Infrastructure Ceiling</h2>
     </div>
     <figure class="shot rv d2">
@@ -928,7 +979,7 @@
 <section class="slide slide-light" id="i34" data-title="Connectors: Linking Local Value to Global Demand" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">34 · Cluster 4 Connectors</p>
+      <p class="eyebrow ey-light mb-2 rv">38 · Cluster 4 Connectors</p>
       <h2 class="h-slide rv d1">Connectors: Linking Local Value to Global Demand</h2>
     </div>
     <figure class="shot rv d2">
@@ -942,7 +993,7 @@
 <section class="slide slide-light" id="i35" data-title="Connectors Link Local Value to Global Markets" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">35 · Cluster 4 Connectors</p>
+      <p class="eyebrow ey-light mb-2 rv">39 · Cluster 4 Connectors</p>
       <h2 class="h-slide rv d1">Connectors Link Local Value to Global Markets</h2>
     </div>
     <figure class="shot rv d2">
@@ -956,7 +1007,7 @@
 <section class="slide slide-light" id="i36" data-title="The BIMP-EAGA Corridor: Maritime Trade Routes" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">36 · Cluster 4 Connectors</p>
+      <p class="eyebrow ey-light mb-2 rv">40 · Cluster 4 Connectors</p>
       <h2 class="h-slide rv d1">The BIMP-EAGA Corridor: Maritime Trade Routes</h2>
     </div>
     <figure class="shot rv d2">
@@ -970,7 +1021,7 @@
 <section class="slide slide-light" id="i37" data-title="Three Priority Tourism Sites Ready for Investment" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">37 · Cluster 4 Connectors</p>
+      <p class="eyebrow ey-light mb-2 rv">41 · Cluster 4 Connectors</p>
       <h2 class="h-slide rv d1">Three Priority Tourism Sites Ready for Investment</h2>
     </div>
     <figure class="shot rv d2">
@@ -984,7 +1035,7 @@
 <section class="slide slide-light" id="i38" data-title="Cultural Tourism Hub: Three Stages to 2030" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">38 · Cluster 4 Connectors</p>
+      <p class="eyebrow ey-light mb-2 rv">42 · Cluster 4 Connectors</p>
       <h2 class="h-slide rv d1">Cultural Tourism Hub: Three Stages to 2030</h2>
     </div>
     <figure class="shot rv d2">
@@ -998,7 +1049,7 @@
 <section class="slide slide-light" id="i39" data-title="Success to the Successful: Mainland Pulls Ahead of Islands" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">39 · Systems archetype</p>
+      <p class="eyebrow ey-light mb-2 rv">43 · Systems archetype</p>
       <h2 class="h-slide rv d1">Success to the Successful: Mainland Pulls Ahead of Islands</h2>
     </div>
     <figure class="shot rv d2">
@@ -1012,7 +1063,7 @@
 <section class="slide slide-light" id="i40" data-title="Financiers: Powering the Bloodstream of the Economy" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">40 · Cluster 5 Financiers</p>
+      <p class="eyebrow ey-light mb-2 rv">44 · Cluster 5 Financiers</p>
       <h2 class="h-slide rv d1">Financiers: Powering the Bloodstream of the Economy</h2>
     </div>
     <figure class="shot rv d2">
@@ -1026,7 +1077,7 @@
 <section class="slide slide-light" id="i41" data-title="Islamic Finance Roadmap, 2024 to 2028" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">41 · Islamic finance</p>
+      <p class="eyebrow ey-light mb-2 rv">45 · Islamic finance</p>
       <h2 class="h-slide rv d1">Islamic Finance Roadmap, 2024 to 2028</h2>
     </div>
     <figure class="shot rv d2">
@@ -1040,7 +1091,7 @@
 <section class="slide slide-light" id="i42" data-title="One Investment Chain: No Sector Thrives Alone" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">42 · Interdependence</p>
+      <p class="eyebrow ey-light mb-2 rv">46 · Interdependence</p>
       <h2 class="h-slide rv d1">One Investment Chain: No Sector Thrives Alone</h2>
     </div>
     <figure class="shot rv d2">
@@ -1054,7 +1105,7 @@
 <section class="slide slide-light" id="i43" data-title="Shifting the Burden: Conventional Finance as a Stopgap" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">43 · LP4</p>
+      <p class="eyebrow ey-light mb-2 rv">47 · LP4</p>
       <h2 class="h-slide rv d1">Shifting the Burden: Conventional Finance as a Stopgap</h2>
     </div>
     <figure class="shot rv d2">
@@ -1068,7 +1119,7 @@
 <section class="slide slide-light" id="i44" data-title="From Isolated Sectors to One Integrated Ecosystem" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">44 · Framework</p>
+      <p class="eyebrow ey-light mb-2 rv">48 · Framework</p>
       <h2 class="h-slide rv d1">From Isolated Sectors to One Integrated Ecosystem</h2>
     </div>
     <figure class="shot rv d2">
@@ -1082,7 +1133,7 @@
 <section class="slide slide-light" id="i45" data-title="How Moral Governance De-Risks Capital" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">45 · Moral governance</p>
+      <p class="eyebrow ey-light mb-2 rv">49 · Moral governance</p>
       <h2 class="h-slide rv d1">How Moral Governance De-Risks Capital</h2>
     </div>
     <figure class="shot rv d2">
@@ -1096,7 +1147,7 @@
 <section class="slide slide-light" id="i46" data-title="The BEIE Clusters Depend on Each Other" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">46 · Interdependence</p>
+      <p class="eyebrow ey-light mb-2 rv">50 · Interdependence</p>
       <h2 class="h-slide rv d1">The BEIE Clusters Depend on Each Other</h2>
     </div>
     <figure class="shot rv d2">
@@ -1110,13 +1161,13 @@
 <section class="slide slide-light" id="i47" data-title="Each Systemic Trap Has a Matching High-Leverage Fix" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">47 · Leverage</p>
+      <p class="eyebrow ey-light mb-2 rv">51 · Leverage</p>
       <h2 class="h-slide rv d1">Each Systemic Trap Has a Matching High-Leverage Fix</h2>
     </div>
     <figure class="shot rv d2">
       <button type="button" class="zoom-btn" data-full="assets/slides/47-leverage_matrix.webp" data-caption="Each Systemic Trap Has a Matching High-Leverage Fix"><span class="sr-only">Open a larger view: </span><img src="assets/slides/47-leverage_matrix.webp" srcset="assets/slides/960/47-leverage_matrix.webp 960w, assets/slides/47-leverage_matrix.webp 1834w" sizes="(min-width: 1024px) 64rem, 100vw" width="1834" height="1024" alt="Table pairing four systemic traps (archetypes) with high-leverage interventions and their leverage-point levels L5, L6, L10 and L1." decoding="async" loading="lazy"><span class="zoom-hint" aria-hidden="true">⤢ Tap to zoom</span></button>
     </figure>
-    <ul class="pts txt rv d3"><li>Fixes that Fail (rules, L5): pair incentives with capacity milestones, such as Bangsamoro Halal Board (BHB) accreditation and digital registration.</li><li>Tragedy of the Commons (information, L6): Forestry Code and satellite tracking. The Big Man (paradigm, L1): shift from &#x27;power over&#x27; to &#x27;power with&#x27;.</li><li>Limits to Growth (structure, L10): front-load the Zamboanga–Basilan Interconnection Project (ZBIP) and farm-to-market roads.</li></ul>
+    <ul class="pts txt rv d3"><li>The TOWS matrix turned the scored SWOT into 14 strategies; the leverage points decide where to push first.</li><li>Fixes that Fail (rules, L5): pair incentives with capacity milestones, such as Bangsamoro Halal Board (BHB) accreditation and digital registration.</li><li>Tragedy of the Commons (information, L6): Forestry Code and satellite tracking. The Big Man (paradigm, L1): shift from &#x27;power over&#x27; to &#x27;power with&#x27;.</li><li>Limits to Growth (structure, L10): front-load the Zamboanga–Basilan Interconnection Project (ZBIP) and farm-to-market roads.</li></ul>
   </div>
 </section>
 
@@ -1124,7 +1175,7 @@
 <section class="slide slide-light" id="i48" data-title="Moral Governance Is the System&#x27;s Stabiliser" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">48 · Moral governance</p>
+      <p class="eyebrow ey-light mb-2 rv">52 · Moral governance</p>
       <h2 class="h-slide rv d1">Moral Governance Is the System&#x27;s Stabiliser</h2>
     </div>
     <figure class="shot rv d2">
@@ -1138,7 +1189,7 @@
 <section class="slide slide-light" id="i49" data-title="Four Pathways to Scale Regional Value Creation" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">49 · Four options</p>
+      <p class="eyebrow ey-light mb-2 rv">53 · Four options</p>
       <h2 class="h-slide rv d1">Four Pathways to Scale Regional Value Creation</h2>
     </div>
     <figure class="shot rv d2">
@@ -1152,7 +1203,7 @@
 <section class="slide slide-light" id="i50" data-title="IEDS Ranks First Among the Four Strategy Options" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">50 · IEDS ranking</p>
+      <p class="eyebrow ey-light mb-2 rv">54 · IEDS ranking</p>
       <h2 class="h-slide rv d1">IEDS Ranks First Among the Four Strategy Options</h2>
     </div>
     <figure class="shot rv d2">
@@ -1166,25 +1217,25 @@
 <section class="slide slide-light" id="i51" data-title="Five Interventions Shift the Whole BEIE System" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">51 · Five interventions</p>
+      <p class="eyebrow ey-light mb-2 rv">55 · Five interventions</p>
       <h2 class="h-slide rv d1">Five Interventions Shift the Whole BEIE System</h2>
     </div>
     <figure class="shot rv d2">
       <button type="button" class="zoom-btn" data-full="assets/slides/51-5_interventions.webp" data-caption="Five Interventions Shift the Whole BEIE System"><span class="sr-only">Open a larger view: </span><img src="assets/slides/51-5_interventions.webp" srcset="assets/slides/960/51-5_interventions.webp 960w, assets/slides/51-5_interventions.webp 1834w" sizes="(min-width: 1024px) 64rem, 100vw" width="1834" height="1024" alt="Five gold circles on a balance beam above the BEIE Ecosystem: halal certification, infrastructure-energy nexus, governance and investor confidence, Islamic finance, green economy revenue." decoding="async" loading="lazy"><span class="zoom-hint" aria-hidden="true">⤢ Tap to zoom</span></button>
     </figure>
-    <ul class="pts txt rv d3"><li>Halal certification integrity (OIC/SMIIC halal standards accreditation) breaks Fixes that Fail; the infrastructure-energy nexus breaks Limits to Growth.</li><li>Governance and investor confidence breaks Growth and Underinvestment; Islamic finance addresses Shifting the Burden.</li><li>Green economy revenue (Forestry Code, PES, carbon revenue) breaks the Tragedy of the Commons.</li></ul>
+    <ul class="pts txt rv d3"><li>LP1 Halal certification integrity (OIC/SMIIC accreditation, certifiers ahead of demand) breaks Growth and Underinvestment; LP2, the infrastructure–energy–connectivity nexus, breaks Limits to Growth.</li><li>LP3 Governance and investor confidence (incentives tied to reform) breaks Fixes that Fail; LP4 Islamic finance addresses Shifting the Burden.</li><li>LP5 Green economy revenue (Forestry Code, PES and carbon revenue) breaks the Tragedy of the Commons.</li></ul>
   </div>
 </section>
 
 <section class="slide slide-light" id="s12" data-title="Five Critical Leverage Points" aria-roledescription="slide">
   <div class="inner">
-    <p class="eyebrow text-mint mb-3 rv">Chapter 3 · Section B</p>
+    <p class="eyebrow text-mint mb-3 rv">56 · Chapter 3 · Section B</p>
     <h2 class="h-slide mb-3 rv d1">Five Critical Leverage Points</h2>
     <p class="lede text-cream/70 mb-8 rv d2">Where a small, well-placed intervention shifts the whole system. Each one weakens a named archetype.</p>
     <div class="stack">
-      <div class="card p-4 rv d1"><h3 class="font-semibold text-lg leading-snug"><span class="font-serif text-3xl font-bold gold-text mr-2 align-[-.1em]">LP1</span>Halal certification integrity</h3><p class="text-sm text-cream/70 mt-1">OIC/SMIIC accreditation as the market-access gateway</p><p class="chip mt-2 bg-white/10 text-mint">vs Fixes that Fail</p></div>
+      <div class="card p-4 rv d1"><h3 class="font-semibold text-lg leading-snug"><span class="font-serif text-3xl font-bold gold-text mr-2 align-[-.1em]">LP1</span>Halal certification integrity</h3><p class="text-sm text-cream/70 mt-1">OIC/SMIIC accreditation and certifier capacity ahead of demand</p><p class="chip mt-2 bg-white/10 text-mint">vs Growth &amp; Underinvestment</p></div>
       <div class="card p-4 rv d2"><h3 class="font-semibold text-lg leading-snug"><span class="font-serif text-3xl font-bold gold-text mr-2 align-[-.1em]">LP2</span>Infrastructure–energy–connectivity nexus</h3><p class="text-sm text-cream/70 mt-1">Raise the ceiling: power, ports, broadband, skills</p><p class="chip mt-2 bg-white/10 text-mint">vs Limits to Growth</p></div>
-      <div class="card p-4 rv d3"><h3 class="font-semibold text-lg leading-snug"><span class="font-serif text-3xl font-bold gold-text mr-2 align-[-.1em]">LP3</span>Governance–investor confidence</h3><p class="text-sm text-cream/70 mt-1">Facilitation, aftercare and moral governance</p><p class="chip mt-2 bg-white/10 text-mint">vs Growth &amp; Underinvestment</p></div>
+      <div class="card p-4 rv d3"><h3 class="font-semibold text-lg leading-snug"><span class="font-serif text-3xl font-bold gold-text mr-2 align-[-.1em]">LP3</span>Governance–investor confidence</h3><p class="text-sm text-cream/70 mt-1">Incentives tied to reform, facilitation and aftercare</p><p class="chip mt-2 bg-white/10 text-mint">vs Fixes that Fail</p></div>
       <div class="card p-4 rv d4"><h3 class="font-semibold text-lg leading-snug"><span class="font-serif text-3xl font-bold gold-text mr-2 align-[-.1em]">LP4</span>Islamic finance ecosystem</h3><p class="text-sm text-cream/70 mt-1">Institutions, products, literacy, pipelines</p><p class="chip mt-2 bg-white/10 text-mint">vs Shifting the Burden</p></div>
       <div class="card p-4 rv d5"><h3 class="font-semibold text-lg leading-snug"><span class="font-serif text-3xl font-bold gold-text mr-2 align-[-.1em]">LP5</span>Green economy revenue</h3><p class="text-sm text-cream/70 mt-1">Forestry Code, PES and carbon revenue for LGUs</p><p class="chip mt-2 bg-white/10 text-mint">vs Tragedy of the Commons</p></div>
     </div>
@@ -1195,7 +1246,7 @@
 <section class="slide slide-light" id="i52" data-title="Two Levers Drive Ecosystem Success" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">52 · Two critical levers</p>
+      <p class="eyebrow ey-light mb-2 rv">57 · Two critical levers</p>
       <h2 class="h-slide rv d1">Two Levers Drive Ecosystem Success</h2>
     </div>
     <figure class="shot rv d2">
@@ -1209,7 +1260,7 @@
 <section class="slide slide-light" id="i53" data-title="Each Province Gets a Distinct Role Under IEDS" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">53 · Territorial roles</p>
+      <p class="eyebrow ey-light mb-2 rv">58 · Territorial roles</p>
       <h2 class="h-slide rv d1">Each Province Gets a Distinct Role Under IEDS</h2>
     </div>
     <figure class="shot rv d2">
@@ -1221,7 +1272,7 @@
 
 <section class="slide slide-light" id="s-territory" data-title="Territorial orchestration" aria-roledescription="slide">
   <div class="inner">
-    <p class="eyebrow text-mint mb-3 rv">IEDS implementation · Strategic territorial orchestration</p>
+    <p class="eyebrow text-mint mb-3 rv">59 · IEDS implementation · Strategic territorial orchestration</p>
     <h2 class="h-slide mb-2 rv d1">One Role per Province, <span class="gold-text">One Connected Economy</span></h2>
     <p class="lede text-cream/70 mb-4 rv d2">The IEDS matches infrastructure and value chains to each province’s endowments, so growth does not pool on the mainland. Choose a province to zoom in.</p>
     <div class="terr-tabs mb-3 rv d2" id="terrTabs" role="group" aria-label="Zoom to a province"></div>
@@ -1249,7 +1300,7 @@
 <section class="slide slide-light" id="i54" data-title="Value Chains Bridge the Archipelagic Divide" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">54 · Value chains</p>
+      <p class="eyebrow ey-light mb-2 rv">60 · Value chains</p>
       <h2 class="h-slide rv d1">Value Chains Bridge the Archipelagic Divide</h2>
     </div>
     <figure class="shot rv d2">
@@ -1263,7 +1314,7 @@
 <section class="slide slide-light" id="i55" data-title="The Causal Chain From Capability to 2035 Results" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">55 · Causal chain</p>
+      <p class="eyebrow ey-light mb-2 rv">61 · Causal chain</p>
       <h2 class="h-slide rv d1">The Causal Chain From Capability to 2035 Results</h2>
     </div>
     <figure class="shot rv d2">
@@ -1277,7 +1328,7 @@
 <section class="slide slide-light" id="i56" data-title="How the Four Scorecard Perspectives Link" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">56 · Linkages</p>
+      <p class="eyebrow ey-light mb-2 rv">62 · Linkages</p>
       <h2 class="h-slide rv d1">How the Four Scorecard Perspectives Link</h2>
     </div>
     <div class="rep rv d2" role="group" aria-label="Four stacked bars with upward arrows: Learning &amp; Growth, Internal Processes, Stakeholders and Financial, each with a one-line description.">
@@ -1298,7 +1349,7 @@
 <section class="slide slide-light" id="i57" data-title="Internal Process and Learning Indicators" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">57 · Capability KPIs</p>
+      <p class="eyebrow ey-light mb-2 rv">63 · Capability KPIs</p>
       <h2 class="h-slide rv d1">Internal Process and Learning Indicators</h2>
     </div>
     <div class="rep rv d2" role="group" aria-label="Two groups of target badges: Internal Process (1-day registration, &gt;90% budget execution, 8/10 coordination, full accreditation) and Learning &amp; Growth (100+ halal officers, 75%+ literacy).">
@@ -1316,7 +1367,7 @@
 <section class="slide slide-light" id="i58" data-title="Financial and Stakeholder Indicators for 2035" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">58 · Outcome KPIs</p>
+      <p class="eyebrow ey-light mb-2 rv">64 · Outcome KPIs</p>
       <h2 class="h-slide rv d1">Financial and Stakeholder Indicators for 2035</h2>
     </div>
     <div class="rep rv d2" role="group" aria-label="Two rows of badges: Financial targets (investment approvals, GRDP, exports, green revenue, Islamic finance, FDI) and Stakeholder targets (satisfaction, retention, halal MSMEs, poverty, inclusion, jobs).">
@@ -1332,7 +1383,7 @@
 
 <section class="slide slide-light" id="s-bsc" data-title="BSC strategic objectives" aria-roledescription="slide">
   <div class="inner">
-    <p class="eyebrow text-emerald mb-3 rv">Chapter 5 · BSC perspectives and strategic objectives</p>
+    <p class="eyebrow text-emerald mb-3 rv">65 · Chapter 5 · BSC perspectives and strategic objectives</p>
     <h2 class="h-slide mb-3 rv d1">18 Headline Objectives, Each With a 2030 Checkpoint</h2>
     <p class="lede text-forest/70 mb-6 rv d2">Read from top to bottom: capabilities drive processes, processes serve stakeholders, and stakeholders deliver financial results. Select an objective to see its baseline, 2030 checkpoint and levers.</p>
     <div class="so-grid rv d3" id="soGrid"></div>
@@ -1345,7 +1396,7 @@
 <section class="slide slide-light" id="i59" data-title="The 10-Year Implementation Arc in Three Phases" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">59 · 10-year arc</p>
+      <p class="eyebrow ey-light mb-2 rv">66 · 10-year arc</p>
       <h2 class="h-slide rv d1">The 10-Year Implementation Arc in Three Phases</h2>
     </div>
     <div class="rep rv d2" role="group" aria-label="Three stepped chevrons: Phase 1 Foundation Building, Phase 2 Acceleration, Phase 3 Consolidation and Global Integration, each with a focus summary.">
@@ -1363,7 +1414,7 @@
 <section class="slide slide-light" id="i60" data-title="Public Catalytic Capital by Phase, 2026–2035" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">60 · Capital by phase</p>
+      <p class="eyebrow ey-light mb-2 rv">67 · Capital by phase</p>
       <h2 class="h-slide rv d1">Public Catalytic Capital by Phase, 2026–2035</h2>
     </div>
     <div class="rep rv d2" role="group" aria-label="Staircase of public catalytic capital by phase: ₱35–45B, ₱50–65B and ₱35–50B, within a ₱120–160B envelope.">
@@ -1379,7 +1430,7 @@
 <section class="slide slide-light" id="i61" data-title="Phase 1: Foundation Building, 2026–2028" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">61 · Foundation Building</p>
+      <p class="eyebrow ey-light mb-2 rv">68 · Foundation Building</p>
       <h2 class="h-slide rv d1">Phase 1: Foundation Building, 2026–2028</h2>
     </div>
     <figure class="shot rv d2">
@@ -1393,7 +1444,7 @@
 <section class="slide slide-light" id="i62" data-title="Phase 1 Priorities: Remove Binding Constraints" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">62 · Priorities</p>
+      <p class="eyebrow ey-light mb-2 rv">69 · Priorities</p>
       <h2 class="h-slide rv d1">Phase 1 Priorities: Remove Binding Constraints</h2>
     </div>
     <figure class="shot rv d2">
@@ -1407,7 +1458,7 @@
 <section class="slide slide-light" id="i63" data-title="Phase 2: Acceleration, 2029–2031" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">63 · Acceleration</p>
+      <p class="eyebrow ey-light mb-2 rv">70 · Acceleration</p>
       <h2 class="h-slide rv d1">Phase 2: Acceleration, 2029–2031</h2>
     </div>
     <figure class="shot rv d2">
@@ -1421,7 +1472,7 @@
 <section class="slide slide-light" id="i64" data-title="Phase 2 Priorities: Scale Investment and Capture Market Share" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">64 · Priorities</p>
+      <p class="eyebrow ey-light mb-2 rv">71 · Priorities</p>
       <h2 class="h-slide rv d1">Phase 2 Priorities: Scale Investment and Capture Market Share</h2>
     </div>
     <div class="rep rv d2" role="group" aria-label="Four Phase 2 priorities for 2029–2031: infrastructure completion, financial maturation, market expansion and tourism.">
@@ -1437,7 +1488,7 @@
 <section class="slide slide-light" id="i65" data-title="Phase 3: Consolidation &amp; Global Integration, 2032–2035" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">65 · Consolidation</p>
+      <p class="eyebrow ey-light mb-2 rv">72 · Consolidation</p>
       <h2 class="h-slide rv d1">Phase 3: Consolidation &amp; Global Integration, 2032–2035</h2>
     </div>
     <figure class="shot rv d2">
@@ -1451,7 +1502,7 @@
 <section class="slide slide-light" id="i66" data-title="Phase 3 Priorities: Consolidation and Global Integration" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">66 · Priorities</p>
+      <p class="eyebrow ey-light mb-2 rv">73 · Priorities</p>
       <h2 class="h-slide rv d1">Phase 3 Priorities: Consolidation and Global Integration</h2>
     </div>
     <div class="rep rv d2" role="group" aria-label="Four Phase 3 targets for 2035: ₱550B+ GRDP, 5,000+ halal-certified MSMEs, 90% household electrification and 85% broadband.">
@@ -1468,7 +1519,7 @@
 <section class="slide slide-light" id="i67" data-title="Measuring What Matters: The KPI Race to 2035" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">67 · KPI race to 2035</p>
+      <p class="eyebrow ey-light mb-2 rv">74 · KPI race to 2035</p>
       <h2 class="h-slide rv d1">Measuring What Matters: The KPI Race to 2035</h2>
     </div>
     <div class="rep rv d2" role="group" aria-label="Six KPI rows with baseline and 2035 target: jobs, enterprise, education, infrastructure, connectivity and poverty.">
@@ -1483,7 +1534,7 @@
 <section class="slide slide-light" id="i68" data-title="Drifting Goals: Lowering Standards Instead of Fixing Problems" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">68 · Systems archetype</p>
+      <p class="eyebrow ey-light mb-2 rv">75 · Systems archetype</p>
       <h2 class="h-slide rv d1">Drifting Goals: Lowering Standards Instead of Fixing Problems</h2>
     </div>
     <figure class="shot rv d2">
@@ -1497,7 +1548,7 @@
 <section class="slide slide-light" id="i69" data-title="Activating the Trillion-Peso Ecosystem" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">69 · Capital stack</p>
+      <p class="eyebrow ey-light mb-2 rv">76 · Capital stack</p>
       <h2 class="h-slide rv d1">Activating the Trillion-Peso Ecosystem</h2>
     </div>
     <figure class="shot rv d2">
@@ -1511,7 +1562,7 @@
 <section class="slide slide-light" id="i70" data-title="The Path to ₱550 Billion by 2035" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">70 · GRDP trajectory</p>
+      <p class="eyebrow ey-light mb-2 rv">77 · GRDP trajectory</p>
       <h2 class="h-slide rv d1">The Path to ₱550 Billion by 2035</h2>
     </div>
     <div class="rep rv d2" role="group" aria-label="Line chart of GRDP in ₱ billions, 2025–2035: the required 7.5% path reaches ₱550B+ and the 5.0% trend reaches about ₱434B.">
@@ -1526,13 +1577,13 @@
 <section class="slide slide-light" id="i71" data-title="Delivery That Learns as It Goes: BIF-Net Roles" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">71 · Delivery model</p>
+      <p class="eyebrow ey-light mb-2 rv">78 · Delivery model</p>
       <h2 class="h-slide rv d1">Delivery That Learns as It Goes: BIF-Net Roles</h2>
     </div>
     <figure class="shot rv d2">
       <button type="button" class="zoom-btn" data-full="assets/slides/71-BIF-Net_Roles.webp" data-caption="Delivery That Learns as It Goes: BIF-Net Roles"><span class="sr-only">Open a larger view: </span><img src="assets/slides/71-BIF-Net_Roles.webp" srcset="assets/slides/960/71-BIF-Net_Roles.webp 960w, assets/slides/71-BIF-Net_Roles.webp 1834w" sizes="(min-width: 1024px) 64rem, 100vw" width="1834" height="1024" alt="Green BIF-Net hub with arrows to three boxes: Command Center, Joint M&amp;E with trigger-based budgeting, and LGUs and ministries executing on the ground." decoding="async" loading="lazy"><span class="zoom-hint" aria-hidden="true">⤢ Tap to zoom</span></button>
     </figure>
-    <ul class="pts txt rv d3"><li>BIF-Net is a unified coordination and facilitation network with shared protocols.</li><li>A command centre tracks results in real time; LGUs and ministries execute on the ground.</li><li>Joint monitoring and evaluation (M&amp;E) with trigger-based budgeting reviews quarterly to prevent goal drift and report against 2035 targets.</li></ul>
+    <ul class="pts txt rv d3"><li>BIF-Net is a coordination network, not a new permit office. Permits, registrations and incentives stay with the offices that hold them by law.</li><li>Territorial nodes in Bongao, Lamitan, Marawi, Buluan and the SGA connect LGUs, where investment actually lands, to a head office in Cotabato City.</li><li>Joint monitoring reviews results quarterly, so targets are not quietly lowered.</li></ul>
   </div>
 </section>
 
@@ -1540,27 +1591,28 @@
 <section class="slide slide-light" id="i72" data-title="Accelerating Investment Facilitation Through BIF-Net" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">72 · Investment facilitation</p>
+      <p class="eyebrow ey-light mb-2 rv">79 · Investment facilitation</p>
       <h2 class="h-slide rv d1">Accelerating Investment Facilitation Through BIF-Net</h2>
     </div>
     <figure class="shot rv d2">
       <button type="button" class="zoom-btn" data-full="assets/slides/72-BIF-Net_Priorities.webp" data-caption="Accelerating Investment Facilitation Through BIF-Net"><span class="sr-only">Open a larger view: </span><img src="assets/slides/72-BIF-Net_Priorities.webp" srcset="assets/slides/960/72-BIF-Net_Priorities.webp 960w, assets/slides/72-BIF-Net_Priorities.webp 1834w" sizes="(min-width: 1024px) 64rem, 100vw" width="1834" height="1024" alt="Dark green hub for BIF-Net with three satellites: LIIC capacity building, BIFOSS online service system, and SIPP and CREATE MORE Act harmonisation. A black box covers the top-left corner." decoding="async" loading="lazy"><span class="zoom-hint" aria-hidden="true">⤢ Tap to zoom</span></button>
     </figure>
-    <ul class="pts txt rv d3"><li>BIF-Net is a coordinated network that simplifies processes and improves inter-agency coordination.</li><li>BIFOSS, an integrated digital network, fast-tracks priority investments.</li><li>LGUs get help to write local investment and incentives codes, and regional incentives are harmonised with national laws including the CREATE MORE Act.</li></ul>
+    <ul class="pts txt rv d3"><li>“No Wrong Door”: whichever office an investor walks into, the case enters one registry with one case number and one lead officer.</li><li>A Green Lane speeds up strategic investments but never waives permits, consultations or safeguards. Aftercare continues after the ribbon-cutting.</li><li>BIF-Net helps LGUs update local investment and incentives codes to fit CREATE MORE.</li></ul>
   </div>
 </section>
 
 <!-- 73 · Recommendations -->
-<section class="slide slide-light" id="i73" data-title="Invest in the Emerging Bangsamoro: Actions by Audience" aria-roledescription="slide">
+<section class="slide slide-light" id="i73" data-title="Recommendations and Our Ask to LEDIPOs" aria-roledescription="slide">
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">73 · Recommendations</p>
-      <h2 class="h-slide rv d1">Invest in the Emerging Bangsamoro: Actions by Audience</h2>
+      <p class="eyebrow ey-light mb-2 rv">80 · Recommendations</p>
+      <h2 class="h-slide rv d1">Recommendations and Our Ask to LEDIPOs</h2>
+      <p class="lede rv d1" style="margin-top:.5rem">A roadmap written in Cotabato City succeeds or fails in your municipal hall.</p>
     </div>
-    <figure class="shot rv d2">
-      <button type="button" class="zoom-btn" data-full="assets/slides/73-Recomendations.webp" data-caption="Invest in the Emerging Bangsamoro: Actions by Audience"><span class="sr-only">Open a larger view: </span><img src="assets/slides/73-Recomendations.webp" srcset="assets/slides/960/73-Recomendations.webp 960w, assets/slides/73-Recomendations.webp 1834w" sizes="(min-width: 1024px) 64rem, 100vw" width="1834" height="1024" alt="Three framed panels for policymakers, planners and investors, plus a contact box with an email and a QR code to the BIRD platform." decoding="async" loading="lazy"><span class="zoom-hint" aria-hidden="true">⤢ Tap to zoom</span></button>
-    </figure>
-    <ul class="pts txt rv d3"><li>Policymakers: enact the Forestry Code and institutionalise BIF-Net.</li><li>Planners: sequence infrastructure and digitalise MSME services.</li><li>Investors: target halal agro-processing (Matanog), the green economy and Islamic fintech.</li></ul>
+    <div class="ask-grid rv d2">
+      <section class="ask-col" aria-labelledby="recH"><h3 id="recH">For the region</h3><ol><li>Enact one harmonised Bangsamoro Investment Code that brings in CREATE MORE by reference.</li><li>Run BIF-Net as the single facilitation network, with territorial nodes and one case registry.</li><li>Sequence infrastructure by the projects it unlocks: roads, cold chain, ports and power.</li><li>Put halal assurance on an accredited footing, and build Islamic finance MSMEs can use.</li><li>Keep one official set of baselines, and publish provincial results every quarter.</li></ol></section>
+      <section class="ask-col ask-gold" aria-labelledby="askH"><h3 id="askH">For each LGU: five asks</h3><ol><li><b>Name one investment focal point</b> to connect with your BIF-Net territorial node.</li><li><b>Bring one investment-ready project</b> with a site, clear land status and a first estimate.</li><li><b>Review your local investment and incentives code</b> against CREATE MORE and the 2026 SIPP.</li><li><b>Track three numbers every quarter:</b> inquiries, permits processed on time, jobs created.</li><li><b>Join the 2027 validation round,</b> especially from the SGA and the island provinces.</li></ol><p class="ask-note">MTIT-BOI will confirm details and timelines.</p></section>
+    </div>
   </div>
 </section>
 
@@ -1568,7 +1620,7 @@
 <section class="slide slide-light" id="i74" data-title="Choose Bangsamoro: A Future-Ready, Resilient, Culturally Rooted Region" aria-roledescription="slide" data-film-section>
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">74 · Choose Bangsamoro</p>
+      <p class="eyebrow ey-light mb-2 rv">81 · Choose Bangsamoro</p>
       <h2 class="h-slide rv d1">Choose Bangsamoro: A Future-Ready, Resilient, Culturally Rooted Region</h2>
     </div>
     <figure class="shot rv d2">
@@ -1583,7 +1635,7 @@
 <section class="slide slide-light" id="i75" data-title="Invest in Bangsamoro: The Future of Peace and Prosperity" aria-roledescription="slide" data-film-section>
   <div class="inner">
     <div class="txt">
-      <p class="eyebrow ey-light mb-2 rv">75 · Invest in Bangsamoro</p>
+      <p class="eyebrow ey-light mb-2 rv">82 · Invest in Bangsamoro</p>
       <h2 class="h-slide rv d1">Invest in Bangsamoro: The Future of Peace and Prosperity</h2>
     </div>
     <figure class="shot rv d2">
@@ -1593,18 +1645,44 @@
     <ul class="pts txt rv d3"><li>Film from the Ministry of Trade, Investments and Tourism: &#x27;Invest in the future of Peace and Prosperity&#x27;.</li><li>It presents BARMM as open for business, with a clear legislative framework for incentives.</li><li>It closes with &#x27;Magsukol!&#x27;, an invitation to invest.</li></ul>
   </div>
 </section>
+<!-- Consultation -->
+<section class="slide slide-light" id="s-consult" data-title="Your Turn: Review the Roadmap" aria-roledescription="slide">
+  <div class="inner">
+    <div class="txt">
+      <p class="eyebrow ey-light mb-2 rv">83 · Your turn · 40 minutes</p>
+      <h2 class="h-slide rv d1">Your Turn: Review the Roadmap</h2>
+      <p class="lede rv d1" style="margin-top:.5rem">This is a validation, not a lecture. If the roadmap is wrong about your territory, now is the time to say so.</p>
+    </div>
+    <div class="cs-grid rv d2">
+      <a class="cs-join" href="lidepo-consultation.html">
+        <span class="cs-qr"><svg viewBox="-2 -2 41 41" width="220" height="220" shape-rendering="crispEdges" role="img" aria-label="QR code: https://asilvainnovations.github.io/BIRD-2026-2035/public/lidepo-consultation.html"><rect x="-2" y="-2" width="41" height="41" fill="#fff"/><path d="M0,0h1v1h-1zM1,0h1v1h-1zM2,0h1v1h-1zM3,0h1v1h-1zM4,0h1v1h-1zM5,0h1v1h-1zM6,0h1v1h-1zM8,0h1v1h-1zM11,0h1v1h-1zM12,0h1v1h-1zM13,0h1v1h-1zM14,0h1v1h-1zM17,0h1v1h-1zM18,0h1v1h-1zM19,0h1v1h-1zM20,0h1v1h-1zM21,0h1v1h-1zM23,0h1v1h-1zM25,0h1v1h-1zM28,0h1v1h-1zM30,0h1v1h-1zM31,0h1v1h-1zM32,0h1v1h-1zM33,0h1v1h-1zM34,0h1v1h-1zM35,0h1v1h-1zM36,0h1v1h-1zM0,1h1v1h-1zM6,1h1v1h-1zM8,1h1v1h-1zM10,1h1v1h-1zM11,1h1v1h-1zM14,1h1v1h-1zM15,1h1v1h-1zM17,1h1v1h-1zM21,1h1v1h-1zM23,1h1v1h-1zM24,1h1v1h-1zM25,1h1v1h-1zM28,1h1v1h-1zM30,1h1v1h-1zM36,1h1v1h-1zM0,2h1v1h-1zM2,2h1v1h-1zM3,2h1v1h-1zM4,2h1v1h-1zM6,2h1v1h-1zM11,2h1v1h-1zM13,2h1v1h-1zM14,2h1v1h-1zM18,2h1v1h-1zM20,2h1v1h-1zM23,2h1v1h-1zM24,2h1v1h-1zM25,2h1v1h-1zM27,2h1v1h-1zM30,2h1v1h-1zM32,2h1v1h-1zM33,2h1v1h-1zM34,2h1v1h-1zM36,2h1v1h-1zM0,3h1v1h-1zM2,3h1v1h-1zM3,3h1v1h-1zM4,3h1v1h-1zM6,3h1v1h-1zM8,3h1v1h-1zM9,3h1v1h-1zM10,3h1v1h-1zM12,3h1v1h-1zM13,3h1v1h-1zM17,3h1v1h-1zM19,3h1v1h-1zM23,3h1v1h-1zM25,3h1v1h-1zM26,3h1v1h-1zM30,3h1v1h-1zM32,3h1v1h-1zM33,3h1v1h-1zM34,3h1v1h-1zM36,3h1v1h-1zM0,4h1v1h-1zM2,4h1v1h-1zM3,4h1v1h-1zM4,4h1v1h-1zM6,4h1v1h-1zM10,4h1v1h-1zM13,4h1v1h-1zM15,4h1v1h-1zM19,4h1v1h-1zM21,4h1v1h-1zM24,4h1v1h-1zM25,4h1v1h-1zM26,4h1v1h-1zM27,4h1v1h-1zM28,4h1v1h-1zM30,4h1v1h-1zM32,4h1v1h-1zM33,4h1v1h-1zM34,4h1v1h-1zM36,4h1v1h-1zM0,5h1v1h-1zM6,5h1v1h-1zM9,5h1v1h-1zM11,5h1v1h-1zM13,5h1v1h-1zM15,5h1v1h-1zM16,5h1v1h-1zM17,5h1v1h-1zM18,5h1v1h-1zM19,5h1v1h-1zM21,5h1v1h-1zM25,5h1v1h-1zM26,5h1v1h-1zM30,5h1v1h-1zM36,5h1v1h-1zM0,6h1v1h-1zM1,6h1v1h-1zM2,6h1v1h-1zM3,6h1v1h-1zM4,6h1v1h-1zM5,6h1v1h-1zM6,6h1v1h-1zM8,6h1v1h-1zM10,6h1v1h-1zM12,6h1v1h-1zM14,6h1v1h-1zM16,6h1v1h-1zM18,6h1v1h-1zM20,6h1v1h-1zM22,6h1v1h-1zM24,6h1v1h-1zM26,6h1v1h-1zM28,6h1v1h-1zM30,6h1v1h-1zM31,6h1v1h-1zM32,6h1v1h-1zM33,6h1v1h-1zM34,6h1v1h-1zM35,6h1v1h-1zM36,6h1v1h-1zM8,7h1v1h-1zM11,7h1v1h-1zM13,7h1v1h-1zM14,7h1v1h-1zM17,7h1v1h-1zM19,7h1v1h-1zM24,7h1v1h-1zM26,7h1v1h-1zM0,8h1v1h-1zM2,8h1v1h-1zM3,8h1v1h-1zM5,8h1v1h-1zM6,8h1v1h-1zM7,8h1v1h-1zM10,8h1v1h-1zM11,8h1v1h-1zM17,8h1v1h-1zM21,8h1v1h-1zM23,8h1v1h-1zM26,8h1v1h-1zM27,8h1v1h-1zM28,8h1v1h-1zM30,8h1v1h-1zM33,8h1v1h-1zM35,8h1v1h-1zM36,8h1v1h-1zM2,9h1v1h-1zM3,9h1v1h-1zM4,9h1v1h-1zM5,9h1v1h-1zM7,9h1v1h-1zM10,9h1v1h-1zM11,9h1v1h-1zM13,9h1v1h-1zM14,9h1v1h-1zM15,9h1v1h-1zM17,9h1v1h-1zM18,9h1v1h-1zM19,9h1v1h-1zM20,9h1v1h-1zM22,9h1v1h-1zM23,9h1v1h-1zM25,9h1v1h-1zM29,9h1v1h-1zM31,9h1v1h-1zM35,9h1v1h-1zM1,10h1v1h-1zM4,10h1v1h-1zM5,10h1v1h-1zM6,10h1v1h-1zM9,10h1v1h-1zM10,10h1v1h-1zM11,10h1v1h-1zM13,10h1v1h-1zM16,10h1v1h-1zM18,10h1v1h-1zM21,10h1v1h-1zM22,10h1v1h-1zM23,10h1v1h-1zM24,10h1v1h-1zM25,10h1v1h-1zM28,10h1v1h-1zM29,10h1v1h-1zM31,10h1v1h-1zM34,10h1v1h-1zM2,11h1v1h-1zM3,11h1v1h-1zM4,11h1v1h-1zM5,11h1v1h-1zM9,11h1v1h-1zM11,11h1v1h-1zM16,11h1v1h-1zM18,11h1v1h-1zM19,11h1v1h-1zM22,11h1v1h-1zM23,11h1v1h-1zM25,11h1v1h-1zM27,11h1v1h-1zM28,11h1v1h-1zM29,11h1v1h-1zM32,11h1v1h-1zM34,11h1v1h-1zM0,12h1v1h-1zM2,12h1v1h-1zM5,12h1v1h-1zM6,12h1v1h-1zM7,12h1v1h-1zM9,12h1v1h-1zM10,12h1v1h-1zM11,12h1v1h-1zM12,12h1v1h-1zM14,12h1v1h-1zM15,12h1v1h-1zM16,12h1v1h-1zM17,12h1v1h-1zM18,12h1v1h-1zM19,12h1v1h-1zM22,12h1v1h-1zM24,12h1v1h-1zM25,12h1v1h-1zM26,12h1v1h-1zM27,12h1v1h-1zM29,12h1v1h-1zM30,12h1v1h-1zM32,12h1v1h-1zM33,12h1v1h-1zM34,12h1v1h-1zM35,12h1v1h-1zM36,12h1v1h-1zM0,13h1v1h-1zM2,13h1v1h-1zM3,13h1v1h-1zM5,13h1v1h-1zM8,13h1v1h-1zM9,13h1v1h-1zM10,13h1v1h-1zM13,13h1v1h-1zM15,13h1v1h-1zM19,13h1v1h-1zM20,13h1v1h-1zM24,13h1v1h-1zM25,13h1v1h-1zM26,13h1v1h-1zM27,13h1v1h-1zM28,13h1v1h-1zM30,13h1v1h-1zM31,13h1v1h-1zM32,13h1v1h-1zM33,13h1v1h-1zM36,13h1v1h-1zM0,14h1v1h-1zM1,14h1v1h-1zM2,14h1v1h-1zM3,14h1v1h-1zM5,14h1v1h-1zM6,14h1v1h-1zM9,14h1v1h-1zM10,14h1v1h-1zM11,14h1v1h-1zM13,14h1v1h-1zM14,14h1v1h-1zM17,14h1v1h-1zM18,14h1v1h-1zM19,14h1v1h-1zM21,14h1v1h-1zM22,14h1v1h-1zM24,14h1v1h-1zM25,14h1v1h-1zM32,14h1v1h-1zM34,14h1v1h-1zM0,15h1v1h-1zM1,15h1v1h-1zM7,15h1v1h-1zM13,15h1v1h-1zM14,15h1v1h-1zM15,15h1v1h-1zM16,15h1v1h-1zM18,15h1v1h-1zM19,15h1v1h-1zM21,15h1v1h-1zM22,15h1v1h-1zM23,15h1v1h-1zM26,15h1v1h-1zM27,15h1v1h-1zM30,15h1v1h-1zM31,15h1v1h-1zM32,15h1v1h-1zM0,16h1v1h-1zM1,16h1v1h-1zM3,16h1v1h-1zM5,16h1v1h-1zM6,16h1v1h-1zM7,16h1v1h-1zM8,16h1v1h-1zM10,16h1v1h-1zM13,16h1v1h-1zM14,16h1v1h-1zM15,16h1v1h-1zM18,16h1v1h-1zM20,16h1v1h-1zM21,16h1v1h-1zM22,16h1v1h-1zM25,16h1v1h-1zM33,16h1v1h-1zM34,16h1v1h-1zM35,16h1v1h-1zM2,17h1v1h-1zM4,17h1v1h-1zM8,17h1v1h-1zM9,17h1v1h-1zM11,17h1v1h-1zM12,17h1v1h-1zM14,17h1v1h-1zM17,17h1v1h-1zM20,17h1v1h-1zM23,17h1v1h-1zM24,17h1v1h-1zM27,17h1v1h-1zM29,17h1v1h-1zM30,17h1v1h-1zM31,17h1v1h-1zM33,17h1v1h-1zM35,17h1v1h-1zM36,17h1v1h-1zM0,18h1v1h-1zM2,18h1v1h-1zM4,18h1v1h-1zM6,18h1v1h-1zM7,18h1v1h-1zM9,18h1v1h-1zM12,18h1v1h-1zM13,18h1v1h-1zM14,18h1v1h-1zM17,18h1v1h-1zM22,18h1v1h-1zM25,18h1v1h-1zM26,18h1v1h-1zM27,18h1v1h-1zM28,18h1v1h-1zM30,18h1v1h-1zM31,18h1v1h-1zM35,18h1v1h-1zM36,18h1v1h-1zM0,19h1v1h-1zM1,19h1v1h-1zM3,19h1v1h-1zM5,19h1v1h-1zM7,19h1v1h-1zM8,19h1v1h-1zM12,19h1v1h-1zM14,19h1v1h-1zM15,19h1v1h-1zM16,19h1v1h-1zM17,19h1v1h-1zM18,19h1v1h-1zM22,19h1v1h-1zM23,19h1v1h-1zM24,19h1v1h-1zM30,19h1v1h-1zM31,19h1v1h-1zM32,19h1v1h-1zM35,19h1v1h-1zM0,20h1v1h-1zM1,20h1v1h-1zM2,20h1v1h-1zM3,20h1v1h-1zM5,20h1v1h-1zM6,20h1v1h-1zM8,20h1v1h-1zM9,20h1v1h-1zM11,20h1v1h-1zM12,20h1v1h-1zM14,20h1v1h-1zM15,20h1v1h-1zM16,20h1v1h-1zM18,20h1v1h-1zM19,20h1v1h-1zM21,20h1v1h-1zM23,20h1v1h-1zM26,20h1v1h-1zM27,20h1v1h-1zM28,20h1v1h-1zM29,20h1v1h-1zM31,20h1v1h-1zM32,20h1v1h-1zM33,20h1v1h-1zM36,20h1v1h-1zM0,21h1v1h-1zM2,21h1v1h-1zM3,21h1v1h-1zM4,21h1v1h-1zM7,21h1v1h-1zM9,21h1v1h-1zM10,21h1v1h-1zM17,21h1v1h-1zM18,21h1v1h-1zM19,21h1v1h-1zM20,21h1v1h-1zM21,21h1v1h-1zM23,21h1v1h-1zM26,21h1v1h-1zM28,21h1v1h-1zM33,21h1v1h-1zM35,21h1v1h-1zM1,22h1v1h-1zM3,22h1v1h-1zM6,22h1v1h-1zM10,22h1v1h-1zM11,22h1v1h-1zM17,22h1v1h-1zM22,22h1v1h-1zM23,22h1v1h-1zM24,22h1v1h-1zM31,22h1v1h-1zM35,22h1v1h-1zM0,23h1v1h-1zM2,23h1v1h-1zM3,23h1v1h-1zM5,23h1v1h-1zM7,23h1v1h-1zM8,23h1v1h-1zM9,23h1v1h-1zM12,23h1v1h-1zM13,23h1v1h-1zM19,23h1v1h-1zM20,23h1v1h-1zM25,23h1v1h-1zM27,23h1v1h-1zM29,23h1v1h-1zM32,23h1v1h-1zM33,23h1v1h-1zM34,23h1v1h-1zM2,24h1v1h-1zM3,24h1v1h-1zM4,24h1v1h-1zM6,24h1v1h-1zM9,24h1v1h-1zM10,24h1v1h-1zM11,24h1v1h-1zM15,24h1v1h-1zM17,24h1v1h-1zM20,24h1v1h-1zM22,24h1v1h-1zM23,24h1v1h-1zM24,24h1v1h-1zM25,24h1v1h-1zM26,24h1v1h-1zM27,24h1v1h-1zM29,24h1v1h-1zM30,24h1v1h-1zM31,24h1v1h-1zM32,24h1v1h-1zM34,24h1v1h-1zM36,24h1v1h-1zM1,25h1v1h-1zM17,25h1v1h-1zM18,25h1v1h-1zM19,25h1v1h-1zM21,25h1v1h-1zM26,25h1v1h-1zM27,25h1v1h-1zM28,25h1v1h-1zM29,25h1v1h-1zM30,25h1v1h-1zM32,25h1v1h-1zM35,25h1v1h-1zM36,25h1v1h-1zM1,26h1v1h-1zM3,26h1v1h-1zM5,26h1v1h-1zM6,26h1v1h-1zM7,26h1v1h-1zM8,26h1v1h-1zM11,26h1v1h-1zM12,26h1v1h-1zM13,26h1v1h-1zM16,26h1v1h-1zM17,26h1v1h-1zM19,26h1v1h-1zM20,26h1v1h-1zM22,26h1v1h-1zM24,26h1v1h-1zM26,26h1v1h-1zM28,26h1v1h-1zM30,26h1v1h-1zM32,26h1v1h-1zM35,26h1v1h-1zM0,27h1v1h-1zM2,27h1v1h-1zM10,27h1v1h-1zM12,27h1v1h-1zM13,27h1v1h-1zM15,27h1v1h-1zM16,27h1v1h-1zM18,27h1v1h-1zM21,27h1v1h-1zM22,27h1v1h-1zM23,27h1v1h-1zM27,27h1v1h-1zM28,27h1v1h-1zM29,27h1v1h-1zM30,27h1v1h-1zM33,27h1v1h-1zM2,28h1v1h-1zM3,28h1v1h-1zM4,28h1v1h-1zM6,28h1v1h-1zM9,28h1v1h-1zM11,28h1v1h-1zM15,28h1v1h-1zM17,28h1v1h-1zM18,28h1v1h-1zM21,28h1v1h-1zM22,28h1v1h-1zM25,28h1v1h-1zM27,28h1v1h-1zM28,28h1v1h-1zM29,28h1v1h-1zM30,28h1v1h-1zM31,28h1v1h-1zM32,28h1v1h-1zM33,28h1v1h-1zM34,28h1v1h-1zM35,28h1v1h-1zM8,29h1v1h-1zM11,29h1v1h-1zM13,29h1v1h-1zM20,29h1v1h-1zM21,29h1v1h-1zM23,29h1v1h-1zM24,29h1v1h-1zM25,29h1v1h-1zM27,29h1v1h-1zM28,29h1v1h-1zM32,29h1v1h-1zM34,29h1v1h-1zM35,29h1v1h-1zM36,29h1v1h-1zM0,30h1v1h-1zM1,30h1v1h-1zM2,30h1v1h-1zM3,30h1v1h-1zM4,30h1v1h-1zM5,30h1v1h-1zM6,30h1v1h-1zM8,30h1v1h-1zM13,30h1v1h-1zM15,30h1v1h-1zM21,30h1v1h-1zM22,30h1v1h-1zM24,30h1v1h-1zM26,30h1v1h-1zM28,30h1v1h-1zM30,30h1v1h-1zM32,30h1v1h-1zM34,30h1v1h-1zM36,30h1v1h-1zM0,31h1v1h-1zM6,31h1v1h-1zM8,31h1v1h-1zM9,31h1v1h-1zM11,31h1v1h-1zM14,31h1v1h-1zM15,31h1v1h-1zM17,31h1v1h-1zM20,31h1v1h-1zM23,31h1v1h-1zM24,31h1v1h-1zM27,31h1v1h-1zM28,31h1v1h-1zM32,31h1v1h-1zM35,31h1v1h-1zM36,31h1v1h-1zM0,32h1v1h-1zM2,32h1v1h-1zM3,32h1v1h-1zM4,32h1v1h-1zM6,32h1v1h-1zM9,32h1v1h-1zM10,32h1v1h-1zM12,32h1v1h-1zM13,32h1v1h-1zM16,32h1v1h-1zM17,32h1v1h-1zM18,32h1v1h-1zM21,32h1v1h-1zM26,32h1v1h-1zM28,32h1v1h-1zM29,32h1v1h-1zM30,32h1v1h-1zM31,32h1v1h-1zM32,32h1v1h-1zM33,32h1v1h-1zM0,33h1v1h-1zM2,33h1v1h-1zM3,33h1v1h-1zM4,33h1v1h-1zM6,33h1v1h-1zM8,33h1v1h-1zM12,33h1v1h-1zM13,33h1v1h-1zM14,33h1v1h-1zM16,33h1v1h-1zM17,33h1v1h-1zM18,33h1v1h-1zM19,33h1v1h-1zM20,33h1v1h-1zM21,33h1v1h-1zM22,33h1v1h-1zM23,33h1v1h-1zM26,33h1v1h-1zM27,33h1v1h-1zM29,33h1v1h-1zM30,33h1v1h-1zM32,33h1v1h-1zM33,33h1v1h-1zM35,33h1v1h-1zM36,33h1v1h-1zM0,34h1v1h-1zM2,34h1v1h-1zM3,34h1v1h-1zM4,34h1v1h-1zM6,34h1v1h-1zM8,34h1v1h-1zM12,34h1v1h-1zM16,34h1v1h-1zM17,34h1v1h-1zM20,34h1v1h-1zM22,34h1v1h-1zM23,34h1v1h-1zM26,34h1v1h-1zM27,34h1v1h-1zM28,34h1v1h-1zM29,34h1v1h-1zM30,34h1v1h-1zM32,34h1v1h-1zM0,35h1v1h-1zM6,35h1v1h-1zM9,35h1v1h-1zM10,35h1v1h-1zM12,35h1v1h-1zM13,35h1v1h-1zM18,35h1v1h-1zM19,35h1v1h-1zM20,35h1v1h-1zM22,35h1v1h-1zM25,35h1v1h-1zM26,35h1v1h-1zM31,35h1v1h-1zM32,35h1v1h-1zM34,35h1v1h-1zM0,36h1v1h-1zM1,36h1v1h-1zM2,36h1v1h-1zM3,36h1v1h-1zM4,36h1v1h-1zM5,36h1v1h-1zM6,36h1v1h-1zM8,36h1v1h-1zM9,36h1v1h-1zM10,36h1v1h-1zM13,36h1v1h-1zM14,36h1v1h-1zM16,36h1v1h-1zM22,36h1v1h-1zM25,36h1v1h-1zM26,36h1v1h-1zM32,36h1v1h-1zM34,36h1v1h-1zM35,36h1v1h-1zM36,36h1v1h-1z" fill="#022c22"/></svg></span>
+        <span class="cs-url">Scan to join<br><small>…/public/lidepo-consultation.html · anonymous · about 10 minutes</small></span>
+      </a>
+      <ol class="cs-rounds">
+        <li><b>Round 1 · Is our role right?</b><span>10 min · tables by territory · role, first value chain, binding constraint, one ready project</span></li>
+        <li><b>Round 2 · Live scoring</b><span>6 min · six statements, 1 to 5, on your phone or on paper</span></li>
+        <li><b>Round 3 · Report-back</b><span>14 min · 90 seconds per table · Tawi-Tawi, Basilan and the SGA first</span></li>
+        <li><b>Synthesis and handover</b><span>8 min · what we heard, what changes, then SIPP and CREATE MORE with BOI-Davao</span></li>
+      </ol>
+    </div>
+    <div class="cs-rules rv d3" aria-label="Decision rules"><span><b class="cs-ok">Validated</b> 70% or more score 4–5</span><span><b class="cs-am">Amend</b> 50–69%</span><span><b class="cs-no">Rethink</b> below 50%</span><a href="lidepo-consultation.html#present" class="cs-pres">Open the live results screen →</a></div>
+  </div>
+</section>
+
 
 <section class="slide slide-light" id="s19" data-title="Invest in the Emerging Bangsamoro" aria-roledescription="slide">
   <div class="inner text-center">
-    <p class="eyebrow text-gold mb-5 rv">Invest · Partner · Grow</p>
+    <p class="eyebrow text-gold mb-5 rv">84 · Invest · Partner · Grow</p>
     <h2 class="font-serif font-bold text-[clamp(2.4rem,1.4rem+4vw,4.8rem)] leading-tight rv d1">Invest in the Emerging <span class="gold-text">Bangsamoro</span></h2>
     <p class="lede text-cream/75 mx-auto mt-5 rv d2">The window of opportunity is open. The peace dividend is real. Decisive, sequenced action is now required.</p>
     <div class="mx-auto my-8 h-0.5 w-32" style="background:linear-gradient(90deg,transparent,#c9a84c,transparent)"></div>
     <p class="text-cream/70 text-sm rv d3">BOI-MTIT · Cotabato City · <a class="underline decoration-gold/50 hover:text-gold-light" href="mailto:boi@bangsamoro.gov.ph">boi@bangsamoro.gov.ph</a></p>
+    <div class="cta-brand-pair rv d3"><img src="assets/slides/74-choose-bangsamoro.webp" width="1834" height="1024" loading="lazy" decoding="async" alt="Choose Bangsamoro: a future-ready, resilient, culturally rooted Bangsamoro."><img src="assets/slides/75-invest-in-bangsamoro.webp" width="1834" height="1024" loading="lazy" decoding="async" alt="Invest Bangsamoro: invest in the future of peace and prosperity. Magsukol!"></div>
     <div class="cta-stack mt-8 rv d4">
       <a href="report/executive-summary.html" class="px-6 py-3 rounded-lg text-center font-semibold text-forest" style="background:linear-gradient(135deg,#7a5c1e,#c9a84c,#e8c560)">Read the roadmap</a>
       <a href="https://bird-boi.mtit-barmm.com/platform" class="px-6 py-3 rounded-lg text-center border-2 border-gold/60 text-gold-light hover:bg-gold/10">Open the Platform</a>
       <a href="contact.html" class="px-6 py-3 rounded-lg text-center border-2 border-cream/25 text-cream hover:bg-white/5">Contact investment facilitation</a>
+      <a href="lidepo-consultation.html" class="px-6 py-3 rounded-lg text-center border-2 border-gold/60 text-gold-light hover:bg-gold/10">Join the roadmap review</a>
     </div>
   </div>
 </section>
