@@ -1,4 +1,4 @@
-    <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-2CNG7D15Q7"></script>
@@ -716,6 +716,13 @@ h1,h2,h3,h4,h5,h6{font-family:'Cinzel',serif;font-weight:700;}
   border-color:var(--gold);
   font-weight:700;
 }
+.cta-brand{display:grid;grid-template-columns:1fr;gap:1rem;max-width:1000px;margin:0 auto 1.75rem}
+@media (min-width:760px){.cta-brand{grid-template-columns:1fr 1fr}}
+.cta-brand a{display:block;border-radius:1rem;overflow:hidden;border:2px solid var(--gold-border-strong);box-shadow:0 10px 30px rgba(0,0,0,.35);transition:transform .25s,box-shadow .25s,border-color .25s;background:#011a12}
+.cta-brand a:hover{transform:translateY(-3px);border-color:var(--gold);box-shadow:0 14px 40px rgba(201,168,76,.28)}
+.cta-brand a:focus-visible{outline:3px solid var(--gold-light,#E8C560);outline-offset:3px}
+.cta-brand img{display:block;width:100%;height:auto;aspect-ratio:1834/1024;object-fit:cover}
+@media print{.cta-brand{display:none}}
 .cta-btn.primary:hover{
   box-shadow:0 4px 20px rgba(201,168,76,.35);
   transform:translateY(-2px);
@@ -1735,6 +1742,20 @@ img.mtit-seal.mtit-seal--sm{width:44px;height:44px}
         <p class="section-desc">The BEIE Framework demonstrates that economic development is fundamentally relational — no cluster operates in isolation.</p>
       </div>
 
+      <figure class="figure-banner">
+        <img src="https://asilvainnovations.github.io/BIRD-2026-2035/public/assets/slides/44-reimagining_development.webp" width="1834" height="1024" decoding="async"
+          alt="Reimagining development: moving from isolated sectors to an integrated ecosystem framework. Five linked rings form a loop: Foundations supply resources, Transformers add value, Enablers support movement, Connectors open markets, and Financiers provide capital, which flows back to Foundations."
+          loading="lazy">
+        <figcaption>Reimagining Development &mdash; From Isolated Sectors to an Integrated Ecosystem</figcaption>
+      </figure>
+
+      <figure class="figure-banner">
+        <img src="https://asilvainnovations.github.io/BIRD-2026-2035/public/assets/slides/46-BEIE_circular_interdependence.webp" width="1834" height="1024" decoding="async"
+          alt="The circular interdependence of the BEIE ecosystem. Concentric rings with Moral Governance at the centre, surrounded by primary production, value-adding transformers, strategic enablers, market connectors, and Islamic banking and finance. A table lists each cluster's role and dependency: Foundations provide resources and depend on environmental protection; Transformers add value and depend on foundation inputs; Enablers support movement and depend on governance and planning; Connectors open markets and depend on all prior production layers; Financiers provide capital and depend on systemic trust and stability."
+          loading="lazy">
+        <figcaption>The Circular Interdependence of the BEIE Ecosystem &mdash; Every Cluster Depends on Another</figcaption>
+      </figure>
+
       <div class="glass-card" style="padding:2rem;">
         <!-- Flow Diagram -->
         <div class="flow-diagram">
@@ -1774,8 +1795,15 @@ img.mtit-seal.mtit-seal--sm{width:44px;height:44px}
         <p style="text-align:center;font-size:.85rem;color:var(--text-muted);font-style:italic;margin-top:1rem;margin-bottom:0;">All of these operate within the cross-cutting systems of Moral Governance, Resilience, Inclusivity, and Peace.</p>
       </div>
 
-      <h3>Value Chain Integration Across Sectors</h3>
+      <h3>Value Chain Integration Across BARMM Archipelago</h3>
       <p>The Bangsamoro Investment Ecosystem operates as a <strong>dynamic network</strong> rather than a collection of isolated sectors.</p>
+
+      <figure class="figure-banner">
+        <img src="https://asilvainnovations.github.io/BIRD-2026-2035/public/assets/slides/54-value_chains_bridging_divide.webp" width="1834" height="1024" decoding="async"
+          alt="Value chains that bridge the archipelagic divide. A map of BARMM shows flows from Tawi-Tawi (seaweed) to Basilan (logistics gateway) to Maguindanao del Norte and Polloc Freeport (halal processing). Maguindanao del Sur (breadbasket) sends farm produce for processing, the Special Geographic Area acts as a trade link, and an arrow leads out to the UAE and GCC halal export corridor."
+          loading="lazy">
+        <figcaption>Value Chains That Bridge the Archipelagic Divide &mdash; From Tawi-Tawi Seaweed to the UAE &amp; GCC Halal Export Corridor</figcaption>
+      </figure>
 
       <div class="glass-card">
         <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.75rem;">
@@ -1868,6 +1896,10 @@ img.mtit-seal.mtit-seal--sm{width:44px;height:44px}
     <section id="cta-participate" class="fade-in no-print">
       <div class="cta-section">
         <h3>Explore the BIRD Evidence</h3>
+        <div class="cta-brand">
+          <a href="report/executive-summary.html" aria-label="Choose Bangsamoro: read the evidence in the Executive Summary"><img src="https://asilvainnovations.github.io/BIRD-2026-2035/public/assets/slides/74-choose-bangsamoro.webp" width="1834" height="1024" loading="lazy" decoding="async" alt="Choose Bangsamoro: a future-ready, resilient, culturally rooted Bangsamoro. Ministry of Trade, Investments and Tourism, Bureau of Investments, Cotabato City."></a>
+          <a href="contact.html" aria-label="Invest Bangsamoro: talk to the Bureau of Investments"><img src="https://asilvainnovations.github.io/BIRD-2026-2035/public/assets/slides/75-invest-in-bangsamoro.webp" width="1834" height="1024" loading="lazy" decoding="async" alt="Invest Bangsamoro: invest in the future of peace and prosperity. BARMM is open for business. Magsukol!"></a>
+        </div>
         <p>The roadmap, its canonical data register and the provincial outlooks, each validated with stakeholders in the province, are public.</p>
         <div class="cta-buttons">
           <a href="report/executive-summary.html" class="cta-btn primary">Read the Report</a>
