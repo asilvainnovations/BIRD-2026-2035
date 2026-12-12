@@ -1,0 +1,498 @@
+{
+ "event": "2nd Bangsamoro Investment Forum and Business Matching, The Pinnacle Hotel, Davao City, 16 December 2026",
+ "method": "Locations from public sources (government, PNA, news, PhilAtlas). precision says whether a marker is the exact site or a barangay or town centre. Coordinates checked to fall inside the named municipality on the PSGC boundary map.",
+ "not_mapped": [
+  "Presentation 5: Integrated Halal Poultry and Egg Production Expansion Project (Hafiza Poultry Farm): location not public",
+  "Letter-of-intent signatories BREDCC, PHILTECH Innovations Industry, TECHNOCRAFTS: no published BARMM site"
+ ],
+ "sites": [
+  {
+   "t": "fp",
+   "slot": "Plenary I · BEZA ecozone pipeline",
+   "presenter": "Bangsamoro Economic Zone Authority (panel); MTIT administers the freeport",
+   "name": "Polloc Freeport and Ecozone",
+   "place": "Polloc, Parang",
+   "municipality": "Parang",
+   "province": "Maguindanao del Norte",
+   "lat": 7.3389,
+   "lon": 124.2276,
+   "precision": "port area",
+   "confidence": "high",
+   "status": "Operating; port upgrade and ₱80M warehouse under way",
+   "what": "BARMM's only operating freeport and ecozone (129 ha), marketed by BEZA as the region's trade gateway. Foreign cargo calls began in 2025, including corn for Lamsan and cement from Vietnam.",
+   "src": "MindaNews (Jan 2026)",
+   "sources": [
+    "https://mindanews.com/business/2026/01/polloc-freeport-eyes-more-foreign-vessel-arrivals-in-2026/",
+    "https://mindanews.com/business/2025/12/barmm-eyes-more-economic-zones-in-2026/"
+   ]
+  },
+  {
+   "t": "fp",
+   "slot": "Plenary I · BEZA ecozone pipeline",
+   "presenter": "Matanog LGU with BEZA and the Maguindanao del Norte provincial government",
+   "name": "WOW Matanog Special Economic Zone and Bangsamoro Halal Park",
+   "place": "Matanog",
+   "municipality": "Matanog",
+   "province": "Maguindanao del Norte",
+   "lat": 7.4671,
+   "lon": 124.2589,
+   "precision": "town centre",
+   "confidence": "high",
+   "status": "Proposed; groundbreaking and investor MOUs in November 2025",
+   "what": "An export-oriented halal agro-industrial ecozone in the Iranun Corridor for coconut, banana, corn, coffee and marine products. About 38 investors have signalled interest.",
+   "src": "MindaNews (Nov 2025)",
+   "sources": [
+    "https://mindanews.com/business/2025/11/foreign-investors-enter-into-mous-for-economic-zone-halal-park-in-matanog/",
+    "https://mindanews.com/business/2025/12/barmm-eyes-more-economic-zones-in-2026/"
+   ]
+  },
+  {
+   "t": "fp",
+   "slot": "Plenary I · BEZA ecozone pipeline",
+   "presenter": "Bangsamoro Economic Zone Authority",
+   "name": "Cotabato City agro-industrial hub (proposed ecozone)",
+   "place": "Cotabato City",
+   "municipality": "City of Cotabato",
+   "province": "Maguindanao del Norte",
+   "lat": 7.2208,
+   "lon": 124.2466,
+   "precision": "town centre",
+   "confidence": "medium",
+   "status": "Proposed; on BEZA's 2026 target list; site not yet identified",
+   "what": "An agro-industrial economic zone that BEZA plans to pursue in the regional capital.",
+   "src": "MindaNews (Dec 2025)",
+   "sources": [
+    "https://mindanews.com/business/2025/12/barmm-eyes-more-economic-zones-in-2026/"
+   ]
+  },
+  {
+   "t": "fp",
+   "slot": "Plenary I · BEZA ecozone pipeline",
+   "presenter": "Bangsamoro Economic Zone Authority",
+   "name": "Lamitan City agro-industrial hub (proposed ecozone)",
+   "place": "Lamitan City",
+   "municipality": "City of Lamitan",
+   "province": "Basilan",
+   "lat": 6.658,
+   "lon": 122.137,
+   "precision": "town centre",
+   "confidence": "medium",
+   "status": "Proposed; on BEZA's 2026 target list and discussed with PEZA in September 2026",
+   "what": "A proposed agro-industrial economic zone in Basilan's only component city. The site has not been published.",
+   "src": "MindaNews (Dec 2025); Context.ph (Sept 2026)",
+   "sources": [
+    "https://mindanews.com/business/2025/12/barmm-eyes-more-economic-zones-in-2026/",
+    "https://context.ph/2026/09/28/peza-beza-advance-ecozone-plans-in-bangsamoro-provinces/"
+   ]
+  },
+  {
+   "t": "fp",
+   "slot": "Plenary I · BEZA ecozone pipeline",
+   "presenter": "Bangsamoro Economic Zone Authority",
+   "name": "Wao agricultural ecozone",
+   "place": "Wao",
+   "municipality": "Wao",
+   "province": "Lanao del Sur",
+   "lat": 7.6397,
+   "lon": 124.7234,
+   "precision": "town centre",
+   "confidence": "medium",
+   "status": "Proposed; on BEZA's 2026 target list",
+   "what": "An agricultural ecozone in the upland farm town of Wao. A separate, earlier PEZA–SPDA agro-industrial concept covered Wao and Bumbaran.",
+   "src": "MindaNews (Dec 2025)",
+   "sources": [
+    "https://mindanews.com/business/2025/12/barmm-eyes-more-economic-zones-in-2026/",
+    "https://www.bworldonline.com/peza-to-develop-ecozones-in-lanao-del-sur-amid-countryside-push"
+   ]
+  },
+  {
+   "t": "fp",
+   "slot": "Plenary I · BEZA ecozone pipeline",
+   "presenter": "Bangsamoro Economic Zone Authority",
+   "name": "Tawi-Tawi maritime, tourism and freeport-logistics zone",
+   "place": "Bongao",
+   "municipality": "Bongao",
+   "province": "Tawi-Tawi",
+   "lat": 5.0299,
+   "lon": 119.7716,
+   "precision": "town centre",
+   "confidence": "low",
+   "status": "Proposed; on BEZA's 2026 target list",
+   "what": "A maritime and tourism zone with a freeport and logistics hub meant to be BARMM's gateway to BIMP-EAGA. BEZA has not named the municipality; Bongao comes from a 2019 proposal that covered 74 ha.",
+   "src": "MindaNews (Dec 2025); Manila Bulletin (2019)",
+   "sources": [
+    "https://mindanews.com/business/2025/12/barmm-eyes-more-economic-zones-in-2026/",
+    "https://mb.com.ph/2019/09/21/plan-for-tawi-tawi-ecozone-freeport-endorsed-to-barmm"
+   ]
+  },
+  {
+   "t": "fp",
+   "slot": "Plenary I · Strategic connectivity",
+   "presenter": "Bangsamoro Ministry of Transportation and Communications",
+   "name": "Bongao Port expansion",
+   "place": "Bongao",
+   "municipality": "Bongao",
+   "province": "Tawi-Tawi",
+   "lat": 5.0299,
+   "lon": 119.7716,
+   "precision": "town centre",
+   "confidence": "high",
+   "status": "Under construction since January 2026",
+   "what": "A ₱70M expansion of Tawi-Tawi's main port to open routes to Davao, Cebu and Manila, alongside a renovated passenger terminal.",
+   "src": "PortCalls (Jan 2026)",
+   "sources": [
+    "https://portcalls.com/bangsamoro-govt-breaks-ground-on-bongao-port-expansion/"
+   ]
+  },
+  {
+   "t": "fp",
+   "slot": "Plenary I · Strategic connectivity",
+   "presenter": "Bangsamoro MOTC and Bangsamoro Airport Authority",
+   "name": "Cotabato Airport upgrades",
+   "place": "Awang, Datu Odin Sinsuat",
+   "municipality": "Datu Odin Sinsuat",
+   "province": "Maguindanao del Norte",
+   "lat": 7.1609,
+   "lon": 124.2219,
+   "precision": "barangay centre",
+   "confidence": "high",
+   "status": "Operating; upgrades under way",
+   "what": "The regional capital's air gateway, managed by BARMM since 2023, with a rehabilitated runway and a ₱45.5M terminal expansion.",
+   "src": "CAAP; Philstar (Dec 2024)",
+   "sources": [
+    "https://caap.gov.ph/dotr-caap-barmm-officials-discuss-cotabato-airport-developments",
+    "https://www.philstar.com/nation/2024/12/07/2405712/merchants-glad-improvements-cotabato-airport"
+   ]
+  },
+  {
+   "t": "fp",
+   "slot": "Plenary I · Strategic connectivity",
+   "presenter": "Bangsamoro MOTC and Sultan Mastura LGU",
+   "name": "Proposed Bangsamoro international airport",
+   "place": "Tambo, Sultan Mastura",
+   "municipality": "Sultan Mastura",
+   "province": "Maguindanao del Norte",
+   "lat": 7.3179,
+   "lon": 124.2631,
+   "precision": "barangay centre",
+   "confidence": "medium",
+   "status": "Proposed; feasibility study agreed in June 2024",
+   "what": "A site about 20 km from Cotabato City under study for BARMM's first international airport.",
+   "src": "Philstar (June 2024)",
+   "sources": [
+    "https://philstar.com/nation/2024/06/13/2362601/construction-barmms-first-ever-international-airport-mulled"
+   ]
+  },
+  {
+   "t": "fp",
+   "slot": "Plenary I · Strategic connectivity",
+   "presenter": "DPWH with JICA financing (RNDP-CAAM)",
+   "name": "Parang East Diversion Road",
+   "place": "Parang",
+   "municipality": "Parang",
+   "province": "Maguindanao del Norte",
+   "lat": 7.3756,
+   "lon": 124.2671,
+   "precision": "town centre",
+   "confidence": "medium",
+   "status": "Under construction (about 15% in February 2026)",
+   "what": "A 7.07 km bypass with four bridges around Parang that improves access to the Polloc freeport corridor.",
+   "src": "Manila Bulletin (Feb 2026)",
+   "sources": [
+    "https://mb.com.ph/2026/02/18/dpwh-mindanao-roads-open-pathways-to-growth-peace-in-barmm"
+   ]
+  },
+  {
+   "t": "fp",
+   "slot": "Plenary I · Strategic connectivity",
+   "presenter": "DPWH with JICA financing (RNDP-CAAM)",
+   "name": "Parang–Balabagan Road and Malabang Viaduct",
+   "place": "Malabang",
+   "municipality": "Malabang",
+   "province": "Lanao del Sur",
+   "lat": 7.5964,
+   "lon": 124.0735,
+   "precision": "town centre",
+   "confidence": "medium",
+   "status": "Under construction (February 2026)",
+   "what": "A coastal road along Illana Bay linking Maguindanao del Norte to Lanao del Sur, with 16 bridges and a viaduct at Malabang. The marker stands for a linear project.",
+   "src": "Manila Bulletin (Feb 2026)",
+   "sources": [
+    "https://mb.com.ph/2026/02/18/dpwh-mindanao-roads-open-pathways-to-growth-peace-in-barmm"
+   ]
+  },
+  {
+   "t": "fp",
+   "slot": "Plenary I · Renewable energy",
+   "presenter": "BPDA Special Development Fund with MENRE and the LGU",
+   "name": "Kapai mini-hydropower project",
+   "place": "Kapai",
+   "municipality": "Kapai",
+   "province": "Lanao del Sur",
+   "lat": 8.0738,
+   "lon": 124.3638,
+   "precision": "town centre",
+   "confidence": "medium",
+   "status": "Planned; agreement signed in June 2024",
+   "what": "A BPDA-funded mini-hydropower plant. Capacity and cost have not been published.",
+   "src": "GMA News (June 2024)",
+   "sources": [
+    "https://www.gmanetwork.com/news/topstories/regions/911197/mini-hydropower-facilities-to-rise-in-lanao-del-sur-barmm-gov-t/story"
+   ]
+  },
+  {
+   "t": "fp",
+   "slot": "Plenary I · Renewable energy",
+   "presenter": "BPDA Special Development Fund with MENRE and the LGU",
+   "name": "Marogong mini-hydropower project",
+   "place": "Marogong",
+   "municipality": "Marogong",
+   "province": "Lanao del Sur",
+   "lat": 7.6776,
+   "lon": 124.1501,
+   "precision": "town centre",
+   "confidence": "medium",
+   "status": "Planned; agreement signed in June 2024",
+   "what": "The second BPDA-funded mini-hydropower plant under the same 2024 agreement.",
+   "src": "GMA News (June 2024)",
+   "sources": [
+    "https://www.gmanetwork.com/news/topstories/regions/911197/mini-hydropower-facilities-to-rise-in-lanao-del-sur-barmm-gov-t/story"
+   ]
+  },
+  {
+   "t": "fp",
+   "slot": "Plenary I · Private anchor investment",
+   "presenter": "Lamsan group (panelist: Lamsan Holdings Corp.)",
+   "name": "Lamsan corn wet-milling complex",
+   "place": "Crossing Simuay, Sultan Kudarat",
+   "municipality": "Sultan Kudarat",
+   "province": "Maguindanao del Norte",
+   "lat": 7.2776,
+   "lon": 124.3056,
+   "precision": "barangay centre",
+   "confidence": "high",
+   "status": "Operating; licence valid to March 2028",
+   "what": "Cornstarch and corn-feed plant that anchors regional corn demand and imports corn through Polloc Freeport. Its operating firm is Lamsan Inc.",
+   "src": "DA-BPI (Mar 2025); MindaNews (Jan 2026)",
+   "sources": [
+    "https://buplant.da.gov.ph/2025/03/28/renewal-of-license-to-operate-issued-to-lamsan-inc",
+    "https://mindanews.com/business/2026/01/polloc-freeport-eyes-more-foreign-vessel-arrivals-in-2026/"
+   ]
+  },
+  {
+   "t": "fp",
+   "slot": "Plenary I · BBOI-approved investment",
+   "presenter": "Foreign investor registered with the Bangsamoro Board of Investments",
+   "name": "Foreign-owned agribusiness project",
+   "place": "Amai Manabilang",
+   "municipality": "Amai Manabilang",
+   "province": "Lanao del Sur",
+   "lat": 7.7853,
+   "lon": 124.6808,
+   "precision": "town centre",
+   "confidence": "medium",
+   "status": "Approved by the BBOI in 2025",
+   "what": "An agriculture and agribusiness investment projected to create 499 jobs; the investor and amount were not disclosed.",
+   "src": "SunStar Davao (2025)",
+   "sources": [
+    "https://www.sunstar.com.ph/davao/business/barmm-hits-5b-in-2025-investment-driven-by-new-projects-in-lanao-del-sur"
+   ]
+  },
+  {
+   "t": "f1",
+   "slot": "Presentation 1",
+   "presenter": "Oscar E. Sarmiento Jr., PS Group of Companies and FLT Construction and Agricultural Development Corp.",
+   "name": "Township Project in Parang",
+   "place": "Parang",
+   "municipality": "Parang",
+   "province": "Maguindanao del Norte",
+   "lat": 7.3756,
+   "lon": 124.2671,
+   "precision": "town centre",
+   "confidence": "low",
+   "status": "Proposed; to be presented at the forum",
+   "what": "A private township development near the Polloc freeport corridor. The site, master plan and scale have not been published.",
+   "src": "Forum programme; PhilAtlas (town centre)",
+   "sources": [
+    "https://www.philatlas.com/mindanao/barmm/maguindanao/parang.html"
+   ]
+  },
+  {
+   "t": "f1",
+   "slot": "Presentation 2",
+   "presenter": "Local Government of Upi",
+   "name": "Upi Agro-Industrial Hub",
+   "place": "Nuro Poblacion, Upi",
+   "municipality": "Upi",
+   "province": "Maguindanao del Norte",
+   "lat": 7.0106,
+   "lon": 124.163,
+   "precision": "barangay centre",
+   "confidence": "low",
+   "status": "Proposed; to be presented at the forum",
+   "what": "An LGU-led hub to process and market the output of this upland farming town. The site, components and cost have not been published.",
+   "src": "Forum programme; PhilAtlas; DA-BSWM Upi farm zoning map (2025)",
+   "sources": [
+    "https://www.philatlas.com/mindanao/barmm/maguindanao/upi/nuro-poblacion.html",
+    "https://www.bswm.da.gov.ph/npaaad&safdz/wp-content/uploads/2025/03/MAGUINDANAO-NPAAAD_Upi-1.pdf"
+   ]
+  },
+  {
+   "t": "f1",
+   "slot": "Presentation 3",
+   "presenter": "Monalyn B. Ampuan, LEDIPO Head, Provincial Government of Lanao del Sur",
+   "name": "Lanao del Sur Halal Agro-Industrial Hub",
+   "place": "Marawi City (provincial seat; host town not published)",
+   "municipality": "City of Marawi",
+   "province": "Lanao del Sur",
+   "lat": 8.0034,
+   "lon": 124.2866,
+   "precision": "town centre",
+   "confidence": "low",
+   "status": "Proposed; to be presented at the forum",
+   "what": "A province-led hub for halal-compliant agricultural processing. The host municipality is not public, so the marker sits at the provincial seat. The province began forming a Ranaw Halal Committee in 2025.",
+   "src": "Forum programme; Lanao del Sur Provincial Government (2025); PIA (2022)",
+   "sources": [
+    "https://lanaodelsur.gov.ph/vg-adiong-leads-meeting-to-establish-ranaw-halal-committee-and-strengthen-islamic-finance-in-lanao-del-sur/",
+    "https://mirror.pia.gov.ph/news/2022/08/19/ncmf-to-put-up-halal-agro-industrial-hubs"
+   ]
+  },
+  {
+   "t": "f1",
+   "slot": "Related to Presentation 3",
+   "presenter": "Provincial Government of Lanao del Sur (LANDBANK-financed)",
+   "name": "Lanao del Sur Provincial Agri-Trading Center",
+   "place": "Marantao",
+   "municipality": "Marantao",
+   "province": "Lanao del Sur",
+   "lat": 7.9484,
+   "lon": 124.2312,
+   "precision": "town centre",
+   "confidence": "medium",
+   "status": "Under construction since December 2023",
+   "what": "A ₱182M provincial agri-trading centre, shown for context. No source links it to the proposed halal hub.",
+   "src": "Philstar (Dec 2023)",
+   "sources": [
+    "https://philstar.com/nation/2023/12/18/2319802/construction-p182-m-worth-lanao-del-sur-agri-trading-center-begins"
+   ]
+  },
+  {
+   "t": "f2",
+   "slot": "Presentation 4",
+   "presenter": "Hja Fathma Zulafah A. Amerol, Modern Farmers Multi-Purpose Cooperative",
+   "name": "Halal Free-Range Poultry Production and Processing",
+   "place": "Ganassi (probable; cooperative base)",
+   "municipality": "Ganassi",
+   "province": "Lanao del Sur",
+   "lat": 7.8264,
+   "lon": 124.1032,
+   "precision": "town centre",
+   "confidence": "medium",
+   "status": "Proposed; to be presented at the forum",
+   "what": "Free-range poultry raised and processed to halal standards. The only public record of a cooperative with this name places it in Ganassi, where it makes turmeric products; the match is probable, not confirmed.",
+   "src": "Forum programme; British Council CSO-SEED profile",
+   "sources": [
+    "https://www.britishcouncil.ph/programmes/society/cso-seed/component-2/capacity-building/bir-prog/profile/mfmpc",
+    "https://www.philatlas.com/mindanao/barmm/lanao-del-sur/ganassi.html"
+   ]
+  },
+  {
+   "t": "f2",
+   "slot": "Presentation 6",
+   "presenter": "Den-Sharif K. Asula, Basilan Fisherfolk and Farmers Multi-Purpose Cooperative",
+   "name": "Basilan Sarap Sardines Manufacturing Plant",
+   "place": "Port Holland Zone III Poblacion, Maluso",
+   "municipality": "Maluso",
+   "province": "Basilan",
+   "lat": 6.5498,
+   "lon": 121.8713,
+   "precision": "barangay centre",
+   "confidence": "high",
+   "status": "Proposed; to be presented at the forum",
+   "what": "A sardine processing plant under a Basilan Sarap brand, run by a Maluso fisherfolk cooperative near the Port of Maluso. The marker is the cooperative's registered address; the plant site is not confirmed.",
+   "src": "Forum programme; DA-BPI registration (2018); BPMA",
+   "sources": [
+    "https://www.buplant.da.gov.ph/index.php/sample-levels/national-plant-quarantine-services-division/certificate-of-registration/4421-certificate-of-registration-issued-to-basilan-fisherfolks-and-farmers-multi-purpose-cooperative-as-importer",
+    "https://bpma.bangsamoro.gov.ph/?p=517"
+   ]
+  },
+  {
+   "t": "f3",
+   "slot": "Presentation 7",
+   "presenter": "Dr. Toto Dading Laguialaot, Municipal Planning Officer, Kapalawan LGU",
+   "name": "Kapalawan Water Supply System and Facility",
+   "place": "Kitulaan, Kapalawan",
+   "municipality": "Kapalawan",
+   "province": "Special Geographic Area",
+   "lat": 7.2594,
+   "lon": 124.7894,
+   "precision": "barangay centre",
+   "confidence": "medium",
+   "status": "Proposed; to be presented at the forum",
+   "what": "A municipal water system for one of the eight SGA towns created in 2024. The marker sits at Kitulaan, the designated town seat; a ₱3M solar-powered system already serves Barangay Manarapan.",
+   "src": "Forum programme; Bangsamoro Government (Sept 2023)",
+   "sources": [
+    "https://bangsamoro.gov.ph/news/latest-news/former-conflict-affected-village-in-sga-gets-access-to-clean-water-supply-thru-barmms-new-water-system",
+    "https://www.philatlas.com/mindanao/r12/cotabato/carmen/kitulaan.html"
+   ]
+  },
+  {
+   "t": "f3",
+   "slot": "Presentation 8",
+   "presenter": "Engr. Apol Jimenez, Bongao Water District",
+   "name": "Bongao Water Testing Laboratory and Facility",
+   "place": "Bongao Poblacion",
+   "municipality": "Bongao",
+   "province": "Tawi-Tawi",
+   "lat": 5.0299,
+   "lon": 119.7709,
+   "precision": "town centre",
+   "confidence": "low",
+   "status": "Proposed; to be presented at the forum",
+   "what": "A water-quality testing laboratory for the Bongao Water District. The district's facility site is not published.",
+   "src": "Forum programme; PhilAtlas (town centre)",
+   "sources": [
+    "https://www.philatlas.com/mindanao/barmm/tawi-tawi/bongao.html"
+   ]
+  },
+  {
+   "t": "f3",
+   "slot": "Presentation 9",
+   "presenter": "Bongao Water District",
+   "name": "Renewable Energy and Water Service Sustainability Project",
+   "place": "Bongao Poblacion",
+   "municipality": "Bongao",
+   "province": "Tawi-Tawi",
+   "lat": 5.0299,
+   "lon": 119.7709,
+   "precision": "town centre",
+   "confidence": "low",
+   "status": "Proposed; to be presented at the forum",
+   "what": "A renewable-energy project to lower the water district's power costs and keep service running. Capacity, technology and sites have not been published.",
+   "src": "Forum programme; PhilAtlas (town centre)",
+   "sources": [
+    "https://www.philatlas.com/mindanao/barmm/tawi-tawi/bongao.html"
+   ]
+  },
+  {
+   "t": "f3",
+   "slot": "Presentation 10",
+   "presenter": "Geol. Anderson R. Elumbaring, MPDC, Datu Abdullah Sangki LGU",
+   "name": "Rice Mill Processing Plant",
+   "place": "Datu Abdullah Sangki (seat: Talisawa)",
+   "municipality": "Datu Abdullah Sangki",
+   "province": "Maguindanao del Sur",
+   "lat": 6.803,
+   "lon": 124.529,
+   "precision": "town centre",
+   "confidence": "medium",
+   "status": "Proposed; to be presented at the forum",
+   "what": "An LGU rice mill and processing plant to add post-harvest value for local palay farmers. The site is not published; the marker sits at the town centre on the PSGC boundary map.",
+   "src": "Forum programme; PhilAtlas; Wikipedia",
+   "sources": [
+    "https://www.philatlas.com/mindanao/armm/maguindanao/datu-abdullah-sangki/talisawa.html",
+    "https://en.wikipedia.org/wiki/Datu_Abdullah_Sangki"
+   ]
+  }
+ ]
+}
