@@ -6,6 +6,7 @@
  * public/lidepo-consultation.html.
  *
  * Question items and their rules are listed in QUESTIONS below; they mirror the page's question set.
+ * Multi-select questions send one 0/1 flag per option: R5 (m0…m6) and C1 (A1…A5, none).
  *
  * Endpoints (all return JSON):
  *   GET  ?action=state&session=LEDIPO14     → current facilitator state
@@ -39,7 +40,9 @@ const QUESTIONS = {
   R2: { score: { t: 'text', max: 120 }, other: { t: 'text', max: 120 } },   // options are territory-specific, shown from the page's context data
   R3: { score: { t: 'choice', choices: CONSTRAINTS }, other: { t: 'text', max: 120 } },
   R4: { site: { t: 'text', max: 200 }, stage: { t: 'choice', choices: STAGES }, other: { t: 'text', max: 160 } },
-  R5: { score: { t: 'choice', choices: MISSED }, text: { t: 'text', max: 160 } },
+  // R5 is multi-select: one 0/1 flag per MISSED option (m0…m6, same order as MISSED; m6 = "Nothing major").
+  // "score" stays valid so rows sent by the earlier single-choice page are still accepted and counted.
+  R5: { m0: FLAG, m1: FLAG, m2: FLAG, m3: FLAG, m4: FLAG, m5: FLAG, m6: FLAG, score: { t: 'choice', choices: MISSED }, text: { t: 'text', max: 160 } },
   P1: { score: SCALE }, P2: { score: SCALE }, P3: { score: SCALE }, P4: { score: SCALE }, P5: { score: SCALE }, P6: { score: SCALE },
   C1: { A1: FLAG, A2: FLAG, A3: FLAG, A4: FLAG, A5: FLAG, none: FLAG }
 };

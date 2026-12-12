@@ -18,6 +18,15 @@ t('new items: not sure, flags, stage, territory chain',()=>{
   assert.equal(env.post({...base,answers:[{q:'R1',item:'why',text:'Shipping first'}]}).error,'bad_choice');
   assert.equal(env.post({...base,answers:[{q:'R3',item:'score',text:'Power',score:3}]}).error,'bad_score');
 });
+t('R5 multi-select flags, plus the earlier single choice',()=>{
+  const base={action:'submit',session:'LEDIPO14',participant:P2,profile:prof};
+  const flags=[0,1,2,3,4,5,6].map(i=>({q:'R5',item:'m'+i,score:i===1||i===4?1:0}));
+  const r=env.post({...base,answers:[...flags,{q:'R5',item:'text',text:'Island ports'}]}); assert.ok(r.ok,JSON.stringify(r)); assert.equal(r.saved,8);
+  assert.equal(env.post({...base,answers:[{q:'R5',item:'m2',score:5}]}).error,'bad_score');
+  assert.equal(env.post({...base,answers:[{q:'R5',item:'m7',score:1}]}).error,'bad_item');
+  assert.ok(env.post({...base,answers:[{q:'R5',item:'score',text:'A project or site'}]}).ok);
+  const res=env.get({action:'results'}); assert.equal(res.rows.filter(x=>x[0]==='R5'&&/^m\d$/.test(x[1])&&x[2]===1).length,2);
+});
 t('rejects bad question / item / score / choice',()=>{
   const base={action:'submit',session:'LEDIPO14',participant:P,profile:prof};
   assert.equal(env.post({...base,answers:[{q:'ZZ',item:'score',score:1}]}).error,'bad_question');
@@ -39,7 +48,7 @@ t('latest answer wins; profile fields whitelisted',()=>{
 t('formula injection neutralised',()=>{
   env.post({action:'submit',session:'LEDIPO14',participant:P,profile:prof,answers:[{q:'R5',item:'text',text:'=HYPERLINK("http://x")'}]});
   const raw=env.ss.getSheetByName('Responses').rows; const last=raw[raw.length-1]; assert.equal(last[11],'=HYPERLINK("http://x")'.slice(0)); // stored as text via leading apostrophe
-  const r=env.get({action:'results'}); const r5=r.rows.find(x=>x[0]==='R5'); assert.equal(r5[3],'=HYPERLINK("http://x")');
+  const r=env.get({action:'results'}); const r5=r.rows.find(x=>x[0]==='R5'&&x[1]==='text'&&x[3].startsWith('=')); assert.equal(r5[3],'=HYPERLINK("http://x")');
 });
 t('admin: wrong pin, lockout after 5',()=>{ for(let i=0;i<5;i++) assert.equal(env.post({action:'admin',pin:'0000',op:'check'}).error,'bad_pin'); assert.equal(env.post({action:'admin',pin:'2468',op:'check'}).error,'locked_try_later'); env.cache.delete('pin_fails'); });
 t('admin: set_state + closed blocks submit',()=>{

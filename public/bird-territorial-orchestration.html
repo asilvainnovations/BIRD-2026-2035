@@ -144,7 +144,17 @@ input[type=range]{accent-color:var(--gold-dark)}
 .hl button{background:transparent;border:0;color:var(--accent);cursor:pointer;font-size:15px;min-width:28px;min-height:28px}
 #race{position:relative;padding:6px 8px}
 #race svg{display:block;width:100%}
-.bigyear{font-family:'Cinzel',Georgia,serif;font-weight:700}
+.bigyear{font-family:'Cinzel',Georgia,serif;font-weight:700;paint-order:stroke;stroke:var(--bg);stroke-width:3px}
+.phase-strip{position:relative;display:grid;grid-template-columns:2fr 3fr 3fr 4fr;gap:4px;margin:6px 8px 2px;padding-top:16px}
+.ps-seg{border:1px solid var(--line);border-radius:8px;padding:5px 8px;background:var(--surface2);color:var(--ink);font:inherit;font-size:12px;text-align:left;cursor:pointer;min-height:44px;line-height:1.25}
+.ps-seg b{display:block;font-size:12.5px}.ps-seg small{color:var(--muted)}
+.ps-seg[aria-current=true]{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 20%,var(--surface2));box-shadow:0 0 0 1px var(--accent)}
+.ps-seg.now b::after{content:' · now';color:var(--accent-ink);font-weight:700}
+.ps-head{position:absolute;top:0;bottom:0;width:2px;background:var(--accent);pointer-events:none;transition:left .1s linear}
+.ps-head::before{content:attr(data-y);position:absolute;top:-1px;left:50%;transform:translateX(-50%);font-size:11px;font-weight:700;color:var(--accent);background:var(--bg);padding:0 4px;border-radius:4px;white-space:nowrap}
+.ps-today{position:absolute;top:12px;bottom:-4px;width:0;border-left:2px dashed var(--accent-ink);pointer-events:none}
+.ps-today span{position:absolute;bottom:-16px;left:4px;font-size:11px;font-weight:700;color:var(--accent-ink);white-space:nowrap}
+@media (max-width:640px){.ps-seg small{display:none}.ps-seg{font-size:11px;padding:4px 5px}}
 #tip{position:fixed;z-index:1100;pointer-events:none;display:none;max-width:330px;background:var(--surface);color:var(--ink);border:1px solid var(--gold);border-radius:10px;padding:10px 12px;font-size:12.5px;box-shadow:var(--shadow)}
 #tip b{color:var(--accent)}
 .tt-h{font-weight:700;color:var(--accent);margin-bottom:3px}
@@ -295,6 +305,8 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
       <div class="clusters" id="clusters" aria-label="Filter by BEIE cluster"></div>
       <span class="hl" id="hl" aria-live="polite"><span id="hltx"></span><button type="button" id="hlx" aria-label="Clear highlight">✕</button></span>
     </div>
+    <div class="phase-strip" id="phaseStrip" role="group" aria-label="Implementation phases: select one to jump to its first year"></div>
+    <p class="hint" id="phaseNow" style="margin:14px 10px 0;font-size:12.5px"></p>
     <div id="race"><svg role="group" aria-label="Bar chart race of BIRD indicators"></svg></div>
     <div class="tbl-wrap" id="tblWrap"><table><caption id="tblCap"></caption>
       <thead><tr><th scope="col">Indicator</th><th scope="col">Cluster</th><th scope="col">Lead actor</th><th scope="col">Baseline</th><th scope="col">2035 target</th><th scope="col">Progress</th></tr></thead><tbody id="tbody"></tbody></table></div>
@@ -352,6 +364,29 @@ const FS = (() => {
 })();
 FS.bind('mapFs', 'map'); FS.bind('raceFs', 'race-sec');
 document.getElementById('mapFsExit').onclick = () => FS.toggle(document.getElementById('map'));
+
+/* ================= IMPLEMENTATION PHASES (strip above the targets race) ================= */
+const Strip = (() => {
+  const Y0 = 2024, SPAN = 11, el = document.getElementById('phaseStrip'), nowTx = document.getElementById('phaseNow');
+  const PH = [{k: 'Baseline', y: [2024, 2025], d: 'Measured starting points'}, {k: 'Phase 1', y: [2026, 2028], d: 'Foundations and enabling conditions'},
+    {k: 'Phase 2', y: [2029, 2031], d: 'Value addition and market formation'}, {k: 'Phase 3', y: [2032, 2035], d: 'Consolidation and global integration'}];
+  // "Today" comes from the visitor's clock, so the strip stays right as the roadmap runs
+  const d = new Date(), nowY = d.getFullYear() + d.getMonth() / 12, cur = PH.find(p => Math.floor(nowY) >= p.y[0] && Math.floor(nowY) <= p.y[1]);
+  let jump = () => {};
+  el.innerHTML = PH.map((p, i) => `<button type="button" class="ps-seg${p === cur ? ' now' : ''}" data-i="${i}" aria-current="false"><b>${p.k}</b><small>${p.y[0]}–${p.y[1]} · ${p.d}</small></button>`).join('') +
+    '<span class="ps-head" aria-hidden="true"></span>' + (nowY >= Y0 && nowY <= Y0 + SPAN + 1 ? '<span class="ps-today" aria-hidden="true"><span>Today</span></span>' : '');
+  const segs = [...el.querySelectorAll('.ps-seg')], head = el.querySelector('.ps-head'), today = el.querySelector('.ps-today');
+  const xOf = yr => { // map a fractional year onto the strip's proportional grid
+    const r = el.getBoundingClientRect(); let acc = 0; const tot = 12, w = r.width - 12;
+    for (const p of PH) { const n = p.y[1] - p.y[0] + 1; if (yr < p.y[1] + 1 || p === PH[PH.length - 1]) return 4 * PH.indexOf(p) + w * (acc + Math.min(n, Math.max(0, yr - p.y[0]))) / tot; acc += n; } };
+  segs.forEach(b => b.onclick = () => jump(PH[+b.dataset.i].y[0] - Y0));
+  if (cur) nowTx.innerHTML = `<b>Where implementation stands today:</b> ${cur.k} (${cur.y[0]}–${cur.y[1]}), year ${Math.floor(nowY) - cur.y[0] + 1} of ${cur.y[1] - cur.y[0] + 1}: ${cur.d.toLowerCase()}. Bars after ${Math.floor(nowY)} are planned trajectories, not results.`;
+  function update(t) { const yr = Y0 + t, i = PH.findIndex(p => Math.round(yr) >= p.y[0] && Math.round(yr) <= p.y[1]);
+    segs.forEach((b, j) => b.setAttribute('aria-current', String(j === i)));
+    head.style.left = xOf(yr + .5) + 'px'; head.dataset.y = Math.round(yr);
+    if (today) today.style.left = xOf(nowY) + 'px'; }
+  return {update, onJump: f => jump = f};
+})();
 
 /* ================= TARGETS RACE ================= */
 const Race = (() => {
@@ -420,8 +455,9 @@ const Race = (() => {
     g.select('path.act').attr('display', d => d.r.act && t >= d.r.act.i - 0.01 ? null : 'none')
       .attr('transform', d => d.r.act ? `translate(${x(Math.min(100, Math.max(0, d.r.v[d.r.act.i])))},${rowH / 2})` : '')
       .attr('fill', '#ffffff').attr('stroke', '#011a12').attr('stroke-width', 1.5);
-    phaseTx.attr('x', W - M.right).attr('y', Hh - M.bottom - 8 - Math.min(96, Math.max(44, W / 10)) * 0.85).attr('fill', acc).attr('opacity', .75).text(PHASE(YEARS[Math.min(N, Math.round(t))]));
-    bigYear.attr('x', W - M.right).attr('y', Hh - M.bottom - 8).attr('font-size', Math.min(96, Math.max(44, W / 10))).attr('fill', acc).attr('opacity', .2).text(YEARS[Math.min(N, Math.round(t))]);
+    phaseTx.attr('x', W - M.right).attr('y', Hh - M.bottom - 8 - Math.min(96, Math.max(44, W / 10)) * 0.85).attr('fill', acc).attr('opacity', 1).attr('font-size', 13.5).text(PHASE(YEARS[Math.min(N, Math.round(t))]));
+    bigYear.attr('x', W - M.right).attr('y', Hh - M.bottom - 8).attr('font-size', Math.min(96, Math.max(44, W / 10))).attr('fill', acc).attr('opacity', themeNow() === 'dark' ? .55 : .45).text(YEARS[Math.min(N, Math.round(t))]);
+    Strip.update(t);
     yr.value = t; yr.setAttribute('aria-valuetext', YEARS[Math.round(t)]);
     table(rows);
     return moving;
@@ -467,6 +503,8 @@ const Race = (() => {
   function setPlaying(p) { playing = p; playBtn.textContent = p ? '❚❚ Pause' : '▶ Play'; playBtn.setAttribute('aria-pressed', p); if (p) kick(); }
   playBtn.onclick = () => { if (!playing && t >= N) t = 0; setPlaying(!playing); };
   document.getElementById('restart').onclick = () => { t = 0; setPlaying(true); };
+  Strip.onJump(v => { setPlaying(false); t = v; tblYear = -1; kick(); });
+  addEventListener('resize', () => Strip.update(t));
   yr.oninput = () => { setPlaying(false); t = +yr.value; kick(); };
   document.getElementById('speed').onchange = e => speed = +e.target.value;
   document.getElementById('topn').onchange = e => { topN = e.target.value; kick(); };
