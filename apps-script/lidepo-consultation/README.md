@@ -29,7 +29,7 @@ python3 scripts/lidepo-consultation-data.py --write   # rebuilds the #ctxData bl
 
 Sources: `public/assets/barmm_3d_map.csv`, the `#terrData` block in `public/slides.html`, and the Chapter 2 tables transcribed in the script. Rerun it after any of these change.
 
-The question items and their rules live in `QUESTIONS` in `Code.gs`. When they change, paste the new `Code.gs` and publish a **new version** of the existing deployment, or the web app will reject the new items.
+The question items and their rules live in `QUESTIONS` in `Code.gs`. Multi-select questions send one 0/1 flag per option: **R5** (`m0`…`m6`, in the order of the page's MISSED list; `m6` is "Nothing major" and is exclusive) and **C1** (`A1`…`A5`, `none`). R5 still accepts the earlier single-choice item `score`. When they change, paste the new `Code.gs` and publish a **new version** of the existing deployment, or the web app will reject the new items.
 
 ## Page views
 
