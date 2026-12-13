@@ -50,6 +50,11 @@ RULES = [
     ("pre-Chapter 5 scorecard codes (use F1–F6, S1–S7, P1–P7, L1–L7)", r"bscCode: '(?:IP|LG)\d|'(?:IP|LG)\d / |\b(?:IP|LG)[1-7]–(?:IP|LG)[1-7]", HISTORICAL),
     ("BBOI named as data owner (custody: A. Silva / BOI-MTIT)", r"owner: '[^']*BBOI|'BBOI Chair'|Data sources: PSA, BBOI", r"(?!)"),
     ("old 2030 checkpoints for exports (₱26B) and halal MSMEs (3,000)", r"target2030: '₱20B'|~ 2,000 by 2030|target2030: '2,000\+'", HISTORICAL),
+    ("old broadband 2030 milestone (Table 4-2: 58% by 2028, 70% by 2030)", r"60\s?% broadband|broadband[^\n<]{0,40}60\s?% by 2030|▲ 60% by 2030", HISTORICAL),
+    ("electrification baseline of ~75% (use ~39–40% of potential EC connections)", r"from ~?75\s?% \(2024\)", HISTORICAL),
+    ("poverty 23.5% shown as the latest reading (latest is 12.8%, full-year 2025)", r"current: '23\.5%|current: 23\.5\b|Poverty incidence[^\n<]{0,40}: 23\.5%", HISTORICAL),
+    ("retired abbreviations (BDTA is BPDA; BIDP and PFEZ are not used)", r"\bBDTA\b|\bBIDP\b|\bPFEZ\b", r"(?!)"),
+    ("Minister's name without middle initial", r"Faizal Padate", r"(?!)"),
     ("mainland share of the survey sample is 64% (49 of 76), not 78%", r"78\s?% of (?:the )?(?:sample|respondents)", r"(?!)"),
 ]
 

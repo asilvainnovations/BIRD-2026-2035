@@ -128,7 +128,7 @@ Published by: Bureau of Investments – Ministry of Trade, Investments and Touri
 • GRDP: ₱266.59B (2025, PSA five-province series, constant 2018 prices); growth 5.0% (2025).
   ₱299.5B (2024) described the region before Sulu's exclusion — do not use it as the current baseline
 • Sectoral shares: Services 42.0% | AFF 32.4% | Industry 25.6% (MFBM, 2025)
-• Poverty incidence (families): 23.5% (full-year 2023), down from 52.9% in 2018; 34.8% was first-semester 2023
+• Poverty incidence (families): 12.8% of families (full-year 2025), down from 23.5% (2023) and 52.9% (2018); the <20% 2035 target is already met and is being recalibrated; 34.8% was first-semester 2023 and is not comparable
 • Investment approvals: ₱5.0B (2025); ₱5.1B in January–April 2026 (BBOI)
 • Provinces: Lanao del Sur, Maguindanao del Norte, Maguindanao del Sur, Basilan,
   Tawi-Tawi, plus Cotabato City and the Special Geographic Area (SGA).
@@ -186,7 +186,7 @@ Financial Perspective:
   F4: Green revenue ₱0 → ₱100M p.a. (2030) → ₱500M p.a. (2035)
   F5: Islamic banking assets <₱2B → ₱8B (2030) → ₱20B+ (2035)
 Stakeholder Perspective:
-  S1: Poverty incidence 23.5% (full-year 2023) → <20% (2035); 2030 milestone to be recalibrated
+  S1: Poverty incidence 12.8% (full-year 2025) → <20% (2035), already met; milestones to be recalibrated (Table 7-6)
   S2: Investor satisfaction → 7.0/10 (2030) → 8.0+/10 (2035)
   S3: Jobs created → 10,000+ (2030) → 20,000+ cumulative (2035)
 Internal Process Perspective:
@@ -195,7 +195,7 @@ Internal Process Perspective:
   IP3: Halal certification time 45-60 days → 30 days → ≤21 days (2035)
   IP4: Business registration → 2 days → 1 day digital (2035)
   IP5: Household electrification ~39–40% → 90% (2035) → 100% (2040)
-  IP6: Broadband <30% → 60% → 85% (2035)
+  IP6: Broadband <30% (unverified) → 58% (2028) → 70% (2030) → 85% (2035)
 Learning & Growth Perspective:
   LG1: Functional literacy 64.7% → 72% (2030) → 75%+ (2035)
   LG2: BHB halal officers minimal → 50 (2026) → 100+ (2035)

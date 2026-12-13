@@ -28,11 +28,11 @@
   to = "/platform.html"
   status = 200
 
-# Long-lived caching is safe for Vite's content-hashed assets.
+# /assets also serves unhashed files (report images, site chrome), so they must revalidate.
 [[headers]]
   for = "/assets/*"
   [headers.values]
-    Cache-Control = "public, max-age=31536000, immutable"
+    Cache-Control = "public, max-age=0, must-revalidate"
     X-Content-Type-Options = "nosniff"
 
 # HTML should revalidate so users receive new deployments promptly.
