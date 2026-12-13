@@ -408,8 +408,73 @@ body.present .ex-mapwrap .terr-map svg{max-height:50vh}
 .t25 tr[data-k]:hover td{background:rgba(201,168,76,.06)}
 .t25 td.h{font-weight:700;color:#04170f}
 .t25 td.na{color:rgba(209,250,229,.45)}
-.beie-grid{display:grid;gap:1rem;grid-template-columns:1fr}
-@media (min-width:1000px){.beie-grid{grid-template-columns:minmax(0,.6fr) minmax(0,1.4fr)}}
+.beie-grid{display:grid;gap:1rem;grid-template-columns:minmax(0,1fr)}
+.beie-grid>*{min-width:0}
+/* Interactive BEIE engine: diagram on the left, spotlight text beside it */
+.beie-stage{display:grid;gap:1rem;grid-template-columns:minmax(0,1fr);align-items:stretch}
+@media (min-width:920px){.beie-stage{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}}
+.beie-fig .chart{max-width:500px;width:100%;margin:0 auto}
+.beie-node{cursor:pointer;outline:none;transition:opacity .35s ease}
+.beie-node .bn-body{transform-box:fill-box;transform-origin:center;transition:transform .4s cubic-bezier(.34,1.3,.64,1)}
+.beie-node:hover .bn-body,.beie-node:focus-visible .bn-body{transform:scale(1.06)}
+.beie-node.sel .bn-body{transform:scale(1.1)}
+.beie-node .bn-ring{transition:stroke-width .3s ease,filter .3s ease}
+.beie-node.sel .bn-ring{stroke-width:4;filter:drop-shadow(0 0 10px currentColor)}
+.beie-node .bn-tint{transition:fill-opacity .3s ease}
+.beie-node.sel .bn-tint{fill-opacity:.38}
+.beie-node .bn-halo{opacity:0;transition:opacity .3s ease}
+.beie-node.sel .bn-halo,.beie-node:focus-visible .bn-halo{opacity:1}
+.beie-eng.has-sel:not(.os-sel) .beie-node:not(.sel){opacity:.55}
+.beie-eng.has-sel:not(.os-sel) .beie-node:not(.sel):hover{opacity:.9}
+.beie-flow{stroke-dasharray:3 9;animation:beieFlow 1.8s linear infinite}
+.beie-spoke{stroke-dasharray:2 6;animation:beieFlow 2.4s linear infinite reverse;transition:stroke-opacity .3s ease}
+.beie-spoke.on{stroke-opacity:.95}
+@keyframes beieFlow{to{stroke-dashoffset:-24}}
+.beie-gear{transform-box:fill-box;transform-origin:center;animation:beieSpin 60s linear infinite}
+@keyframes beieSpin{to{transform:rotate(360deg)}}
+.beie-orbtxt{font-size:8.5px!important;letter-spacing:.22em;font-weight:700;fill:#E8C560!important;opacity:.55;transition:opacity .3s ease}
+.beie-eng.os-sel .beie-orbtxt{opacity:1}
+.beie-pick{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem;margin-top:.75rem}
+.beie-pick button{font:600 .76rem/1 'DM Sans',sans-serif;padding:.42rem .7rem;border-radius:2rem;border:1px solid var(--gold-border);background:rgba(1,26,18,.6);color:#d1fae5;cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;transition:background .2s,border-color .2s,color .2s}
+.beie-pick button i{width:.55rem;height:.55rem;border-radius:50%;display:inline-block}
+.beie-pick button:hover{border-color:var(--gold-border-strong);color:#fff}
+.beie-pick button[aria-pressed="true"]{background:rgba(201,168,76,.16);border-color:var(--gold);color:var(--gold-light)}
+.beie-spot{--acc:#E8C560;position:relative;padding:1.25rem 1.35rem 1.1rem 1.55rem;border:1px solid var(--gold-border-strong);border-radius:.9rem;background:radial-gradient(120% 80% at 100% 0%,rgba(201,168,76,.10),transparent 60%),linear-gradient(160deg,rgba(6,78,59,.5),rgba(1,26,18,.8));overflow:hidden;min-width:0;outline:none}
+.beie-spot::before{content:'';position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--acc);box-shadow:0 0 18px var(--acc)}
+.bs-kick{display:flex;flex-wrap:wrap;gap:.35rem .6rem;align-items:center;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--acc)}
+.bs-kick span{color:var(--gold-light);border:1px solid var(--gold-border-strong);border-radius:2rem;padding:.12rem .55rem;letter-spacing:.08em}
+.bs-title{font-family:'Cinzel',serif;color:var(--gold-light);font-size:clamp(1.15rem,1.75vw,1.5rem);line-height:1.22;margin:.45rem 0 .6rem;text-wrap:balance}
+.bs-lead{color:var(--cream);font-size:clamp(.95rem,1.1vw,1.05rem);line-height:1.5;border-left:2px solid var(--acc);padding:.1rem 0 .1rem .75rem;margin-bottom:.85rem}
+.bs-lead b{color:var(--gold-light)}
+.bs-stats{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:.85rem}
+.bs-stat{flex:1 1 8rem;padding:.55rem .7rem;border:1px solid var(--gold-border);border-radius:.6rem;background:rgba(201,168,76,.08);min-width:0}
+.bs-stat b{display:block;font-family:'Cinzel',serif;color:var(--gold-light);font-size:clamp(1.15rem,1.7vw,1.45rem);line-height:1.1}
+.bs-stat span{display:block;font-size:.76rem;color:var(--text-muted);line-height:1.35;margin-top:.15rem}
+.bs-grid{display:grid;gap:.55rem;grid-template-columns:repeat(auto-fit,minmax(12.5rem,1fr))}
+.bs-pt{padding:.6rem .75rem;border:1px solid rgba(201,168,76,.2);border-radius:.6rem;background:rgba(1,26,18,.5);min-width:0}
+.bs-pt h5{font-family:'Cinzel',serif;color:var(--gold);font-size:.9rem;line-height:1.25;margin:0 0 .2rem}
+.bs-pt p{font-size:.85rem;color:#d1fae5;line-height:1.45;margin:0}
+.bs-chain{display:grid;gap:.45rem;grid-template-columns:1fr}
+@media (min-width:640px){.bs-chain{grid-template-columns:1fr auto 1fr auto 1fr;align-items:stretch}}
+.bs-chain .bs-arrow{align-self:center;justify-self:center;color:var(--gold);font-size:1.1rem}
+.bs-chain .bs-pt.hot{border-color:var(--gold);background:rgba(201,168,76,.12)}
+.bs-loop{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.4rem;margin-bottom:.8rem;padding:.6rem;border:1px solid var(--gold-border);border-radius:2rem;background:rgba(201,168,76,.06)}
+.bs-loop span{font:700 .8rem/1.2 'DM Sans',sans-serif;color:var(--gold-light);padding:.25rem .6rem;border-radius:2rem;border:1px solid var(--gold-border-strong);background:rgba(1,26,18,.6)}
+.bs-loop span.mid{background:rgba(201,168,76,.18);color:#fff}
+.bs-loop em{color:var(--gold);font-style:normal}
+.bs-callout{margin-top:.6rem;padding:.6rem .8rem;border:1px dashed var(--gold);border-radius:.6rem;background:rgba(201,168,76,.07)}
+.bs-callout h5{font-family:'Cinzel',serif;color:var(--gold-light);font-size:.88rem;margin:0 0 .2rem}
+.bs-callout p{font-size:.84rem;color:#d1fae5;margin:0}
+.bs-chips{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.6rem;align-items:center}
+.bs-chips b{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted);margin-right:.2rem}
+.bs-chips span{font-size:.76rem;padding:.18rem .6rem;border-radius:2rem;border:1px solid var(--gold-border-strong);color:var(--gold-light);background:rgba(1,26,18,.5)}
+.bs-foot{margin-top:.9rem;padding-top:.7rem;border-top:1px solid var(--gold-border);font-size:.86rem;color:#d1fae5}
+.bs-foot b{color:var(--gold-light)}
+.bs-foot a{display:inline-block;margin-top:.35rem;color:var(--light-green)}
+.bs-anim>*{animation:bsIn .45s ease both}
+.bs-anim>*:nth-child(2){animation-delay:.04s}.bs-anim>*:nth-child(3){animation-delay:.08s}.bs-anim>*:nth-child(4){animation-delay:.12s}.bs-anim>*:nth-child(5){animation-delay:.16s}.bs-anim>*:nth-child(6){animation-delay:.2s}
+@keyframes bsIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media print{.beie-flow,.beie-spoke,.beie-gear{animation:none}.beie-pick{display:none}}
 .t25{font-size:.84rem}
 .t25 td,.t25 th{padding:.32rem .45rem}
 .t25 td:last-child{white-space:nowrap}
@@ -617,17 +682,19 @@ body.present .ex-mapwrap .terr-map svg{max-height:50vh}
   <header class="s-head">
     <p class="eyebrow"><span class="s-no">11</span>BEIE Framework · How we diagnosed it</p>
     <h2 id="s11-h" class="s-title">One Ecosystem, <span class="g">Moral Governance at the Centre</span></h2>
-    <p class="s-sub">Foundations that sustain, Transformers that create, Enablers that support, Connectors that expand, Financiers that empower. The report reads every ring the same way: <b>a quantified SWOT</b> scored by stakeholders, and <b>a systems archetype</b> drawn as a causal loop diagram. Select a ring.</p>
+    <p class="s-sub">Foundations that sustain, Transformers that create, Enablers that support, Connectors that expand, Financiers that empower. The report reads every part the same way: <b>a quantified SWOT</b> scored by stakeholders, and <b>a systems archetype</b> drawn as a causal loop diagram. Select the centre or a cluster.</p>
   </header>
   <div class="beie-grid">
-    <div class="dash-panel"><figure class="chart-card"><div class="chart" data-chart="beie"></div></figure></div>
-    <div style="display:grid;gap:1rem;align-content:start">
-      <div class="dash-panel"><figure class="chart-card"><h3>One Diagnostic per Ring: Table 2-5</h3><p class="chart-sub">Quantified SWOT, readiness and the dominant archetype for each part of the BEIE. Brighter cells score higher on their own scale. Select a row or a ring.</p><div class="vc-wrap"><table class="vc t25" id="t25"></table></div></figure></div>
-      <div class="card" id="beiePanel" aria-live="polite"></div>
+    <div class="dash-panel">
+      <div class="beie-stage">
+        <figure class="chart-card beie-fig"><h3>The Parts of the Engine</h3><p class="chart-sub">The economy organised by functional role, not just industry. Arrows show the clusters feeding one another in a closed cycle; every cluster runs on the moral-governance core.</p><div class="chart" data-chart="beie"></div><div class="beie-pick" id="beiePick" role="group" aria-label="Choose a part of the BEIE"></div></figure>
+        <article class="beie-spot" id="beiePanel" aria-live="polite" tabindex="-1"></article>
+      </div>
     </div>
+    <div class="dash-panel"><figure class="chart-card"><h3>One Diagnostic per Part: Table 2-5</h3><p class="chart-sub">Quantified SWOT, readiness and the dominant archetype for each part of the BEIE. Brighter cells score higher on their own scale. Select a row or a part of the engine.</p><div class="vc-wrap"><table class="vc t25" id="t25"></table></div></figure></div>
   </div>
-  <footer class="s-foot"><nav class="wire" aria-label="Go deeper"><span>Go deeper</span><a data-k="page" href="ieb.html">BEIE framework page</a><a data-k="report" href="report/Chapter2.html#ch2-diagnostics">Chapter 2 · Table 2-5</a><a data-k="report" href="report/Chapter2.html#ch2-os-1">Chapter 2 · Operating systems</a><a data-k="page" href="actors-value-network.html">Actors and value network</a></nav><p class="src">Archetype accuracy: share rating it "very" or "somewhat" accurate, BIRD Validation Survey (2026), Table 2-5.</p></footer>
-  <aside class="notes" aria-label="Reading notes"><h3>How to read this slide</h3><p id="rn-s11-1" data-for="beie"><b>BEIE rings.</b> Moral governance sits at the centre because the report treats it as the operating system every cluster runs on. The five rings are the clusters. Select a ring to read its definition and open its diagnostic in Chapter 2.</p><p id="rn-s11-2" data-for="#t25"><b>Table 2-5 diagnostic.</b> Each column has its own scale: strengths and opportunities 1–5, weakness risk 1–25, threat vulnerability 1–5. Brighter means higher within that column only. Read down a column to rank clusters: Enablers have the highest weakness risk (17.13) and the lowest strength (3.26). n/a means the survey had no block for that cell.</p></aside>
+  <footer class="s-foot"><nav class="wire" aria-label="Go deeper"><span>Go deeper</span><a data-k="page" href="ieb.html">BEIE framework page</a><a data-k="report" href="report/Chapter2.html#ch2-diagnostics">Chapter 2 · Table 2-5</a><a data-k="report" href="report/Chapter2.html#ch2-os-1">Chapter 2 · Operating systems</a><a data-k="page" href="actors-value-network.html">Actors and value network</a></nav><p class="src">Archetype accuracy: share rating it "very" or "somewhat" accurate, BIRD Validation Survey (2026), Table 2-5. Panel text: BEIE framework infographics, with figures checked against PSA 2024 sector shares, the BSEMP, PSA FLEMMS 2024, the BTDP 2024–2033 and the Tawi-Tawi outlook.</p></footer>
+  <aside class="notes" aria-label="Reading notes"><h3>How to read this slide</h3><p id="rn-s11-1" data-for="beie"><b>The engine.</b> Moral governance sits at the centre because the report treats it as the operating system every cluster runs on: peace, inclusivity and resilience circle it. The five clusters sit around it in the framework's cycle, each feeding the next. This ring is the framework's layout, not the stage order of the value-chain leak on slide 16 (Table 2-16). Select the centre, a cluster or a button below the diagram. Its role, headline figures and systems trap appear beside the diagram, with a link to its diagnostic in Chapter 2.</p><p id="rn-s11-2" data-for="#t25"><b>Table 2-5 diagnostic.</b> Each column has its own scale: strengths and opportunities 1–5, weakness risk 1–25, threat vulnerability 1–5. Brighter means higher within that column only. Read down a column to rank clusters: Enablers have the highest weakness risk (17.13) and the lowest strength (3.26). n/a means the survey had no block for that cell.</p></aside>
 </div>
 </section>
 
@@ -1274,6 +1341,35 @@ body.present .ex-mapwrap .terr-map svg{max-height:50vh}
       C: { t: 'Connectors that expand', d: 'Export corridors, BIMP-EAGA, tourism and digital trade.', a: '#ch2-c4-diagnostic' },
       Fi: { t: 'Financiers that empower', d: 'Islamic banking, waqf, takaful and microfinance.', a: '#ch2-c5-diagnostic' }
     },
+    // Spotlight text for the interactive engine (BEIE framework infographics, public/assets/BEIE_*).
+    // Figures are checked against the deck and project sources; see the slide 11 source line.
+    beieSpot: {
+      OS: { kick: 'The operating system', role: 'Runs every cluster', title: 'Trust as the Currency of Investment',
+        lead: '<b>The core engine.</b> Moral governance reduces investor risk, ensures public funds build actual infrastructure, and anchors the system in transparency and Islamic ethics (<i>khalifa</i>).',
+        kind: 'grid', pts: [['Peace', 'The ultimate stability baseline. Secures long-term investment planning.'], ['Inclusivity', 'Broadened participation, so that marginalised communities share in value creation.'], ['Resilience', 'Adaptive infrastructure and climate-smart planning that absorbs external shocks.']] },
+      F: { kick: 'Cluster 1 · Foundations', role: 'Provide resources', title: 'The Infrastructure-First Resource Base',
+        lead: 'Agriculture, fisheries, forestry and energy: the resource base that feeds every other cluster.',
+        stats: [['32.4%', 'of GRDP from agriculture, forestry and fishing (2024)'], ['75.86%', 'renewable share of power generation'], ['~40%', 'of Philippine seaweed output, from Tawi-Tawi']],
+        kind: 'grid', pts: [['Agri-fisheries', 'Tawi-Tawi carrageenan dominance (about 40% of national seaweed output, worth ₱4–5B) and Maguindanao rice and corn yields.'], ['Energy', 'The Agus hydroelectric cascade in Lanao del Sur, with emerging solar and biomass. An essential condition for industrial capacity.'], ['Forestry', 'Massive untapped carbon and ecosystem-service baselines.'], ['Environment', 'The green economy is a cross-cutting revenue generator, not a compliance cost.']] },
+      T: { kick: 'Cluster 2 · Transformers', role: 'Create value', title: 'Engines of Value Creation',
+        lead: 'Industry sits at <b>25.6% of GRDP</b>, but aims to capture the <b>ASEAN halal market</b>, part of a global halal economy indicatively valued at USD 2.3 trillion.',
+        stats: [['25.6%', 'industry share of GRDP (2024)'], ['5,000+', 'halal-certified MSMEs targeted by 2035']],
+        kind: 'chain', hot: 1, pts: [['Raw material', 'Basic agro-processing (Tier 1).'], ['High-value processing', '5,000+ halal-certified MSMEs by 2035 via the Bangsamoro Halal Board (BHB).'], ['Premium export', 'Halal pharmaceuticals, cosmetics and premium foods (Tier 3).']],
+        callout: ['WOW Matanog Special Economic Zone (Bangsamoro Halal Park)', 'A pioneering, private-led initiative for halal-compliant processing to global standards.'] },
+      E: { kick: 'Cluster 3 · Enablers', role: 'Support movement', title: 'Constructing the Support Architecture',
+        lead: 'Four pillars hold up <b>value creation</b>: the structural spokes that sustain the workforce and logistics.',
+        stats: [['64.7%', 'functional literacy (PSA FLEMMS 2024), against 70.8% nationally']],
+        kind: 'grid', pts: [['Digital connectivity', 'BEGMP digital transformation: bridging the broadband gap, with e-government shared services and cybersecurity to fast-track priority investments via BIF-Net.'], ['Physical infrastructure', 'Ports, airports and cold-chain logistics to prevent post-harvest loss and protect halal integrity.'], ['Education and skills', 'Aligning TESDA curricula with agro-industrial and halal processing to close the literacy and skills gap. Education as an economic prerequisite.'], ['Health and social protection', 'Health access and social safety nets for a resilient, productive workforce able to sustain long-term industrialisation.']] },
+      C: { kick: 'Cluster 4 · Connectors', role: 'Open markets', title: 'Linking Local Value to Global Demand',
+        lead: 'Exports, BIMP-EAGA trade and tourism link local production to massive global demand.',
+        stats: [['₱161.97B', 'ten-year investment requirement, BTDP 2024–2033']],
+        kind: 'grid', pts: [['Vector 1 · BIMP-EAGA corridor', 'Leveraging BARMM\'s geography to capture a targeted share of the ASEAN halal market. Traditional cross-border barter modernised into regulated trade.'], ['Vector 2 · UAE and GCC', 'Halal export linkages capturing global Islamic demand.'], ['Cultural tourism (BTDP 2024–2033)', 'The plan\'s ₱161.97B requirement positions sites such as Liguasan Marsh and Lake Lanao as Muslim-friendly eco-tourism hubs, driving both revenue and peacebuilding.']] },
+      Fi: { kick: 'Cluster 5 · Financiers', role: 'Supply capital', title: 'Powering the Bloodstream of the Economy',
+        lead: 'Islamic banking, waqf, takaful and microfinance: the bloodstream powering the entire ecosystem.',
+        loop: ['Ethical capital supply', 'Financial inclusion', 'Cultural trust'],
+        kind: 'grid', pts: [['Systemic advantage', 'Islamic banking aligns financial structures with religious values. Risk-sharing, asset-backed financing natively matches the Bangsamoro ethos.'], ['Landmark integration', 'Republic Act No. 11439 provides the legal blueprint for post-conflict enterprises to access capital without compromising faith.']],
+        chips: ['Shari\'ah-compliant banking (Al-Amanah, CARD Islamic Bank)', 'Waqf endowments', 'Takaful insurance', 'Microfinance for MSMEs'] }
+    },
     bif: {
       hub: { t: 'BIF-Net', d: 'A unified investment coordination and facilitation network with shared protocols. A proposed Secretariat, the Orchestration Office within MTIT–Bureau of Investments, supports it. It is not a separate approving body.', l: ['report/Chapter7.html#ch7-a3', 'Chapter 7 · A.3'] },
       cmd: { t: 'Command centre', d: 'Real-time case tracking. Every priority case gets a reference number, a lead agency, a next action, a due date and an escalation path, from enquiry to aftercare.', l: ['report/Chapter6.html#ch6-6-1', 'Chapter 6 · Dashboard architecture'] },
@@ -1586,21 +1682,87 @@ body.present .ex-mapwrap .terr-map svg{max-height:50vh}
     });
   }
 
-  // BEIE rings
-  R.beie = function (el, W) {
-    var S = Math.min(W, 460), cx = S / 2, cy = S / 2, order = ['Fi', 'C', 'E', 'T', 'F'], body = '';
-    order.forEach(function (k, i) { var r = S * (.46 - i * .062); body += '<circle class="beie-r grow" data-k="' + k + '" tabindex="0" role="button" aria-label="' + esc(CL[k].n) + '" cx="' + cx + '" cy="' + cy + '" r="' + r.toFixed(1) + '" fill="' + CL[k].c + '" fill-opacity=".22" stroke="' + CL[k].c + '" stroke-width="2" style="cursor:pointer;transform-origin:' + cx + 'px ' + cy + 'px;transition-delay:' + (i * .1) + 's"/>' + t(cx, cy - r + 15, CL[k].n, 'v fade', 'middle', ' style="pointer-events:none;font-size:12px"'); });
-    var rc = S * .15; body += '<circle class="beie-r grow" data-k="OS" tabindex="0" role="button" aria-label="Moral governance and operating systems" cx="' + cx + '" cy="' + cy + '" r="' + rc + '" fill="#022c22" stroke="#E8C560" stroke-width="3" style="cursor:pointer;transform-origin:' + cx + 'px ' + cy + 'px;transition-delay:.6s"/>' + multi(cx, cy - 4, ['Moral', 'Governance'], 'v', 'middle', 16).replace('<text', '<text style="pointer-events:none;font-family:Cinzel,serif"');
-    el.innerHTML = svg(S, S, 'BEIE rings: Financiers, Connectors, Enablers, Transformers and Foundations around Moral Governance.', body);
-    el.style.maxWidth = '460px'; el.style.margin = '0 auto';
+  // BEIE engine: Moral Governance core with the five clusters around it (BEIE_Clusters layout)
+  var beieSel = 'OS';
+  var BEIE_ICON = {
+    F: 'M12 22V12M12 12C12 7 8.5 4 4 4c0 5 3.5 8 8 8zM12 14c0-4.5 3-7.5 8-7.5 0 4.5-3 7.5-8 7.5z',
+    T: 'M2 21h20M3 21V11l5 3v-3l5 3v-3l5 3V5h3v16M7 17h1M11 17h1M15 17h1',
+    E: 'M3 9h18M3 9l9-5 9 5M5 9v10M9.5 9v10M14.5 9v10M19 9v10M2.5 21h19',
+    C: 'M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18zM3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18',
+    Fi: 'M14 3a8.5 8.5 0 1 0 6.8 13.6A7 7 0 1 1 14 3zM18.5 5.5l.6 1.4 1.5.1-1.1 1 .3 1.5-1.3-.8-1.3.8.3-1.5-1.1-1 1.5-.1z'
   };
+  R.beie = function (el) {
+    var S = 480, cx = 240, cy = 240, R0 = 168, rn = 54, rc = 64, body = '', ord = ['F', 'T', 'E', 'C', 'Fi'], ang = [-126, -54, 18, 90, 162];
+    var P = function (a, r) { var q = a * Math.PI / 180; return [cx + r * Math.cos(q), cy + r * Math.sin(q)]; };
+    var f = function (n) { return n.toFixed(1); };
+    body += '<defs><marker id="beieArr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L9 5L0 9z" fill="#E8C560"/></marker>' +
+      '<radialGradient id="beieCore" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#064e3b"/><stop offset="1" stop-color="#011a12"/></radialGradient>' +
+      '<path id="beieOrb" d="M' + f(cx) + ' ' + f(cy + 74) + 'a74 74 0 1 1 0.01 0z" fill="none"/></defs>';
+    // faint orbit and spokes
+    body += '<circle cx="' + cx + '" cy="' + cy + '" r="' + R0 + '" fill="none" stroke="rgba(201,168,76,.12)" stroke-width="1"/>';
+    ord.forEach(function (k, i) { var a = P(ang[i], rc + 18), b = P(ang[i], R0 - rn - 6); body += '<line class="beie-spoke" data-k="' + k + '" x1="' + f(a[0]) + '" y1="' + f(a[1]) + '" x2="' + f(b[0]) + '" y2="' + f(b[1]) + '" stroke="#E8C560" stroke-opacity=".35" stroke-width="1.5"/>'; });
+    // cycle arrows between neighbouring clusters (clockwise)
+    var dl = 2 * Math.asin((rn + 10) / (2 * R0)) * 180 / Math.PI;
+    ord.forEach(function (k, i) {
+      var a0 = ang[i] + dl, a1 = ang[i] + 72 - dl, p0 = P(a0, R0), p1 = P(a1, R0), d = 'M' + f(p0[0]) + ' ' + f(p0[1]) + 'A' + R0 + ' ' + R0 + ' 0 0 1 ' + f(p1[0]) + ' ' + f(p1[1]);
+      body += '<path d="' + d + '" fill="none" stroke="rgba(232,197,96,.45)" stroke-width="2" marker-end="url(#beieArr)"/><path class="beie-flow" d="' + d + '" fill="none" stroke="#fdf6e3" stroke-opacity=".7" stroke-width="2"/>';
+    });
+    // core: gear + Moral Governance
+    var g = '', n = 14; for (var j = 0; j < n * 2; j++) { var a = j * Math.PI / n, r1 = (j % 2) ? rc - 7 : rc, a2 = (j + 1) * Math.PI / n; g += (j ? 'L' : 'M') + f(cx + r1 * Math.cos(a)) + ' ' + f(cy + r1 * Math.sin(a)) + 'L' + f(cx + r1 * Math.cos(a2)) + ' ' + f(cy + r1 * Math.sin(a2)); } g += 'Z';
+    var osTxt = ['RESILIENCE', 'PEACE', 'INCLUSIVITY'].map(function (w, i) { return '<text class="beie-orbtxt" text-anchor="middle"><textPath href="#beieOrb" startOffset="' + (30 + i * 20) + '%">' + w + '</textPath></text>'; }).join('');
+    body += '<g class="grow" style="transform-origin:' + cx + 'px ' + cy + 'px;transition-delay:.55s">' + osTxt +
+      '<g class="beie-r beie-node" data-k="OS" tabindex="0" role="button" aria-label="Moral Governance: the operating system" style="color:#E8C560"><g class="bn-body">' +
+      '<circle class="bn-halo" cx="' + cx + '" cy="' + cy + '" r="' + (rc + 6) + '" fill="none" stroke="#E8C560" stroke-opacity=".4" stroke-width="1.5"/>' +
+      '<path class="beie-gear bn-ring" d="' + g + '" fill="#8B6C28" fill-opacity=".55" stroke="#E8C560" stroke-width="2"/>' +
+      '<circle cx="' + cx + '" cy="' + cy + '" r="' + (rc - 13) + '" fill="url(#beieCore)" stroke="#E8C560" stroke-width="1.5"/>' +
+      '<text x="' + cx + '" y="' + (cy - 3) + '" text-anchor="middle" style="font-family:Cinzel,serif;font-size:12.5px;font-weight:700;fill:#E8C560;pointer-events:none">Moral</text>' +
+      '<text x="' + cx + '" y="' + (cy + 13) + '" text-anchor="middle" style="font-family:Cinzel,serif;font-size:11.5px;font-weight:700;fill:#E8C560;pointer-events:none">Governance</text></g></g></g>';
+    // the five clusters
+    ord.forEach(function (k, i) {
+      var p = P(ang[i], R0), x = p[0], y = p[1], c = CL[k].c, sp = D.beieSpot[k];
+      body += '<g class="grow" style="transform-origin:' + f(x) + 'px ' + f(y) + 'px;transition-delay:' + (i * .1).toFixed(1) + 's">' +
+        '<g class="beie-r beie-node" data-k="' + k + '" tabindex="0" role="button" aria-label="' + esc(CL[k].n + ': ' + sp.role) + '" style="color:' + c + '"><g class="bn-body">' +
+        '<circle class="bn-halo" cx="' + f(x) + '" cy="' + f(y) + '" r="' + (rn + 7) + '" fill="none" stroke="' + c + '" stroke-opacity=".55" stroke-width="1.5" stroke-dasharray="3 4"/>' +
+        '<circle cx="' + f(x) + '" cy="' + f(y) + '" r="' + rn + '" fill="#011a12"/>' +
+        '<circle class="bn-tint bn-ring" cx="' + f(x) + '" cy="' + f(y) + '" r="' + rn + '" fill="' + c + '" fill-opacity=".18" stroke="' + c + '" stroke-width="2.5"/>' +
+        '<g transform="translate(' + f(x - 14) + ' ' + f(y - 41) + ') scale(1.17)" fill="none" stroke="#E8C560" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="pointer-events:none"><path d="' + BEIE_ICON[k] + '"/></g>' +
+        '<text x="' + f(x) + '" y="' + f(y + 9) + '" text-anchor="middle" style="font-size:12.5px;font-weight:700;fill:#ecfdf5;pointer-events:none">' + esc(CL[k].n) + '</text>' +
+        '<text x="' + f(x) + '" y="' + f(y + 24) + '" text-anchor="middle" style="font-size:9.5px;fill:#E8C560;pointer-events:none">' + esc(sp.role) + '</text></g></g></g>';
+    });
+    el.innerHTML = '<svg class="beie-eng" viewBox="0 0 ' + S + ' ' + S + '" role="group" aria-label="BEIE engine: Moral Governance at the centre, surrounded by Foundations, Transformers, Enablers, Connectors and Financiers. Select a part to read about it.">' + body + '</svg>';
+    beieMark(beieSel);
+  };
+  function beieMark(k) {
+    var eng = document.querySelector('.beie-eng');
+    if (eng) { eng.classList.add('has-sel'); eng.classList.toggle('os-sel', k === 'OS'); }
+    Array.prototype.forEach.call(document.querySelectorAll('.beie-node'), function (n) { var on = n.getAttribute('data-k') === k; n.classList.toggle('sel', on); n.setAttribute('aria-pressed', String(on)); });
+    Array.prototype.forEach.call(document.querySelectorAll('.beie-spoke'), function (s) { s.classList.toggle('on', k === 'OS' || s.getAttribute('data-k') === k); });
+    Array.prototype.forEach.call(document.querySelectorAll('#beiePick button'), function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-k') === k)); });
+  }
+  function beieSpotHTML(k) {
+    var s = D.beieSpot[k], b = D.beie[k], c = D.clusters.filter(function (x) { return x.k === k; })[0], h = '';
+    var pt = function (p, hot) { return '<div class="bs-pt' + (hot ? ' hot' : '') + '"><h5>' + esc(p[0]) + '</h5><p>' + esc(p[1]) + '</p></div>'; };
+    h += '<div class="bs-kick">' + esc(s.kick) + '<span>' + esc(s.role) + '</span></div>';
+    h += '<h4 class="bs-title">' + esc(s.title) + '</h4>';
+    h += '<p class="bs-lead">' + s.lead + '</p>';
+    if (s.loop) h += '<div class="bs-loop" aria-label="Reinforcing loop">' + '<span>' + esc(s.loop[0]) + '</span><em>⇄</em><span class="mid">' + esc(s.loop[1]) + '</span><em>⇄</em><span>' + esc(s.loop[2]) + '</span><em aria-hidden="true">↻</em></div>';
+    if (s.stats) h += '<div class="bs-stats">' + s.stats.map(function (x) { return '<div class="bs-stat"><b>' + esc(x[0]) + '</b><span>' + esc(x[1]) + '</span></div>'; }).join('') + '</div>';
+    if (s.kind === 'chain') h += '<div class="bs-chain">' + s.pts.map(function (p, i) { return (i ? '<span class="bs-arrow" aria-hidden="true">→</span>' : '') + pt(p, i === s.hot); }).join('') + '</div>';
+    else h += '<div class="bs-grid">' + s.pts.map(function (p) { return pt(p); }).join('') + '</div>';
+    if (s.callout) h += '<div class="bs-callout"><h5>' + esc(s.callout[0]) + '</h5><p>' + esc(s.callout[1]) + '</p></div>';
+    if (s.chips) h += '<div class="bs-chips"><b>Key capital mechanisms</b>' + s.chips.map(function (x) { return '<span>' + esc(x) + '</span>'; }).join('') + '</div>';
+    h += '<div class="bs-foot"><b>Trap: ' + esc(c.arch) + '</b>, rated accurate by ' + c.pct + '% of stakeholders. Readiness ' + c.ready.toFixed(2) + ' against urgency ' + c.urg.toFixed(2) + '.<br><a href="report/Chapter2.html' + b.a + '">Read the ' + esc(k === 'OS' ? 'operating systems' : CL[k].n) + ' diagnostic →</a></div>';
+    return h;
+  }
   function beieUI() {
     var p = $('beiePanel'); if (!p) return;
+    var pick = $('beiePick');
+    if (pick) pick.innerHTML = ['OS', 'F', 'T', 'E', 'C', 'Fi'].map(function (k) { return '<button type="button" data-k="' + k + '" aria-pressed="false"><i style="background:' + (k === 'OS' ? '#E8C560' : CL[k].c) + '"></i>' + (k === 'OS' ? 'Moral Governance' : esc(CL[k].n)) + '</button>'; }).join('');
     function show(k) {
-      var b = D.beie[k], c = D.clusters.filter(function (x) { return x.k === k; })[0];
-      p.innerHTML = '<span class="tag" style="color:' + CL[k].c + ';border-color:' + CL[k].c + '">' + esc(CL[k].n) + '</span><h4>' + esc(b.t) + '</h4><p>' + esc(b.d) + '</p>' +
-        '<p style="margin-top:.4rem"><b style="color:var(--gold-light)">Trap: ' + esc(c.arch) + '</b>, rated accurate by ' + c.pct + '% of stakeholders. Readiness ' + c.ready.toFixed(2) + ' against urgency ' + c.urg.toFixed(2) + '.</p><a class="more" href="report/Chapter2.html' + b.a + '">Read the ' + esc(CL[k].n) + ' diagnostic →</a>';
-      Array.prototype.forEach.call(document.querySelectorAll('.beie-r'), function (r) { r.setAttribute('stroke-width', r.getAttribute('data-k') === k ? 5 : 2); });
+      beieSel = k;
+      p.style.setProperty('--acc', k === 'OS' ? '#E8C560' : CL[k].c);
+      p.classList.remove('bs-anim'); p.innerHTML = beieSpotHTML(k); void p.offsetWidth; p.classList.add('bs-anim');
+      beieMark(k);
       Array.prototype.forEach.call(document.querySelectorAll('#t25 tr[data-k]'), function (r) { r.classList.toggle('on', r.getAttribute('data-k') === k); r.setAttribute('aria-pressed', String(r.getAttribute('data-k') === k)); });
     }
     var tb = $('t25');
@@ -1614,6 +1776,7 @@ body.present .ex-mapwrap .terr-map svg{max-height:50vh}
       tb.addEventListener('keydown', function (e) { var r = e.target.closest('tr[data-k]'); if (r && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); show(r.getAttribute('data-k')); } });
     }
     document.addEventListener('click', function (e) { var r = e.target.closest && e.target.closest('.beie-r'); if (r) show(r.getAttribute('data-k')); });
+    if (pick) pick.addEventListener('click', function (e) { var b = e.target.closest('button[data-k]'); if (b) show(b.getAttribute('data-k')); });
     document.addEventListener('keydown', function (e) { if ((e.key === 'Enter' || e.key === ' ') && e.target.classList && e.target.classList.contains('beie-r')) { e.preventDefault(); show(e.target.getAttribute('data-k')); } });
     show('OS');
   }
