@@ -135,11 +135,16 @@ Slides live in `public/assets/slides/` (1834 × 1024 px). Use the relative path 
 | 26 Path to ₱550 billion | Chapter 4 |
 | 24 Causal chain · 25 Causal linkages | Chapter 5 |
 | 27 Trillion-peso ecosystem · 29–31 Phases 1–3 · 32 Territorial orchestration · 33 Value chains · 34 BIF-Net roles · 35 BIF-Net priorities | Chapter 6 |
-| 36 Recommendations · 39 Invest in the future | Chapter 7 |
+| 36 Recommendations · 37 Five requests · 39 Invest in the future | Chapter 7 |
+| 7 Six priority sectors · 9 SIPP framework | Chapter 1 (B.2, E.1) |
+| 28 Ten-year arc | Chapter 6 (C) |
+| 38 Choose Bangsamoro | Executive Summary (closing) |
 
-**Not used**, because the slide carries a figure the Data Register supersedes or that is event-specific: 1 (duplicates the report cover), 7 (agriculture "40% of GRDP" and "100% electrification by 2030"), 9 ("Draft 2025–2028 plan targeting approval in October 2025"; the 2026 SIPP is approved by MO 47), 28 (Phase 2 2029–2032 and Phase 3 2033–2035, superseded), 37 (requests to the 14 December 2026 consultation), 38 (promotional plate). If any figure on a used slide disagrees with the register, say so in the figure note and give the register value.
+**Slides 2–39 are all used.** Slide 1 duplicates the report cover. Slides whose figures the Data Register superseded (7, 9, 10, 11, 14, 20, 21, 23, 24, 25, 28, 30, 39) and the growth-strategy, capital-sequencing, trajectories and iceberg graphics were corrected in the image itself; the scripts are in the session notes and the corrected files carry a `_2026` suffix where the name changed. Report versions without speaker notes live in `public/assets/slides/report/`. Slide 1 is not used. Figure notes describe the figure; they do not list the image's errors.
 
 ## 6. Page structure (do not break)
+
+- Every chapter page carries the running head `<div class="kicker"><span>BIRD 2026–2035</span><span>Chapter N · Short title</span></div>` (`Chapter N · References` on reference pages). No sheet may run past one A4 page: long tables continue on the next page with the caption repeated and "(continued)".
 
 - Content lives inside `<main id="reader">` as `<section class="sheet" data-group="…" data-title="…" id="…">` pages, each ending with `<div class="folio"><span>BIRD 2026–2035 · Chapter N</span><span>Page X</span></div>`. Page numbers run 1, 2, 3 … in document order.
 - Keep every existing `id`; other pages, the index and the compiler link to them. New ids are lower-case and hyphenated.

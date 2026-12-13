@@ -185,7 +185,7 @@ def footer(pre: str, page: str, notes: list[str]) -> str:
             f'<div class="bc-fbrand">{brand(pre)}<p>Bangsamoro Investment Roadmap Development 2026–2035. '
             'Prepared for the Bureau of Investments, Ministry of Trade, Investments and Tourism, BARMM.</p>'
             f'<a class="bc-cta" href="{PLATFORM}">Open the Platform</a></div>{"".join(cols)}</div>'
-            '<div class="bc-fbottom"><p>© 2026 Bangsamoro Autonomous Region in Muslim Mindanao · MTIT. '
+            '<div class="bc-fbottom"><p>© 2026 Bureau of Investments, Ministry of Trade, Investments and Tourism (BOI-MTIT), BARMM. Content licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="license noopener noreferrer">CC BY-NC-SA 4.0</a>. '
             'Developed by <a href="https://asilvainnovations.com" target="_blank" rel="noopener noreferrer">ASilva Innovations</a>.</p>'
             f'<div class="bc-flegal">{legal}</div></div></div></footer>'
             "<!-- /bird-chrome:footer -->")
