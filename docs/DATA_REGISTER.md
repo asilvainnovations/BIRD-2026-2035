@@ -29,6 +29,7 @@ When a value has two legitimate readings (different period or territory), quote 
 | Functional literacy | **64.7% (2024)** (national 70.8%) | PSA 2024 FLEMMS; PSA-RSSO reports | **Correction:** "59.3%, lowest in the country" is **Region IX**, not BARMM. Tawi-Tawi's functional literacy is 33.2%. |
 | Population | **About 4.54 million (2024, excluding Sulu)**; 3.43% a year growth (2020–2024) | MTIT (2026a) | 5.69M includes Sulu: do not use. |
 | Household electrification | **About 39–40% of potential connections in EC areas** (NEA 2023). Target **90% by 2035, 100% by 2040** | Report Ch 2–3; NEA | 67.52% (DOE–MENRE end-2025) and "~75%" use other denominators. Table 7-6 action A6: adopt one metric. Never state "~75% → 100% by 2035". |
+| Broadband connectivity | Baseline **below 30% (draft estimate; verify)**. Milestones **58% (2028 gate), 70% (2030 checkpoint)**; target **85% by 2035** | Report Ch 4 Table 4-2; DICT / MICT | Status stays *Watch* until a measured baseline replaces the estimate. Supersedes "60% by 2030". Survey item q5_3_broadband is a stakeholder rating, not a KPI reading. |
 
 ## 2. Investment
 
@@ -99,4 +100,10 @@ Generated with `tools/scan` patterns during the November 2026 consistency pass. 
 | electrification "~75% → 100% (2035)" | ~39–40% of potential EC connections → 90% by 2035 (100% by 2040) |
 | "₱5.1B in Q1 2026" | ₱5.1B, January–April 2026 |
 | "23.5% in 2023" without basis | 23.5% (full-year 2023, families) |
+| poverty "23.5%" as the *latest* reading (KPI cards, AI prompt) | 12.8% (full-year 2025); 23.5% is the 2023 point in the series |
+| broadband "60% by 2030" / "60% broadband penetration" | 58% (2028) · 70% (2030) · 85% (2035) |
+| electrification "from ~75% (2024)" | ~39–40% of potential EC connections (NEA 2023) |
+| BDTA (digital governance lead) | BPDA, Bangsamoro Planning and Development Authority |
+| BIDP, PFEZ (abbreviations) | Retired; write "Polloc Freeport" in full |
+| "Atty. Faizal Padate" | Atty. Faizal A. Padate (official MTIT welcome card) |
 | GRDP "₱299.5B" as the current baseline without basis | ₱266.59B (2025, five-province) · ₱299.5B (2024, before Sulu's exclusion) |

@@ -151,7 +151,7 @@ export const EXPLORER_ARCHETYPES: ExplorerArchetype[] = [
     nodes: [
       { id: 'inv', x: 380, y: 66, label: 'Strategic\nInvestment', role: 'driver', desc: 'Capital committed to BARMM projects across the five BEIE clusters.', evidence: 'Investment approvals reached ₱5.1B in January–April 2026 (Chapter 2, Iceberg Level 1).' },
       { id: 'jobs', x: 630, y: 175, label: 'Jobs &\nEmployment', role: 'neutral', desc: 'New direct and indirect employment created by operating investments.' },
-      { id: 'inc', x: 560, y: 380, label: 'Household\nIncome', role: 'outcome', desc: 'Earnings that lift purchasing power.', evidence: 'Poverty incidence 23.5% of families (full-year 2023) limits domestic market depth (SWOT baseline).' },
+      { id: 'inc', x: 560, y: 380, label: 'Household\nIncome', role: 'outcome', desc: 'Earnings that lift purchasing power.', evidence: 'Poverty incidence of 12.8% of families (2025; 23.5% in 2023) limits domestic market depth (SWOT baseline).' },
       { id: 'mkt', x: 200, y: 380, label: 'Local Market\nSpending', role: 'neutral', desc: 'Household consumption absorbed by local enterprises, including the halal consumer base.' },
       { id: 'clim', x: 130, y: 175, label: 'Business\nClimate', role: 'outcome', desc: 'Market depth, demand certainty and ease of doing business that investors weigh.' },
     ],
