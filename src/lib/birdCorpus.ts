@@ -193,7 +193,7 @@ export async function answerFromCorpus(query: string): Promise<CorpusAnswer | nu
     const showNote = (n?: string) => !!n && !/\b(never|must|do not|always|use the|label|supersed\w*)\b/i.test(n);
     const lines = chosen.map((f) => `**${f.title}:** ${f.text}` + (chosen.length === 1 && showNote(f.note) ? `\n\n${f.note}` : ''));
     const sources = [...new Set(chosen.map((f) => f.source).filter(Boolean))].join('; ');
-    lines.push(`Source: ${sources || 'BIRD report'} · [Report Table 7.6](/report/Chapter7.html#ch7-r)`);
+    lines.push(`Source: ${sources || 'BIRD report'} · [Report Table 7-6](/report/Chapter7.html#ch7-r)`);
     return { text: lines.join(chosen.length > 1 ? '\n' : '\n\n'), score: top, kind: 'fact' };
   }
 

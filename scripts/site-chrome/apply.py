@@ -32,7 +32,7 @@ GA_ID = "G-2CNG7D15Q7"                                  # site analytics (see pr
 
 # ── Information architecture (single source of truth) ────────────────────────
 PRIMARY = [  # desktop inline links (≥1100px)
-    ("Report", "report/executive-summary.html"),
+    ("Report", "report/integrated.html"),
     ("Roadmap", "roadmap.html"),
     ("Dashboard", "dashboard.html"),
     ("KPIs", "kpi.html"),
@@ -46,7 +46,7 @@ NAV = [
         ("Platform user manual", "user-manual.html", None),
     ]),
     ("The Report", [
-        ("Executive Summary", "report/executive-summary.html", None),
+        ("Executive Summary", "report/integrated.html#executive-summary", None),
         ("Read the report", "report/Chapter1.html", "Chapters 1–7"),
         ("Integrated report", "report/integrated-report.html", "Single-volume edition"),
         ("Strategic dashboard", "report/strategic-dashboard.html", None),
@@ -87,7 +87,6 @@ MODES = {
     "slides.html": "head",
     "bird_2035_strategy_app.html": "app",
     "tawi-tawi-validation-workshop.html": "embedded",
-    "report/executive-summary.html": "embedded",
     "user-manual.html": "embedded",
 }
 # Where the embedded brand goes when the page has no `class="brand"` element.

@@ -5,7 +5,7 @@
 //
 // Codes and figures follow BIRD 2026–2035 Chapter 5 exactly: 27 objectives,
 // F1–F6 · S1–S7 · P1–P7 · L1–L7 (tables B.1–E.1), and the six headline KPIs of
-// Table G.1. Indicators that Chapter 5 does not carry, but Chapter 4 does, live
+// Table 5-6. Indicators that Chapter 5 does not carry, but Chapter 4 does, live
 // in SUPPORTING_INDICATORS below, not in the scorecard.
 //
 // Progress = latest reading as a share of the 2035 target. Where a baseline is
@@ -42,7 +42,7 @@ export interface KPI {
   perspective: BSCPerspective;
   bscCode: string; // e.g. F1, S2, IP3, LG4
   benchmark?: string; // OIC/ESG/PDP alignment
-  /** Chapter 5 objectives a headline KPI links to (Table G.1 "BSC Link"). */
+  /** Chapter 5 objectives a headline KPI links to (Table 5-6 "BSC Link"). */
   bscLinks?: string[];
 }
 
@@ -556,11 +556,11 @@ const byCode = (code: string): KPI => {
   return k;
 };
 
-// ─── Panel A · Six headline KPIs (Chapter 5, Table G.1) ───────────────────────
+// ─── Panel A · Six headline KPIs (Chapter 5, Table 5-6) ───────────────────────
 // "Pareto-style" names a compact management shortlist only. Chapter 5 is explicit
 // that it is NOT a claim that these six account for 80% of impact.
 // Rows 1–4 are scorecard objectives; rows 5–6 are headline-only measures that
-// link to S7 and F2 (Table G.1 "BSC Link") and so carry `bscLinks`.
+// link to S7 and F2 (Table 5-6 "BSC Link") and so carry `bscLinks`.
 export const PARETO_KPIS: KPI[] = [
   byCode('F1'),
   byCode('F2'),
@@ -570,12 +570,12 @@ export const PARETO_KPIS: KPI[] = [
     id: 101,
     label: 'Household Electrification (EC areas)',
     current: '~39–40%',
-    currentSub: '(NEA; one metric to be adopted, Table 7.6)',
+    currentSub: '(NEA; one metric to be adopted, Table 7-6)',
     target2030: 'Proposed; confirm after baseline',
     target: '90% by 2035 (100% by 2040)',
     progress: 44,
     status: 'watch',
-    delta: '~ One agreed metric needed (Table 7.6)',
+    delta: '~ One agreed metric needed (Table 7-6)',
     source: 'MENRE / DOE / NEA · ⭐ LP2',
     ringColor: 'green',
     leveragePoint: 'LP2',
@@ -824,7 +824,7 @@ export const BSC_LEVERAGE_POINTS: BSCLeveragePoint[] = [
     status: 'Watch',
     statusSub: 'ZBIP key milestone',
     color: 'green',
-    bscCode: 'G1-5', // headline KPI (Table G.1), links S7 / F2
+    bscCode: 'G1-5', // headline KPI (Table 5-6), links S7 / F2
     strategicInitiative: 'ZBIP construction; mini-grid solutions; solar energy programs',
   },
 

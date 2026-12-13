@@ -2,10 +2,10 @@
  * Roadmap arithmetic — one source for every component that quotes it.
  *
  * Inputs come from docs/DATA_REGISTER.md and the report (Chapter 2 Table 2-3,
- * Chapter 3, Chapter 7 Table 7.6). Everything else is derived here, so a change
+ * Chapter 3, Chapter 7 Table 7-6). Everything else is derived here, so a change
  * to an input flows to the Activity Timeline and the Balanced Scorecard alike.
  *
- * Basis: Table 7.6 adopts the PSA five-province series (Sulu excluded). The
+ * Basis: Table 7-6 adopts the PSA five-province series (Sulu excluded). The
  * ₱299.5B figure for 2024 describes the region before Sulu's exclusion and is
  * kept only as a labelled historical reference.
  */
@@ -21,7 +21,7 @@ export const REGISTER = {
   targetYear: 2035,
   runRate: 5.0,              // %, 2025 GRDP growth (PSA)
   publicEnvelope: 140,       // ₱B, midpoint of ₱120–160B indicative public catalytic envelope
-  reportICOR: '3.5–4.0',     // planning assumption used in the report (Ch. 7, Table 7.6)
+  reportICOR: '3.5–4.0',     // planning assumption used in the report (Ch. 7, Table 7-6)
   icorForTest: 3.5,          // lower bound, used for the capital-need test
   approvalsBase: 5.0,        // ₱B, 2025 investment approvals (Bureau of Investments register, Ch. 5 G.1)
   approvalsYTD2026: 5.1,     // ₱B, January–April 2026
@@ -44,7 +44,7 @@ export const ROADMAP_MATH = {
   ...REGISTER,
   basisLabel: `₱${REGISTER.grdpBase}B (${REGISTER.grdpBaseYear}, five provinces)`,
   years,
-  requiredCAGR: round(required * 100, 2),                       // ≈7.5% a year (Table 7.6)
+  requiredCAGR: round(required * 100, 2),                       // ≈7.5% a year (Table 7-6)
   growthGap: round(required * 100 - REGISTER.runRate, 2),
   trendLanding: round(trend),
   shortfallAtTrend: round(REGISTER.grdpTarget - trend),

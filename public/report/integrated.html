@@ -232,14 +232,39 @@ td.k{font-weight:700;color:var(--green-900);white-space:nowrap;width:22%}
   h2,h3{break-after:avoid;page-break-after:avoid}
   a{color:inherit;text-decoration:none}
 }
+/* Option cards, diagnostic grid and references (shared look with chapters) */
+.option-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:3mm;margin:3mm 0 4mm}
+.option-card{background:var(--mist);border-left:3px solid var(--gold);padding:3mm 3.5mm;font-size:9pt}
+.option-card strong{display:block;margin-bottom:1mm}
+.option-card span{display:block}
+.beie-diagnostic{margin:3mm 0 4mm}
+.beie-diagnostic .eyebrow{font-family:'Roboto Condensed',sans-serif;font-size:8.5pt;letter-spacing:.06em;text-transform:uppercase;color:var(--gold-dark)}
+.beie-diagnostic-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:3mm}
+.swot-card{border:1px solid var(--mist-line);border-top:3px solid var(--green-700);padding:2.5mm 3mm;font-size:8.8pt}
+.swot-card h4{font-family:'Poppins',sans-serif;font-size:9.5pt;color:var(--green-900);margin:0 0 1mm}
+.swot-card p{margin:0 0 1.2mm}
+.licence h3{font-size:10pt;margin:3.5mm 0 1mm}
+.licence p{font-size:9pt;margin-bottom:2mm}
+.licence-badge{display:inline-block;font-family:'Roboto Condensed',sans-serif;font-weight:700;letter-spacing:.06em;border:1.5px solid var(--green-900);color:var(--green-900);padding:1mm 3mm;border-radius:3px}
+@media screen and (max-width:860px){.option-grid,.beie-diagnostic-grid{grid-template-columns:1fr}}
+</style>
+<style id="apa-style">
+caption .apa-num,figcaption .apa-num{display:block;font-weight:700;font-style:normal}
+caption .apa-title,figcaption .apa-title{display:block;font-style:italic;font-weight:400;margin-top:.15em}
+table.apa caption,figure.apa-figure figcaption{caption-side:top;text-align:left;margin:0 0 .4em}
+figure.apa-figure{margin:5mm 0;text-align:left}
+figure.apa-figure img{max-width:100%;height:auto;display:block;margin:0;border:1px solid #d7e3dd;border-radius:4px}
+.apa-note{font-size:.86em;line-height:1.45;margin:.35em 0 1em;text-align:left}
+.references-list p{padding-left:1.27cm;text-indent:-1.27cm}
 </style>
 
 
+<style id="lt-style">.lt-list{list-style:none;margin:2mm 0 0;padding:0;font-size:8.6pt;line-height:1.35}.lt-list li{margin:0 0 1.2mm;break-inside:avoid}.lt-list a{color:inherit;text-decoration:none;display:flex;gap:2.5mm}.lt-list a:hover .lt-title{text-decoration:underline}.lt-num{font-weight:700;flex:0 0 22mm}.lt-title{font-style:italic}</style>
 <!-- bird-chrome:head --><link rel="canonical" href="https://bird-boi.mtit-barmm.com/report/integrated.html"><script async src="https://www.googletagmanager.com/gtag/js?id=G-2CNG7D15Q7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2CNG7D15Q7');</script><link rel="manifest" href="../manifest.json"><link rel="apple-touch-icon" href="../assets/MTIT-logo-192.png"><link rel="icon" type="image/png" href="../assets/MTIT-logo-192.png"><link rel="stylesheet" href="../assets/site-chrome.css"><script defer src="../assets/site-chrome.js"></script><!-- /bird-chrome:head --></head>
 <body class="bc-on">
 <!-- ===== Reader chrome ===== -->
 <header class="topbar no-print" role="banner">
-<!-- bird-chrome:embed --><span class="bc-scope bc-embedded"><a class="bc-brand" href="https://bird-boi.mtit-barmm.com/" aria-label="BIRD 2026–2035 Investment Roadmap — home"><img class="bc-seal" src="../assets/MTIT-logo-circle.webp" width="32" height="32" alt="" decoding="async" onerror="this.onerror=null;this.src='../assets/MTIT-logo-circle.png'"><span class="bc-word"><strong>BIRD <span>2026–2035</span></strong><small>MTIT · BARMM</small></span></a><details class="bc-menu"><summary aria-label="Open site menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Site</span></summary><nav class="bc-panel" aria-label="Site menu"><div class="bc-group"><h2>Platform</h2><ul><li><a href="https://bird-boi.mtit-barmm.com/platform"><span>BIRD Strategic Planning Platform<small>SWOT → Systems → Strategy → BSC → PAPs → MEL</small></span></a></li><li><a href="../survey-dashboard.html"><span>Validation survey results<small>Closed · n = 76</small></span></a></li><li><a href="../user-manual.html"><span>Platform user manual</span></a></li></ul></div><div class="bc-group"><h2>The Report</h2><ul><li><a href="../report/executive-summary.html"><span>Executive Summary</span></a></li><li><a href="../report/Chapter1.html"><span>Read the report<small>Chapters 1–7</small></span></a></li><li><a href="../report/integrated-report.html"><span>Integrated report<small>Single-volume edition</small></span></a></li><li><a href="../report/strategic-dashboard.html"><span>Strategic dashboard</span></a></li><li><a href="../report/Indexes.html"><span>Subject index</span></a></li></ul></div><div class="bc-group"><h2>Strategy</h2><ul><li><a href="../roadmap.html"><span>Investment roadmap</span></a></li><li><a href="../bangsamoro-investment-roadmap.html"><span>Interactive strategy map<small>Explore the roadmap visually</small></span></a></li><li><a href="../options.html"><span>Strategy formulation</span></a></li><li><a href="../action-plan.html"><span>One-year action plan 2026</span></a></li><li><a href="https://bird-boi.mtit-barmm.com/mel-dashboard" target="_blank" rel="noopener noreferrer" class="bc-ext"><span>Strategy map</span></a></li><li><a href="../dashboard.html"><span>MEL dashboard</span></a></li><li><a href="../kpi.html"><span>KPIs and metrics</span></a></li><li><a href="../ieb.html"><span>BEIE ecosystem framework</span></a></li><li><a href="../actors-value-network.html"><span>Actors and value network</span></a></li><li><a href="../bird-territorial-orchestration.html"><span>Territorial orchestration map<small>3D map · targets race</small></span></a></li></ul></div><div class="bc-group"><h2>Provinces</h2><ul><li><a href="../basilan-outlook.html"><span>Basilan</span></a></li><li><a href="../lanao-delsur-outlook.html"><span>Lanao del Sur</span></a></li><li><a href="../lds-poa.html"><span>Lanao del Sur · programme of activities</span></a></li><li><a href="../maguindanao-delnorte-outlook.html"><span>Maguindanao del Norte</span></a></li><li><a href="../maguindanao-delsur-outlook.html"><span>Maguindanao del Sur</span></a></li><li><a href="../sga-outlook.html"><span>Special Geographic Area</span></a></li><li><a href="../tawi-tawi-outlook.html"><span>Tawi-Tawi</span></a></li><li><a href="../tawi-tawi-validation-workshop.html"><span>Tawi-Tawi validation workshop</span></a></li></ul></div><div class="bc-group"><h2>Learn more</h2><ul><li><a href="../resources.html"><span>Resource library</span></a></li><li><a href="../slides.html"><span>Presentation slides</span></a></li><li><a href="../student-guide.html"><span>BEIE student&#x27;s guide</span></a></li><li><a href="../contact.html"><span>Contact us</span></a></li></ul></div></nav></details></span><!-- /bird-chrome:embed -->
+<!-- bird-chrome:embed --><span class="bc-scope bc-embedded"><a class="bc-brand" href="https://bird-boi.mtit-barmm.com/" aria-label="BIRD 2026–2035 Investment Roadmap — home"><img class="bc-seal" src="../assets/MTIT-logo-circle.webp" width="32" height="32" alt="" decoding="async" onerror="this.onerror=null;this.src='../assets/MTIT-logo-circle.png'"><span class="bc-word"><strong>BIRD <span>2026–2035</span></strong><small>MTIT · BARMM</small></span></a><details class="bc-menu"><summary aria-label="Open site menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Site</span></summary><nav class="bc-panel" aria-label="Site menu"><div class="bc-group"><h2>Platform</h2><ul><li><a href="https://bird-boi.mtit-barmm.com/platform"><span>BIRD Strategic Planning Platform<small>SWOT → Systems → Strategy → BSC → PAPs → MEL</small></span></a></li><li><a href="../survey-dashboard.html"><span>Validation survey results<small>Closed · n = 76</small></span></a></li><li><a href="../user-manual.html"><span>Platform user manual</span></a></li></ul></div><div class="bc-group"><h2>The Report</h2><ul><li><a href="../report/integrated.html#executive-summary"><span>Executive Summary</span></a></li><li><a href="../report/Chapter1.html"><span>Read the report<small>Chapters 1–7</small></span></a></li><li><a href="../report/integrated-report.html"><span>Integrated report<small>Single-volume edition</small></span></a></li><li><a href="../report/strategic-dashboard.html"><span>Strategic dashboard</span></a></li><li><a href="../report/Indexes.html"><span>Subject index</span></a></li></ul></div><div class="bc-group"><h2>Strategy</h2><ul><li><a href="../roadmap.html"><span>Investment roadmap</span></a></li><li><a href="../bangsamoro-investment-roadmap.html"><span>Interactive strategy map<small>Explore the roadmap visually</small></span></a></li><li><a href="../options.html"><span>Strategy formulation</span></a></li><li><a href="../action-plan.html"><span>One-year action plan 2026</span></a></li><li><a href="https://bird-boi.mtit-barmm.com/mel-dashboard" target="_blank" rel="noopener noreferrer" class="bc-ext"><span>Strategy map</span></a></li><li><a href="../dashboard.html"><span>MEL dashboard</span></a></li><li><a href="../kpi.html"><span>KPIs and metrics</span></a></li><li><a href="../ieb.html"><span>BEIE ecosystem framework</span></a></li><li><a href="../actors-value-network.html"><span>Actors and value network</span></a></li><li><a href="../bird-territorial-orchestration.html"><span>Territorial orchestration map<small>3D map · targets race</small></span></a></li></ul></div><div class="bc-group"><h2>Provinces</h2><ul><li><a href="../basilan-outlook.html"><span>Basilan</span></a></li><li><a href="../lanao-delsur-outlook.html"><span>Lanao del Sur</span></a></li><li><a href="../lds-poa.html"><span>Lanao del Sur · programme of activities</span></a></li><li><a href="../maguindanao-delnorte-outlook.html"><span>Maguindanao del Norte</span></a></li><li><a href="../maguindanao-delsur-outlook.html"><span>Maguindanao del Sur</span></a></li><li><a href="../sga-outlook.html"><span>Special Geographic Area</span></a></li><li><a href="../tawi-tawi-outlook.html"><span>Tawi-Tawi</span></a></li><li><a href="../tawi-tawi-validation-workshop.html"><span>Tawi-Tawi validation workshop</span></a></li></ul></div><div class="bc-group"><h2>Learn more</h2><ul><li><a href="../resources.html"><span>Resource library</span></a></li><li><a href="../slides.html"><span>Presentation slides</span></a></li><li><a href="../student-guide.html"><span>BEIE student&#x27;s guide</span></a></li><li><a href="../contact.html"><span>Contact us</span></a></li></ul></div></nav></details></span><!-- /bird-chrome:embed -->
 <span aria-hidden="true" class="where" id="where"></span>
 <button aria-controls="contents-dialog" aria-haspopup="dialog" aria-label="Open contents" class="btn btn-ghost" id="btn-contents" type="button">
 <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"></path></svg><span>Contents</span></button>
@@ -253,191 +278,534 @@ td.k{font-weight:700;color:var(--green-900);white-space:nowrap;width:22%}
 <!-- ================= 1. COVER ================= -->
 <section class="sheet cover" data-group="Front matter" data-title="Cover" id="cover"><img alt="BIRD 2026–2035 Official Report Cover" class="cover-image" src="../assets/BIRD-Report-Cover.webp"/></section>
 <!-- ================= 2. COPYRIGHT ================= -->
-<section class="sheet" data-group="Front matter" data-title="Copyright and publication information" id="copyright">
-<div class="copyright">
-
+<section class="sheet" data-group="Front matter" data-title="Licence and disclaimer" id="copyright">
+<div class="copyright licence">
 <h1 class="pub-title" tabindex="-1">The Emerging Bangsamoro: A Hub for Resilient and Ethical Growth</h1>
 <p class="center"><strong>Bangsamoro Investment Roadmap Development (BIRD) 2026–2035</strong></p>
 <div class="cover-divider"></div>
-<h2 style="font-family:'Poppins',sans-serif;font-size:13pt;color:var(--green-900);margin:4mm 0 2mm;">License and Disclaimer</h2>
-<p class="center"><strong>CC BY-NC-SA 4.0</strong> · Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International</p>
+<p class="center"><span class="licence-badge">CC BY-NC-SA 4.0</span></p>
 <div class="meta-grid">
-<div><strong>Authors</strong><br/>Alvin M. Silva, MDM<br/>Consultant and systems architect</div>
-<div><strong>Published by</strong><br/>Bureau of Investments, Ministry of Trade, Investments and Tourism (MTIT), BARMM</div>
-<div><strong>Edition</strong><br/>Preliminary edition · October 2026</div>
+<div><strong>Author</strong><br/>Alvin M. Silva, MDM<br/>Consultant and systems architect</div>
+<div><strong>Published by</strong><br/>Bureau of Investments, Ministry of Trade, Investments and Tourism (BOI-MTIT), BARMM</div>
+<div><strong>Edition</strong><br/>December 2026</div>
 <div><strong>Analytical platform</strong><br/>Strat Planner Pro and the BIRD analytical architecture</div>
 </div>
-<div class="cover-divider"></div>
-<p><strong>License.</strong> This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. For more information about Creative Commons licenses, please visit <em>Deed — Attribution-NonCommercial-ShareAlike 4.0 International — Creative Commons</em>.</p>
-<p><strong>Copyright.</strong> © 2026 Bureau of Investments – Ministry of Trade, Investments and Tourism (BOI-MTIT), BARMM. Some rights reserved. The BOI-MTIT welcomes requests for permission to reproduce or translate its publications, whether in part or in whole.</p>
-<p><strong>Disclaimer.</strong> The designations used, and the presentation of material in this publication do not imply the expression of any opinion whatsoever on the part of the BOI-MTIT concerning the legal status of any country, territory, city or area, or its authorities, or concerning the delimitation of its frontiers or boundaries.</p>
-<p>The mention of specific companies or manufacturers’ products does not imply that they are endorsed or recommended by the BOI-MTIT over others of a similar nature that are not mentioned. Errors and omissions excepted: proprietary product names are indicated by initial capital letters.</p>
-<p>The BOI-MTIT has taken all reasonable precautions to verify the information presented in this publication. However, the published material is distributed without express or implied warranty. The responsibility for interpreting and using the material lies solely with the reader. In no event shall the BOI-MTIT be liable for damages arising from its use. The viewpoints expressed by the authors do not necessarily reflect the decisions or stated policies of the BOI-MTIT.</p>
-<p>This publication is a strategic planning and investment-coordination document prepared to inform institutional review, investment programming and public discussion. Figures marked as proposed, indicative or provisional are not approved appropriations, confirmed investments or adopted government targets; any official adoption, budget allocation, investment approval or regulatory effect remains subject to the competent authority and applicable law.</p>
-<p><strong>For inquiries or permissions, contact BOI-MTIT:</strong><br/>Telephone: (064) 557 2819 · Mobile: 0917 834 333 · Email: boi@bangsamoro.gov.ph</p>
-<div class="cover-divider"></div>
-<p><strong>Suggested citation</strong><br/>Silva, A. M. (2026). <em>The emerging Bangsamoro: A hub for resilient and ethical growth. Bangsamoro Investment Roadmap Development 2026–2035.</em> Bureau of Investments, Ministry of Trade, Investments and Tourism, BARMM.</p>
+<h3>Licence</h3>
+<p>This work is licensed under a <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license noopener" target="_blank">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a> (CC BY-NC-SA 4.0). For more information about Creative Commons licences, see the licence deed at <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="noopener" target="_blank">https://creativecommons.org/licenses/by-nc-sa/4.0/</a>.</p>
+<h3>Copyright</h3>
+<p>© 2026 Bureau of Investments, Ministry of Trade, Investments and Tourism (BOI-MTIT), BARMM. Some rights reserved. BOI-MTIT welcomes requests for permission to reproduce or translate this publication, in part or in whole.</p>
+<h3>Disclaimer</h3>
+<p>The designations used and the presentation of material in this publication do not imply the expression of any opinion whatsoever on the part of BOI-MTIT concerning the legal status of any country, territory, city or area or of its authorities, or concerning the delimitation of its frontiers or boundaries.</p>
+<p>The mention of specific companies or of certain manufacturers’ products does not imply that BOI-MTIT endorses or recommends them in preference to others of a similar nature that are not mentioned. Errors and omissions excepted, the names of proprietary products are distinguished by initial capital letters.</p>
+<p>BOI-MTIT has taken all reasonable precautions to verify the information in this publication. The published material is nevertheless distributed without warranty of any kind, express or implied. Responsibility for interpreting and using the material lies with the reader. In no event shall BOI-MTIT be liable for damages arising from its use. The views expressed by the author do not necessarily reflect the decisions or stated policies of BOI-MTIT.</p>
+<p>Figures described as proposed, indicative or provisional are not approved appropriations, confirmed investments or adopted government targets. Any official adoption, budget allocation, investment approval or regulatory effect remains subject to the competent authority and applicable law.</p>
+<h3>Enquiries and Permissions</h3>
+<p>Bureau of Investments, Ministry of Trade, Investments and Tourism, BARMM<br/>Telephone: (064) 557 2819 · Email: <a href="mailto:boi@bangsamoro.gov.ph">boi@bangsamoro.gov.ph</a></p>
+<h3>Suggested Citation</h3>
+<p>Silva, A. M. (2026). <em>The emerging Bangsamoro: A hub for resilient and ethical growth</em> (Bangsamoro Investment Roadmap Development 2026–2035). Bureau of Investments, Ministry of Trade, Investments and Tourism, BARMM. https://asilvainnovations.github.io/BIRD-2026-2035/public/report/integrated-report.html</p>
 <p class="fine">ISBN: not assigned. Publication status: strategic planning report for institutional review and validation.</p>
 </div>
 </section>
 <!-- ================= 3. ACKNOWLEDGEMENTS ================= -->
 <section class="sheet" data-group="Front matter" data-title="Acknowledgements" id="acknowledgements">
 <h1 class="prelim-title" tabindex="-1">Acknowledgements</h1>
-<p>The <strong>Bangsamoro Investment Roadmap Development (BIRD) 2026–2035</strong> is the product of a planning process that brings together economic analysis, investment facilitation, systems thinking, stakeholder perspectives, policy and institutional review, and performance-management design.</p>
-<p>The roadmap acknowledges the contributions of the Bangsamoro Government and its ministries, offices and agencies; local government units; development partners; business and investment stakeholders; academic and training institutions; civil society and community organisations; and the practitioners whose information, experience and perspectives strengthen the investment ecosystem.</p>
-<p>Particular recognition is due to the institutions responsible for official statistics, economic planning, investment facilitation, infrastructure, trade, agriculture, environment, finance, human capital, tourism and local development. Their administrative and statistical systems are the foundation on which analytical findings become implementable programmes, activities and projects.</p>
-<p>The roadmap also draws on the participants of the <strong>five structured workshops</strong> held in early 2026 and on the <strong>BIRD Validation Survey</strong>, fielded from <strong>3 to 20 August 2026</strong>. All 76 published survey responses carry final consent under the <strong>Data Privacy Act of 2012</strong>. These responses are used as validation and diagnostic evidence, not as a substitute for official administrative baselines or statutory targets.</p>
-<p><strong>Engr. Addie T. Unsi</strong> is recognised for contributing as a facilitator and technical contributor to the roadmap process, helping structure dialogue and support the integration of stakeholder perspectives. The report’s preparation and systems architecture were led by <strong>Alvin M. Silva, MDM</strong>, consultant and systems architect. These acknowledgements recognise meaningful participation without implying that every individual or institution endorses each finding, target or recommendation.</p>
-<div class="note"><strong>Institutional and evidence note.</strong> The inclusion of an organisation or stakeholder group acknowledges its role in the wider planning and validation environment; it does not imply endorsement of the report by that organisation. Findings, targets and implementation proposals remain subject to verification, formal review and decisions by the competent authorities.</div>
+<p>The <strong>Bangsamoro Investment Roadmap Development (BIRD) 2026–2035</strong> is the product of a planning process that brought together economic analysis, investment facilitation, systems thinking, stakeholder perspectives, policy and institutional review, and the design of a performance-management system. We offer it as a shared planning resource. Its value will depend on the institutions and communities that steward it, test it and put it into practice.</p>
+<p>We thank the leadership of the <strong>Bangsamoro Autonomous Region in Muslim Mindanao (BARMM)</strong> and the <strong>Ministry of Trade, Investments and Tourism (MTIT)</strong> for providing the institutional setting for investment strategy and coordination. Particular thanks go to the team of the <strong>Bureau of Investments (BOI-MTIT)</strong> for its investment-facilitation mandate, its working knowledge of investors and its steady engagement with the roadmap’s strategic and operational questions.</p>
+<p>The roadmap draws on the contributions of the Bangsamoro Government and its ministries, offices and agencies; provincial, city and municipal governments; national government agencies; development and financing partners; chambers of commerce, business associations, investors and entrepreneurs; MSMEs and producer organisations; universities, researchers and training institutions; civil society and community organisations; and the practitioners whose information and experience strengthen the investment ecosystem. We recognise in particular the institutions responsible for official statistics, economic planning, investment facilitation, infrastructure, trade, agriculture, environment, finance, human capital, tourism and local development. Their administrative and statistical systems are the foundation on which analytical findings become programmes, activities and projects that can be implemented.</p>
+<p>The evidence base owes much to the participants in the <strong>five structured workshops held in early 2026</strong>; to the respondents to the <strong>BIRD Validation Survey</strong>, fielded from 3 to 20 August 2026, whose 76 published responses all carry final consent under the Data Privacy Act of 2012; and to the participants in the <strong>provincial validation workshops</strong> for Basilan (20 June 2026, Isabela City) and Tawi-Tawi (28 October 2026, Bongao), convened by the MTIT provincial offices. Their discussions tested assumptions, surfaced implementation barriers and showed the interdependencies a systems-led roadmap must address. Survey responses are used as validation and diagnostic evidence, not as a population-representative vote or a substitute for official administrative baselines or statutory targets.</p>
+<p><strong>Engr. Addie T. Unsi</strong> contributed as facilitator and technical contributor, helping to structure dialogue and integrate stakeholder perspectives. The preparation of the report and its systems architecture were led by <strong>Alvin M. Silva, MDM</strong>, consultant and systems architect.</p>
+<div class="note"><strong>Institutional and evidence note.</strong> Naming an organisation or stakeholder group recognises its part in the wider planning and validation process; it does not imply that the organisation, or every individual who took part, endorses each finding, target or recommendation. Findings, targets and implementation proposals remain subject to verification, formal review and decision by the competent authorities.</div>
 <p class="quote">The roadmap is strongest when regional leadership, local knowledge, responsible investment and community aspirations are brought together through transparent decisions, shared learning and sustained implementation.</p>
 </section>
-<!-- ================= 4–5. MESSAGES ================= -->
-<section class="sheet" data-group="Front matter" data-title="Messages (1 of 3)" id="messages">
-<h1 class="prelim-title" tabindex="-1">Messages</h1>
+<!-- ================= 4–7. MESSAGES ================= -->
+<section class="sheet" data-group="Front matter" data-title="Messages (Chief Minister)" id="messages">
+<h1 class="prelim-title" tabindex="-1">Message from the Chief Minister</h1>
 <div class="message">
-<div class="message-head"><img class="portrait" src="../assets/Chief_Minister.png" alt="Portrait of the Chief Minister of BARMM" loading="lazy" decoding="async"/><div class="message-role"><h3>Message from the Chief Minister of BARMM</h3><p class="office-label">Office of the Chief Minister</p><p class="portrait-meta">Bangsamoro Autonomous Region in Muslim Mindanao</p></div></div>
-<p>The Bangsamoro Investment Roadmap Development 2026–2035 presents a shared framework for turning the region’s peace and autonomy dividend into durable economic opportunity. Its central proposition is clear: investment must be connected to productive capacity, infrastructure, human capability, environmental stewardship, market access and accountable institutions.</p>
+<div class="message-head"><img class="portrait" src="../assets/Chief_Minister.png" alt="Portrait of Abdulraof Macacua, Chief Minister of BARMM" loading="lazy" decoding="async"/><div class="message-role"><p class="office-label">Office of the Chief Minister</p><p class="portrait-meta">Bangsamoro Autonomous Region in Muslim Mindanao</p></div></div>
+<p>The Bangsamoro Investment Roadmap Development (BIRD) 2026–2035 presents a shared framework for turning the region’s peace and autonomy dividend into durable economic opportunity. Its central proposition is clear: investment must be connected to productive capacity, infrastructure, human capability, environmental stewardship, market access and accountable institutions.</p>
 <p>The roadmap places ecosystem development at the centre of investment policy. It recognises the diversity of our provinces and communities while identifying the systems that connect them, and it insists that growth be resilient, inclusive and consistent with ethical and responsible governance.</p>
-<p>Implementation will require sustained cooperation among the Bangsamoro Government, local governments, national agencies, investors, financial institutions, development partners, civil society and communities. The BIRD provides a common direction; its success will depend on disciplined execution, transparent monitoring and continuous learning.</p>
+<p>Implementation will require sustained cooperation among the Bangsamoro Government, local governments, national agencies, investors, financial institutions, development partners, civil society and communities. BIRD provides a common direction; its success will depend on disciplined execution, transparent monitoring and continuous learning.</p>
 <p class="sig">Abdulraof “Sammy Gambar” Macacua<br/>Chief Minister, BARMM</p>
 </div>
 </section>
-<section class="sheet" data-group="Front matter" data-title="Messages (2 of 3)" id="messages-2">
-<h1 class="prelim-title" tabindex="-1">Messages</h1>
+<section class="sheet" data-group="Front matter" data-title="Messages (Minister)" id="messages-2">
+<h1 class="prelim-title" tabindex="-1">Message from the Minister</h1>
 <div class="message">
-<div class="message-head"><img class="portrait" src="../assets/Minister.png" alt="Portrait of the Minister of Trade, Investments and Tourism" loading="lazy" decoding="async"/><div class="message-role"><h3>Message from the Minister of the Ministry of Trade, Investments and Tourism (MTIT)</h3><p class="office-label">Ministry of Trade, Investments and Tourism (MTIT)</p><p class="portrait-meta">Bangsamoro Autonomous Region in Muslim Mindanao</p></div></div>
-<p>The BIRD 2026–2035 gives MTIT an investment-facilitation architecture that connects promotion, investor services, sector development and market access. It moves beyond a project-by-project view toward a system in which investment readiness and investment outcomes reinforce one another.</p>
-<p>The roadmap treats halal value chains, green economy opportunities, infrastructure and connectivity, tourism, trade, digital services and Islamic finance as connected parts of the Bangsamoro Economic and Investment Ecosystem. It places investor confidence, standards, aftercare and institutional coordination alongside physical investment requirements.</p>
+<div class="message-head"><img class="portrait" src="../assets/Minister_Padate.webp" alt="Portrait of Atty. Faizal Padate, Minister of Trade, Investments and Tourism" loading="lazy" decoding="async"/><div class="message-role"><p class="office-label">Ministry of Trade, Investments and Tourism (MTIT)</p><p class="portrait-meta">Bangsamoro Autonomous Region in Muslim Mindanao</p></div></div>
+<p>BIRD 2026–2035 gives MTIT an investment-facilitation architecture that connects promotion, investor services, sector development and market access. It moves beyond a project-by-project view towards a system in which investment readiness and investment outcomes reinforce one another.</p>
+<p>The roadmap treats halal value chains, green-economy opportunities, infrastructure and connectivity, tourism, trade, digital services and Islamic finance as connected parts of the Bangsamoro Economic and Investment Ecosystem. It places investor confidence, standards, aftercare and institutional coordination alongside physical investment requirements.</p>
 <p>MTIT will work across government and with the private sector to convert these directions into bankable opportunities, credible facilitation services, reliable information and measurable results.</p>
-<p class="sig">ATTY. FAISAL L. PADATE<br/>Minister, Ministry of Trade, Investments and Tourism</p>
+<p class="sig">Atty. Faizal Padate<br/>Minister, Ministry of Trade, Investments and Tourism</p>
 </div>
+</section>
+<section class="sheet" data-group="Front matter" data-title="Messages (Director General)" id="messages-3">
+<h1 class="prelim-title" tabindex="-1">Message from the Director General</h1>
 <div class="message">
-<div class="message-head"><img class="portrait" src="../assets/Director_General.png" alt="Portrait of the Director General of MTIT" loading="lazy" decoding="async"/><div class="message-role"><h3>Message from the Director General of the Ministry of Trade, Investments and Tourism (MTIT)</h3><p class="office-label">Ministry of Trade, Investments and Tourism</p><p class="portrait-meta">Directorate and operational coordination</p></div></div>
-<p>The Bangsamoro Investment Roadmap Development (BIRD) 2026–2035 gives MTIT an investment-facilitation architecture that connects promotion, investor services, sector development and market access. It moves beyond a project-by-project view toward a system in which investment readiness and investment outcomes reinforce one another.</p>
-<p>The roadmap treats halal value chains, green economy opportunities, infrastructure and connectivity, tourism, trade, digital services and Islamic finance as connected parts of the Bangsamoro Economic and Investment Ecosystem. It places investor confidence, standards, aftercare and institutional coordination alongside physical investment requirements.</p>
-<p>MTIT will work across government and with the private sector to convert these directions into bankable opportunities, credible facilitation services, reliable information and measurable results.</p>
+<div class="message-head"><img class="portrait" src="../assets/Director_General_2026.webp" alt="Portrait of Rosslaini Alonto-Sinarimbo, Director General of MTIT" loading="lazy" decoding="async"/><div class="message-role"><p class="office-label">Ministry of Trade, Investments and Tourism (MTIT)</p><p class="portrait-meta">Directorate and operational coordination</p></div></div>
+<p>The value of BIRD lies in turning a strategic direction into a practical system of responsibilities, work plans and reviews. The Balanced Scorecard links staff capability and institutional processes with investor and community outcomes and, ultimately, with economic performance. For the directorate, this means being clear about who owns each action, which office provides the evidence, where a decision is required and how performance will be reviewed.</p>
+<p>Sound execution also requires honesty about what is known. Baselines need verification by their source owners; targets must be defined and approved; project readiness, budget execution and physical progress must be kept distinct; and material variances need diagnosis before corrective action. The proposed Bangsamoro Investment Facilitation Network (BIF-Net) can support shared visibility and coordination, but it must respect legal mandates, data-governance rules and the authority of each participating institution.</p>
+<p>Institutional discipline is not administrative overhead. It is part of investor confidence and public accountability. A reliable management system can help the region learn from implementation, direct resources towards binding constraints and connect investment activity with demonstrable development value.</p>
 <p class="sig">Rosslaini Alonto-Sinarimbo<br/>Director General, Ministry of Trade, Investments and Tourism</p>
 </div>
 </section>
-<section class="sheet" data-group="Front matter" data-title="Messages (3 of 3)" id="messages-3">
-<h1 class="prelim-title" tabindex="-1">Messages</h1>
+<section class="sheet" data-group="Front matter" data-title="Messages (Bureau Director)" id="messages-4">
+<h1 class="prelim-title" tabindex="-1">Message from the Bureau Director</h1>
 <div class="message">
-<div class="message-head"><img class="portrait" src="../assets/Bureau_Director.png" alt="Portrait of the Bureau Director of the Bureau of Investments, MTIT" loading="lazy" decoding="async"/><div class="message-role"><h3>Message from the Bureau Director of the Bureau of Investments – Ministry of Trade, Investments and Tourism (MTIT)</h3><p class="office-label">Bureau of Investments</p><p class="portrait-meta">Ministry of Trade, Investments and Tourism</p></div></div>
-<p>The Bangsamoro Investment Roadmap Development (BIRD) 2026–2035 gives MTIT an investment-facilitation architecture that connects promotion, investor services, sector development and market access. It moves beyond a project-by-project view toward a system in which investment readiness and investment outcomes reinforce one another.</p>
-<p>The roadmap treats halal value chains, green economy opportunities, infrastructure and connectivity, tourism, trade, digital services and Islamic finance as connected parts of the Bangsamoro Economic and Investment Ecosystem. It places investor confidence, standards, aftercare and institutional coordination alongside physical investment requirements.</p>
-<p>MTIT will work across government and with the private sector to convert these directions into bankable opportunities, credible facilitation services, reliable information and measurable results.</p>
+<div class="message-head"><img class="portrait" src="../assets/Bureau_Director_2026.webp" alt="Portrait of Shameera Abobakar, Bureau Director of the Bureau of Investments, MTIT" loading="lazy" decoding="async"/><div class="message-role"><p class="office-label">Bureau of Investments (BOI-MTIT)</p><p class="portrait-meta">Ministry of Trade, Investments and Tourism</p></div></div>
+<p>Investment promotion succeeds when investors can identify opportunities, receive dependable information, navigate lawful processes and resolve implementation barriers. BIRD gives the Bureau of Investments a common framework for improving that journey, while connecting promotion with enterprise capacity, infrastructure readiness, standards, finance and access to markets.</p>
+<p>The objective is not approvals alone. A strong pipeline distinguishes expressions of interest from prepared projects, approvals from realised investment, and projected employment from jobs actually created and sustained. Aftercare, provincial outreach, investment intelligence and coordination with the responsible agencies are essential to building trust and retaining viable projects.</p>
+<p>The Bureau’s role is to facilitate, connect and monitor within its mandate, working with investors, MSMEs, local governments and development partners. With clear service standards and transparent evidence, investment promotion can support productive local value creation and wider opportunity across the Bangsamoro.</p>
 <p class="sig">Shameera Abobakar<br/>Bureau Director, Bureau of Investments<br/>Ministry of Trade, Investments and Tourism</p>
 </div>
 </section>
 <!-- ================= 6. CONTENTS ================= -->
-<section class="sheet" data-group="Front matter" data-title="Table of contents (1 of 2)" id="toc">
+<section class="sheet" data-group="Front matter" data-title="Table of contents (1 of 3)" id="toc">
 <h1 class="prelim-title" tabindex="-1">Table of Contents</h1>
-<h3>Preliminary pages and executive summary</h3><div aria-label="Preliminary pages and executive summary" class="front-list" id="front-list"></div><p class="fine">Select any preliminary page, executive-summary section or chapter heading to navigate directly. Chapter subheadings link to their corresponding anchor in the published chapter files.</p><h3>Executive Summary sections</h3><div class="front-list" id="exec-front-list" aria-label="Executive Summary section links"><button type="button" data-page="executive-summary">1. Executive Summary</button><button type="button" data-page="executive-summary-2">2. Development Challenge</button><button type="button" data-page="executive-summary-3">3. Strategic Options</button><button type="button" data-page="executive-summary-4">4. BSC: Strategy and Investment Roadmap</button><button type="button" data-page="growth-strategy">5. BIRD Growth Strategy</button><button type="button" data-page="executive-summary-5">6. 2035 Vision and Implementation</button><button type="button" data-page="executive-summary-6">7. Investment Requirements and MEL</button><button type="button" data-page="executive-summary-7">8. Why This Matters</button></div><h3>Chapters</h3><div class="toc-grid"><div class="toc-col"><div class="toc-block"><a class="chap" href="Chapter1.html">Chapter 1: Introduction — Background, Purpose, Anchors and Methodology</a>
-<a class="sec" href="Chapter1.html#ch1-a">A. Background and Rationale</a>
+<h3>Preliminary Pages</h3><div aria-label="Preliminary pages" class="front-list" id="front-list"></div><p class="fine">Select a preliminary page, an Executive Summary section or a chapter heading to go to it. Chapter subheadings open the matching section of each chapter.</p><h3>Executive Summary</h3><div class="front-list" id="exec-front-list" aria-label="Executive Summary sections"><button type="button" data-page="executive-summary">1. Overview</button><button type="button" data-page="executive-summary-baseline">2. Where the Region Stands</button><button type="button" data-page="executive-summary-vision">3. The 2035 Vision</button><button type="button" data-page="executive-summary-2">4. The Development Challenge</button><button type="button" data-page="executive-summary-3">5. Strategic Options</button><button type="button" data-page="executive-summary-4">6. Balanced Scorecard</button><button type="button" data-page="growth-strategy">7. The BIRD Growth Strategy</button><button type="button" data-page="executive-summary-5">8. Implementation Roadmap</button><button type="button" data-page="executive-summary-6">9. Investment Requirements and MEL</button><button type="button" data-page="executive-summary-7">10. Why This Matters</button><button type="button" data-page="executive-summary-references">11. References</button></div><h3>Chapters</h3><div class="toc-grid"><div class="toc-col"><div class="toc-block"><a class="chap" href="Chapter1.html">Chapter 1: Introduction — Background, Purpose, Anchors and Methodology</a>
+<a class="sec" href="Chapter1.html#ch1-a">A. Background and Rationale: From Post-Conflict Recovery to Investment Destination</a>
 <a class="sec" href="Chapter1.html#ch1-b">B. Scope, Coverage and Temporal Horizon</a>
 <a class="sec sub" href="Chapter1.html#ch1-b1">B.1 Geographic Scope</a>
 <a class="sec sub" href="Chapter1.html#ch1-b2">B.2 Sectoral Coverage</a>
 <a class="sec sub" href="Chapter1.html#ch1-b3">B.3 Temporal Scope and Three-Phase Architecture</a>
-<a class="sec" href="Chapter1.html#ch1-c">C. Purpose of the Roadmap</a>
+<a class="sec" href="Chapter1.html#ch1-c">C. Purpose of the Investment Roadmap Development</a>
 <a class="sec" href="Chapter1.html#ch1-d">D. Guiding Principles</a>
 <a class="sec" href="Chapter1.html#ch1-e">E. Regulatory and Policy Anchors</a>
-<a class="sec" href="Chapter1.html#ch1-f">F. Analytical Frameworks and Methodology</a></div></div><div class="toc-col"><div class="toc-block"><a class="chap" href="Chapter2.html">Chapter 2: Context, BEIE Framework and Integrated Strategic Diagnostics</a>
-<a class="sec" href="Chapter2.html#ch2-1">2.1 Global Economic Trends</a>
-<a class="sec" href="Chapter2.html#ch2-2">2.2 Regional Economic Trajectory</a>
-<a class="sec" href="Chapter2.html#ch2-diagnostics">Quantified SWOT and Systems Mapping</a>
-<a class="sec" href="Chapter2.html#ch2-os">Cross-Cutting Operating Systems</a>
-<a class="sec" href="Chapter2.html#ch2-c1">Cluster 1: Foundations</a>
-<a class="sec" href="Chapter2.html#ch2-c2">Cluster 2: Transformers</a>
-<a class="sec" href="Chapter2.html#ch2-c3">Cluster 3: Enablers</a>
-<a class="sec" href="Chapter2.html#ch2-c4">Cluster 4: Connectors</a>
-<a class="sec" href="Chapter2.html#ch2-c5">Cluster 5: Financiers</a>
-<a class="sec" href="Chapter2.html#ch2-cross-cluster-systems">Cross-Cluster Systems Synthesis</a></div></div></div>
+<a class="sec sub" href="Chapter1.html#ch1-e1">E.1 National Legislation and Issuances</a>
+<a class="sec sub" href="Chapter1.html#ch1-e2">E.2 BARMM-Specific Legal and Policy Instruments</a>
+<a class="sec sub" href="Chapter1.html#ch1-e3">E.3 Regional and International Frameworks</a>
+<a class="sec sub" href="Chapter1.html#ch1-e4">E.4 The Regulatory Architecture as a Whole</a>
+<a class="sec" href="Chapter1.html#ch1-f">F. Analytical Frameworks and Methodology</a>
+<a class="sec sub" href="Chapter1.html#ch1-f1">F.1 The Bangsamoro Economic and Investment Ecosystem (BEIE) Framework</a>
+<a class="sec sub" href="Chapter1.html#ch1-f2">F.2 The Strat Planner Pro Architecture</a>
+<a class="sec sub" href="Chapter1.html#ch1-f3">F.3 Five-Step Methodology for Strategy Formulation</a>
+<a class="sec sub" href="Chapter1.html#ch1-f4">F.4 Stakeholder Engagement and Workshop Process</a>
+<a class="sec sub" href="Chapter1.html#ch1-f5">F.5 Video Resources</a></div></div><div class="toc-col"><div class="toc-block"><a class="chap" href="Chapter2.html">Chapter 2: Context, BEIE Framework and Integrated Strategic Diagnostics</a>
+<a class="sec" href="Chapter2.html#ch2-introduction">Introduction: From Environmental Scanning to Systems Sensing</a>
+<a class="sec sub" href="Chapter2.html#ch2-lens">The PEDSET–BEIE Lens</a>
+<a class="sec" href="Chapter2.html#ch2-1">A. Global Economic Trends: Implications for BARMM</a>
+<a class="sec" href="Chapter2.html#ch2-2">B. Regional Economic Trajectory: Indicators and Inflection Points</a>
+<a class="sec sub" href="Chapter2.html#ch2-2-1">B.1 Economic Structure</a>
+<a class="sec sub" href="Chapter2.html#ch2-2-2">B.2 Within and Across Contexts: The Provincial Snapshot</a>
+<a class="sec sub" href="Chapter2.html#ch2-2-3">B.3 Inflection Points</a>
+<a class="sec" href="Chapter2.html#ch2-diagnostics">C. Quantified SWOT and Systems Mapping Within the BEIE Clusters</a>
+<a class="sec" href="Chapter2.html#ch2-os">D. Cross-Cutting Operating Systems: Moral Governance, Resilience, Inclusivity and Peace</a>
+<a class="sec sub" href="Chapter2.html#ch2-os-1">D.1 Functional Descriptions and Deep Presencing Indicators</a>
+<a class="sec sub" href="Chapter2.html#ch2-os-2">D.2 Policy Architecture Supporting the Operating Systems</a>
+<a class="sec sub" href="Chapter2.html#ch2-os-3">D.3 Political Domain: Governance Credibility and Security Stability</a>
+<a class="sec sub" href="Chapter2.html#ch2-os-4">D.4 Environmental and Geophysical Hazards</a>
+<a class="sec sub" href="Chapter2.html#ch2-os-5">D.5 Deep Presencing Insight: Applying the Iceberg Model</a>
+<a class="sec sub" href="Chapter2.html#ch2-os-6">D.6 Quantified SWOT and Systems Diagnostic: Governance, Peace, Resilience and Inclusion</a>
+<a class="sec sub" href="Chapter2.html#ch2-os-7">D.7 Systems Archetypes and Leverage Response</a>
+<a class="sec" href="Chapter2.html#ch2-c1">E. Cluster 1: Foundations — Agriculture, Fisheries, Forestry, Energy and Environment</a>
+<a class="sec sub" href="Chapter2.html#ch2-c1-1">E.1 Policy and Master Plan Alignment</a>
+<a class="sec sub" href="Chapter2.html#ch2-c1-2">E.2 Agriculture, Fisheries and Forestry: The Living Resource Base</a>
+<a class="sec sub" href="Chapter2.html#ch2-c1-3">E.3 Energy and Environmental Systems: Powering and Protecting the Base</a>
+<a class="sec sub" href="Chapter2.html#ch2-c1-4">E.4 Quantified SWOT and Systems Diagnostic: Resource Base, Land, Energy and Ecological Resilience</a>
+<a class="sec sub" href="Chapter2.html#ch2-c1-5">E.5 Systems Archetype and Leverage Response</a>
+<a class="sec" href="Chapter2.html#ch2-c2">F. Cluster 2: Transformers — Industry, Manufacturing, Logistics and Halal Processing</a>
+<a class="sec sub" href="Chapter2.html#ch2-c2-1">F.1 Priority Corridors and Processing Gaps</a>
+<a class="sec sub" href="Chapter2.html#ch2-c2-2">F.2 Quantified SWOT and Systems Diagnostic: Halal, Manufacturing, Processing and Value Addition</a>
+<a class="sec sub" href="Chapter2.html#ch2-c2-3">F.3 Systems Archetype and Leverage Response</a>
+<a class="sec" href="Chapter2.html#ch2-c3">G. Cluster 3: Enablers — Infrastructure, Social Services and Protection, Health and Human Capital</a>
+<a class="sec sub" href="Chapter2.html#ch2-c3-1">G.1 The Weakest Link</a>
+<a class="sec sub" href="Chapter2.html#ch2-c3-2">G.2 Quantified SWOT and Systems Diagnostic: Infrastructure, Digital Systems, Health and Human Capital</a>
+<a class="sec sub" href="Chapter2.html#ch2-c3-3">G.3 Systems Archetype and Leverage Response</a>
+<a class="sec" href="Chapter2.html#ch2-c4">H. Cluster 4: Connectors — Tourism, Digital Connectivity, Trade, Exports and BIMP-EAGA Integration</a>
+<a class="sec sub" href="Chapter2.html#ch2-c4-1">H.1 Quantified SWOT and Systems Diagnostic: Trade Corridors, Logistics and Regional Integration</a>
+<a class="sec sub" href="Chapter2.html#ch2-c4-2">H.2 Systems Archetype and Leverage Response</a>
+<a class="sec" href="Chapter2.html#ch2-c5">I. Cluster 5: Financiers — Islamic Banking, Waqf, Takaful and Microfinance</a>
+<a class="sec sub" href="Chapter2.html#ch2-c5-1">I.1 Quantified SWOT and Systems Diagnostic: Islamic Finance, MSME Capital and Investment Mobilisation</a>
+<a class="sec sub" href="Chapter2.html#ch2-c5-2">I.2 Systems Archetype and Leverage Response</a>
+<a class="sec" href="Chapter2.html#ch2-synthesis">J. Cross-Cluster Systems Synthesis: From Five Diagnostics to One Investment System</a>
+<a class="sec sub" href="Chapter2.html#ch2-synthesis-1">J.1 Two Engines of Ecosystem Growth</a>
+<a class="sec sub" href="Chapter2.html#ch2-throughput">J.2 The Throughput Reality</a>
+<a class="sec" href="Chapter2.html#ch2-provincial">K. Provincial Diagnostics and Island–Mainland Dynamics</a>
+<a class="sec" href="Chapter2.html#ch2-media">Multimedia Resources</a></div></div></div>
 </section>
-<section class="sheet" data-group="Front matter" data-title="Table of contents (2 of 2)" id="toc-2">
+<section class="sheet" data-group="Front matter" data-title="Table of contents (2 of 3)" id="toc-2">
 <h1 class="prelim-title" tabindex="-1">Table of Contents</h1>
 <div class="toc-grid"><div class="toc-col"><div class="toc-block"><a class="chap" href="Chapter3.html">Chapter 3: Strategic Options, Leverage Points and the Roadmap Strategy</a>
-<a class="sec" href="Chapter3.html#ch3-a">A. Systems-Based Strategy Matrix</a>
-<a class="sec sub" href="Chapter3.html#ch3-a-1">A.1 SO Strategies</a>
-<a class="sec sub" href="Chapter3.html#ch3-a-2">A.2 WO Strategies</a>
-<a class="sec sub" href="Chapter3.html#ch3-a-3">A.3 ST Strategies</a>
-<a class="sec sub" href="Chapter3.html#ch3-a-4">A.4 WT Strategies</a>
-<a class="sec sub" href="Chapter3.html#ch3-a-5">A.5 Strategic Options: Formulation and Evaluation</a>
-<a class="sec sub" href="Chapter3.html#ch3-a-7">A.7 Integrated Ecosystem Development Strategy</a>
-<a class="sec" href="Chapter3.html#ch3-b">B. Archetype-Informed Leverage Points</a>
-<a class="sec sub" href="Chapter3.html#ch3-b-1">B.1 Identifying Leverage Points</a>
-<a class="sec sub" href="Chapter3.html#ch3-b-6">B.6 Leverage Point Effectiveness</a></div><div class="toc-block"><a class="chap" href="Chapter4.html">Chapter 4: Metrics, KPI Benchmarking and Performance Calibration</a>
-<a class="sec" href="Chapter4.html#ch4-a">A. Strategic Alignment with the IEDS</a>
-<a class="sec" href="Chapter4.html#ch4-b">B. KPI Architecture and Calibration</a>
+<a class="sec sub" href="Chapter3.html#ch3-intro-carry">What Chapter 2 Hands to Chapter 3</a>
+<a class="sec" href="Chapter3.html#ch3-a">A. Systems-Based Strategy Matrix and Strategic Options</a>
+<a class="sec sub" href="Chapter3.html#ch3-a-overview">The Strategy Matrix at a Glance</a>
+<a class="sec sub" href="Chapter3.html#ch3-a-1">A.1 SO Strategies: Using Strengths to Capture Opportunities</a>
+<a class="sec sub" href="Chapter3.html#ch3-a-2">A.2 WO Strategies: Using Opportunities to Overcome Weaknesses</a>
+<a class="sec sub" href="Chapter3.html#ch3-a-3">A.3 ST Strategies: Using Strengths to Absorb Threats</a>
+<a class="sec sub" href="Chapter3.html#ch3-a-4">A.4 WT Strategies: Reducing Weaknesses and Avoiding Threats</a>
+<a class="sec sub" href="Chapter3.html#ch3-a-5">A.5 Strategic Options Formulation</a>
+<a class="sec sub" href="Chapter3.html#ch3-a-6">A.6 Strategic Options Evaluation and Ranking</a>
+<a class="sec sub" href="Chapter3.html#ch3-a-7">A.7 Recommended Strategy: The Integrated Ecosystem Development Strategy (IEDS)</a>
+<a class="sec" href="Chapter3.html#ch3-b">B. Systems Archetype-Informed Strategic Leverage Points</a>
+<a class="sec sub" href="Chapter3.html#ch3-b-1">B.1 Identifying Leverage Points: A Three-Step Diagnostic Process</a>
+<a class="sec sub" href="Chapter3.html#ch3-b-2">B.2 From Archetypes to Leverage Points</a>
+<a class="sec sub" href="Chapter3.html#ch3-b-3">B.3 The Five Critical Leverage Points</a>
+<a class="sec sub" href="Chapter3.html#ch3-b-4">B.4 Prescription: Front-Loading the Ecosystem Enablers</a>
+<a class="sec sub" href="Chapter3.html#ch3-b-5">B.5 Prescription: Going Below the Waterline and Architecting Collaborative Governance</a>
+<a class="sec sub" href="Chapter3.html#ch3-b-6">B.6 Leverage Point Effectiveness and Territorial Priorities</a>
+<a class="sec" href="Chapter3.html#ch3-handoff">C. From Strategy to Execution</a>
+<a class="sec sub" href="Chapter3.html#ch3-media">C.1 Multimedia and Platform Resources</a></div><div class="toc-block"><a class="chap" href="Chapter4.html">Chapter 4: Metrics, KPI Benchmarking and Performance Calibration</a>
+<a class="sec" href="Chapter4.html#ch4-a">A. Strategic Alignment With the Integrated Ecosystem Development Strategy</a>
+<a class="sec" href="Chapter4.html#ch4-b">B. KPI Architecture and Calibration Methodology</a>
 <a class="sec sub" href="Chapter4.html#ch4-b-1">B.1 Four Calibration Tiers</a>
-<a class="sec sub" href="Chapter4.html#ch4-b-2">B.2 Six Headline KPIs</a>
-<a class="sec" href="Chapter4.html#ch4-c">C. Cross-Cutting Operating System Metrics</a>
-<a class="sec" href="Chapter4.html#ch4-d">D. Cluster Performance Indicators</a>
-<a class="sec" href="Chapter4.html#ch4-e">E. Benchmark Alignment</a></div></div><div class="toc-col"><div class="toc-block"><a class="chap" href="Chapter5.html">Chapter 5: Balanced Scorecard, Causal Architecture and Strategy Execution</a>
+<a class="sec sub" href="Chapter4.html#ch4-b-2">B.2 The Six Pareto KPIs</a>
+<a class="sec" href="Chapter4.html#ch4-c">C. Cross-Cutting Operating-System Metrics</a>
+<a class="sec sub" href="Chapter4.html#ch4-c-1">C.1 Moral Governance</a>
+<a class="sec sub" href="Chapter4.html#ch4-c-2">C.2 Resilience</a>
+<a class="sec sub" href="Chapter4.html#ch4-c-3">C.3 Inclusivity</a>
+<a class="sec sub" href="Chapter4.html#ch4-c-4">C.4 Peace and Security</a>
+<a class="sec" href="Chapter4.html#ch4-d">D. Cluster-Specific Performance Indicators</a>
+<a class="sec sub" href="Chapter4.html#ch4-d-1">D.1 Foundations Cluster</a>
+<a class="sec sub" href="Chapter4.html#ch4-d-2">D.2 Transformers Cluster</a>
+<a class="sec sub" href="Chapter4.html#ch4-d-3">D.3 Enablers Cluster and Human Capital</a>
+<a class="sec sub" href="Chapter4.html#ch4-d-4">D.4 Connectors Cluster</a>
+<a class="sec sub" href="Chapter4.html#ch4-d-5">D.5 Financiers Cluster</a>
+<a class="sec" href="Chapter4.html#ch4-e">E. International, National and Regional Benchmark Alignment</a>
+<a class="sec" href="Chapter4.html#ch4-f">F. Metric Definitions and Calibration Governance</a>
+<a class="sec sub" href="Chapter4.html#ch4-b-1a">F.1 KPI Calculation and Dashboard Metric Dictionary</a>
+<a class="sec sub" href="Chapter4.html#ch4-f-2">F.2 Composite Scoring and Calibration Governance</a></div></div><div class="toc-col"><div class="toc-block"><a class="chap" href="Chapter5.html">Chapter 5: Balanced Scorecard, Causal Architecture and Strategy Execution</a>
 <a class="sec" href="Chapter5.html#ch5-a">A. From Strategy Map to Investment Roadmap</a>
-<a class="sec" href="Chapter5.html#ch5-b">B–E. The Four Perspectives</a>
-<a class="sec" href="Chapter5.html#ch5-f">F. Strategy Map and Causal Linkages</a>
-<a class="sec" href="Chapter5.html#ch5-g">G. BIF-Net and the MEL Dashboard</a>
-<a class="sec" href="Chapter5.html#ch5-h">H. Priority Action Plan</a>
-<a class="sec" href="Chapter5.html#ch5-i">I. Strategy Execution Governance</a></div><div class="toc-block"><a class="chap" href="Chapter6.html">Chapter 6: Implementation, Action and Annual Investment Plan</a>
-<a class="sec" href="Chapter6.html#ch6-1">6.1 Implementation Principles</a>
-<a class="sec" href="Chapter6.html#ch6-2">6.2 Governance and Coordination</a>
-<a class="sec" href="Chapter6.html#ch6-3">6.3 Phased Implementation Framework</a>
-<a class="sec" href="Chapter6.html#ch6-4">6.4 Programmes, Activities and Projects</a>
-<a class="sec" href="Chapter6.html#ch6-5">6.5 One-Year Action Plan</a>
-<a class="sec" href="Chapter6.html#ch6-6">6.6 Monitoring, Evaluation and Learning</a></div><div class="toc-block"><a class="chap" href="Chapter7.html">Chapter 7: Policy Recommendations and the Way Forward</a>
-<a class="sec" href="Chapter7.html#ch7-a">A. Policy and Institutional Enablers</a>
-<a class="sec" href="Chapter7.html#ch7-b">B. Planning, Budgeting and Territorial Delivery</a>
-<a class="sec" href="Chapter7.html#ch7-c">C. Investment Mobilisation and Market Development</a>
-<a class="sec" href="Chapter7.html#ch7-d">D. Governance of the Way Forward</a></div><div class="toc-block"><a class="chap" href="Indexes.html">Subject Index</a></div></div></div>
+<a class="sec sub" href="Chapter5.html#ch5-a-1">A.1 How the BIRD Chapters Fit Together</a>
+<a class="sec sub" href="Chapter5.html#ch5-a-2">A.2 Chapter Organisation</a>
+<a class="sec" href="Chapter5.html#ch5-b">B. Financial Perspective: Investment and Revenue Objectives</a>
+<a class="sec sub" href="Chapter5.html#ch5-b-1">B.1 Strategic Objectives and Measures</a>
+<a class="sec sub" href="Chapter5.html#ch5-b-2">B.2 Strategy Map Logic: Financial Perspective</a>
+<a class="sec" href="Chapter5.html#ch5-c">C. Stakeholder Perspective: Investor and Community Outcomes</a>
+<a class="sec sub" href="Chapter5.html#ch5-c-1">C.1 Strategic Objectives and Measures</a>
+<a class="sec sub" href="Chapter5.html#ch5-c-2">C.2 Strategy Map Logic: Stakeholder Perspective</a>
+<a class="sec" href="Chapter5.html#ch5-d">D. Internal Process Perspective: Critical Excellence Areas</a>
+<a class="sec sub" href="Chapter5.html#ch5-d-1">D.1 Strategic Objectives and Measures</a>
+<a class="sec sub" href="Chapter5.html#ch5-d-2">D.2 Strategy Map Logic: Internal Process Perspective</a>
+<a class="sec" href="Chapter5.html#ch5-e">E. Learning &amp; Growth Perspective: Intangible Assets and Capabilities</a>
+<a class="sec sub" href="Chapter5.html#ch5-e-1">E.1 Strategic Objectives and Measures</a>
+<a class="sec sub" href="Chapter5.html#ch5-e-2">E.2 Strategy Map Logic: Learning &amp; Growth Perspective</a>
+<a class="sec" href="Chapter5.html#ch5-f">F. Strategy Map: Causal Linkages Across Perspectives</a>
+<a class="sec sub" href="Chapter5.html#ch5-f-1">F.1 Strategy Map Architecture</a>
+<a class="sec sub" href="Chapter5.html#ch5-f-2">F.2 Five Critical Causal Pathways</a>
+<a class="sec" href="Chapter5.html#ch5-g">G. Bangsamoro Investment Facilitation Network (BIF-Net) and MEL Dashboard</a>
+<a class="sec sub" href="Chapter5.html#ch5-g-1">G.1 Six Pareto-Style Headline KPIs</a>
+<a class="sec sub" href="Chapter5.html#ch5-g-2">G.2 Dashboard Display Requirements</a>
+<a class="sec sub" href="Chapter5.html#ch5-g-3">G.3 Data Integration Requirements and Readiness</a>
+<a class="sec sub" href="Chapter5.html#ch5-g-4">G.4 Automated Alerting and Adaptive Management</a>
+<a class="sec" href="Chapter5.html#ch5-h">H. Phase 1 Priority Action Plan (2026–2028)</a>
+<a class="sec sub" href="Chapter5.html#ch5-h-1">H.1 CLP Coverage Analysis</a>
+<a class="sec sub" href="Chapter5.html#ch5-h-2">H.2 Action Tracking Requirements</a>
+<a class="sec" href="Chapter5.html#ch5-i">I. From Measurement to Strategy Execution</a>
+<a class="sec sub" href="Chapter5.html#ch5-i-1">I.1 BSC Governance and Review Cycle</a>
+<a class="sec sub" href="Chapter5.html#ch5-i-2">I.2 Integration With Other BIRD Chapters</a></div></div></div>
 </section>
-<!-- ================= 7–8. ABBREVIATIONS ================= -->
-<section class="sheet" data-group="Front matter" data-title="Abbreviations (A–D)" id="abbreviations">
+<!-- ================= 8–10. ABBREVIATIONS ================= -->
+<section class="sheet" data-group="Front matter" data-title="Table of contents (3 of 3)" id="toc-3">
+<h1 class="prelim-title" tabindex="-1">Table of Contents</h1>
+<div class="toc-grid"><div class="toc-col"><div class="toc-block"><a class="chap" href="Chapter6.html">Chapter 6: Implementation, Action and Annual Investment Plan</a>
+<a class="sec" href="Chapter6.html#ch6-a">A. Implementation Principles</a>
+<a class="sec sub" href="Chapter6.html#ch6-1-1">A.1 Ecosystem Synchronisation</a>
+<a class="sec sub" href="Chapter6.html#ch6-1-2">A.2 Adaptive Management</a>
+<a class="sec sub" href="Chapter6.html#ch6-1-3">A.3 Accountability and Transparency</a>
+<a class="sec" href="Chapter6.html#ch6-2">B. Implementation Framework: Governance and Coordination Architecture</a>
+<a class="sec sub" href="Chapter6.html#ch6-2-1">B.1 Governance Roles</a>
+<a class="sec sub" href="Chapter6.html#ch6-2-2">B.2 Coordination and Escalation Mechanisms</a>
+<a class="sec sub" href="Chapter6.html#ch6-2-3">B.3 Territorial Orchestration and Value Chains</a>
+<a class="sec" href="Chapter6.html#ch6-3">C. Phased Implementation Roadmap (2026–2035)</a>
+<a class="sec sub" href="Chapter6.html#ch6-3-1">C.1 Phase 1: Foundation Building, Foundations and Enabling Conditions (2026–2028)</a>
+<a class="sec sub" href="Chapter6.html#ch6-3-2">C.2 Phase 2: Acceleration, Value Addition and Market Formation (2029–2031)</a>
+<a class="sec sub" href="Chapter6.html#ch6-3-3">C.3 Phase 3: Consolidation and Global Integration (2032–2035)</a>
+<a class="sec sub" href="Chapter6.html#ch6-3-4">C.4 Indicative Investment Envelope and Financing Strategy</a>
+<a class="sec" href="Chapter6.html#ch6-4">D. Programmes, Activities and Projects (PAPs)</a>
+<a class="sec sub" href="Chapter6.html#ch6-4-1">D.1 Representative PAP Pipeline by BSC Perspective</a>
+<a class="sec sub" href="Chapter6.html#ch6-4-2">D.2 PAP Hierarchy, Readiness and Financial Tracking</a>
+<a class="sec" href="Chapter6.html#ch6-5">E. First-Year Action Plan (October 2026–September 2027)</a>
+<a class="sec" href="Chapter6.html#ch6-6">F. Monitoring, Evaluation and Learning (MEL) Framework</a>
+<a class="sec sub" href="Chapter6.html#ch6-6-1">F.1 Dashboard Architecture and Data Controls</a>
+<a class="sec sub" href="Chapter6.html#ch6-6-2">F.2 Review Cadence and Reporting Responsibilities</a>
+<a class="sec sub" href="Chapter6.html#ch6-6-3">F.3 Adaptive Management and Systemic Risk</a>
+<a class="sec sub" href="Chapter6.html#ch6-6-4">F.4 Data Governance and Transparency</a></div><div class="toc-block"><a class="chap" href="Chapter7.html">Chapter 7: Policy Recommendations and the Way Forward</a>
+<a class="sec" href="Chapter7.html#ch7-intro">A. From Roadmap to Policy</a>
+<a class="sec sub" href="Chapter7.html#ch7-0-1">A.1 Why This Chapter Exists</a>
+<a class="sec sub" href="Chapter7.html#ch7-0-2">A.2 Six Policy Design Rules</a>
+<a class="sec" href="Chapter7.html#ch7-1">B. What the Evidence Says</a>
+<a class="sec sub" href="Chapter7.html#ch7-1-1">B.1 Six Patterns That Shape Policy</a>
+<a class="sec sub" href="Chapter7.html#ch7-1-2">B.2 Readiness and Urgency by Cluster</a>
+<a class="sec sub" href="Chapter7.html#ch7-trace">B.3 Evidence-to-Policy Traceability</a>
+<a class="sec" href="Chapter7.html#ch7-a">C. Policy and Institutional Enablers</a>
+<a class="sec sub" href="Chapter7.html#ch7-a1">C.1 Legislative Agenda for the First Elected Parliament</a>
+<a class="sec sub" href="Chapter7.html#ch7-a2">C.2 Resolve Council Overlap and Harmonise the Institutional Model</a>
+<a class="sec sub" href="Chapter7.html#ch7-a3">C.3 BIF-Net as Ecosystem Orchestrator</a>
+<a class="sec sub" href="Chapter7.html#ch7-a4">C.4 Standards, Finance and Energy Institutions</a>
+<a class="sec" href="Chapter7.html#ch7-b">D. Planning, Budgeting and Territorial Delivery</a>
+<a class="sec sub" href="Chapter7.html#ch7-b1">D.1 One Set of Baselines</a>
+<a class="sec sub" href="Chapter7.html#ch7-b2">D.2 Budgeting for Delivery, Not Intention</a>
+<a class="sec sub" href="Chapter7.html#ch7-b3">D.3 Territorial Delivery Across the Bangsamoro</a>
+<a class="sec" href="Chapter7.html#ch7-c">E. Investment Mobilisation and Market Development</a>
+<a class="sec sub" href="Chapter7.html#ch7-c1">E.1 From Incentives to Investability</a>
+<a class="sec sub" href="Chapter7.html#ch7-c2">E.2 Market Corridors and Standards</a>
+<a class="sec sub" href="Chapter7.html#ch7-c3">E.3 The Capital Stack</a>
+<a class="sec sub" href="Chapter7.html#ch7-c4">E.4 Aftercare, Retention and Reinvestment</a>
+<a class="sec" href="Chapter7.html#ch7-d">F. Governance of the Way Forward</a>
+<a class="sec sub" href="Chapter7.html#ch7-d1">F.1 Transition-Proofing the Roadmap</a>
+<a class="sec sub" href="Chapter7.html#ch7-d2">F.2 Learning, Evidence and Review</a>
+<a class="sec sub" href="Chapter7.html#ch7-d3">F.3 Systemic Risk Triggers</a>
+<a class="sec" href="Chapter7.html#ch7-r">G. Consolidated Recommendation Matrix</a>
+<a class="sec" href="Chapter7.html#ch7-w">H. The Way Forward</a>
+<a class="sec sub" href="Chapter7.html#ch7-w1">H.1 The First 180 Days</a>
+<a class="sec sub" href="Chapter7.html#ch7-w2">H.2 Policy Review Calendar to 2035</a>
+<a class="sec sub" href="Chapter7.html#ch7-w3">H.3 Closing Statement</a></div></div><div class="toc-col"><div class="toc-block"><a class="chap" href="Indexes.html">Subject Index</a></div><div class="toc-block"><a class="chap" href="#list-of-tables">List of Tables</a><a class="chap" href="#list-of-figures">List of Figures</a></div></div></div>
+</section>
+<section class="sheet" data-group="Front matter" data-title="List of tables (1 of 2)" id="list-of-tables">
+<h1 class="prelim-title" tabindex="-1">List of Tables</h1>
+<ul class="lt-list"><li><a href="#executive-summary"><span class="lt-num">Table ES-1</span> <span class="lt-title">The BIRD Decision Architecture</span></a></li>
+<li><a href="#executive-summary-baseline"><span class="lt-num">Table ES-2</span> <span class="lt-title">Baseline Indicators and Their Basis</span></a></li>
+<li><a href="#executive-summary-3"><span class="lt-num">Table ES-3</span> <span class="lt-title">Strategic Options and Their Analytical Ranking</span></a></li>
+<li><a href="#executive-summary-4"><span class="lt-num">Table ES-4</span> <span class="lt-title">Selected Objectives, Measures and 2035 Ambitions by Perspective</span></a></li>
+<li><a href="#executive-summary-6"><span class="lt-num">Table ES-5</span> <span class="lt-title">Financing Pathways and the Controls Required Before Counting Them</span></a></li>
+<li><a href="#executive-summary-6"><span class="lt-num">Table ES-6</span> <span class="lt-title">The Core MEL Routine</span></a></li>
+<li><a href="Chapter1.html#p3"><span class="lt-num">Table 1-1</span> <span class="lt-title">Sectoral Coverage and BEIE Cluster Mapping</span></a></li>
+<li><a href="Chapter1.html#p3-phases"><span class="lt-num">Table 1-2</span> <span class="lt-title">Three-Phase Implementation Architecture</span></a></li>
+<li><a href="Chapter1.html#p5-table"><span class="lt-num">Table 1-3</span> <span class="lt-title">Guiding Principles: Operational Definitions and Applications</span></a></li>
+<li><a href="Chapter1.html#p8"><span class="lt-num">Table 1-4</span> <span class="lt-title">Regulatory and Policy Anchors for BIRD 2026–2035</span></a></li>
+<li><a href="Chapter1.html#p10"><span class="lt-num">Table 1-5</span> <span class="lt-title">Five BEIE Functional Clusters: Components, Actors and Strategic Functions</span></a></li>
+<li><a href="Chapter1.html#p13"><span class="lt-num">Table 1-6</span> <span class="lt-title">Five-Step Strategy Formulation Methodology and Chapter Outputs</span></a></li>
+<li><a href="Chapter1.html#p15"><span class="lt-num">Table 1-7</span> <span class="lt-title">Workshop Tools and Outputs</span></a></li>
+<li><a href="Chapter2.html#p2"><span class="lt-num">Table 2-1</span> <span class="lt-title">Where PEDSET Forces Act Within the BEIE Clusters</span></a></li>
+<li><a href="Chapter2.html#p3"><span class="lt-num">Table 2-2</span> <span class="lt-title">Global Trends and Their Entry Points Into the BEIE Clusters</span></a></li>
+<li><a href="Chapter2.html#p5-indicators"><span class="lt-num">Table 2-3</span> <span class="lt-title">Key Regional Indicators: Verified Values and 2035 Targets</span></a></li>
+<li><a href="Chapter2.html#p6"><span class="lt-num">Table 2-4</span> <span class="lt-title">Provincial Economic Snapshot, 2023 (Constant 2018 Prices)</span></a></li>
+<li><a href="Chapter2.html#p7-dashboard"><span class="lt-num">Table 2-5</span> <span class="lt-title">Integrated Diagnostic Dashboard: Quantified SWOT, Readiness and Dominant Archetype</span></a></li>
+<li><a href="Chapter2.html#p8"><span class="lt-num">Table 2-6</span> <span class="lt-title">Cross-Cutting Operating Systems: Functions, Indicators and Imperatives</span></a></li>
+<li><a href="Chapter2.html#p9"><span class="lt-num">Table 2-7</span> <span class="lt-title">Instruments Anchoring the Cross-Cutting Operating Systems</span></a></li>
+<li><a href="Chapter2.html#p9-political"><span class="lt-num">Table 2-8</span> <span class="lt-title">Political and Governance Threats as Rated by Stakeholders</span></a></li>
+<li><a href="Chapter2.html#p10-hazards"><span class="lt-num">Table 2-9</span> <span class="lt-title">Principal Hazards by Province and City</span></a></li>
+<li><a href="Chapter2.html#p12"><span class="lt-num">Table 2-10</span> <span class="lt-title">Iceberg Monitoring Framework for the Operating Systems</span></a></li>
+<li><a href="Chapter2.html#p15"><span class="lt-num">Table 2-11</span> <span class="lt-title">Foundations Cluster: Plan Alignment</span></a></li>
+<li><a href="Chapter2.html#p16"><span class="lt-num">Table 2-12</span> <span class="lt-title">Foundations Cluster: Provincial Resource Sensing Matrix</span></a></li>
+<li><a href="Chapter2.html#p20"><span class="lt-num">Table 2-13</span> <span class="lt-title">Transformers Cluster: Provincial Processing Gaps and Opportunities</span></a></li>
+<li><a href="Chapter2.html#p23"><span class="lt-num">Table 2-14</span> <span class="lt-title">Enablers Cluster: The Five Highest-Rated Weaknesses</span></a></li>
+<li><a href="Chapter2.html#p30"><span class="lt-num">Table 2-15</span> <span class="lt-title">Financiers Cluster: Islamic Finance Development Pathway Aligned With the BIRD Phases</span></a></li>
+<li><a href="Chapter2.html#p33"><span class="lt-num">Table 2-16</span> <span class="lt-title">From Cluster Readiness to System Throughput</span></a></li>
+<li><a href="Chapter2.html#p34"><span class="lt-num">Table 2-17</span> <span class="lt-title">BEIE Cluster Profile by Province (Indicative Synthesis)</span></a></li>
+<li><a href="Chapter3.html#p2"><span class="lt-num">Table 3-1</span> <span class="lt-title">Diagnostic Findings Carried Forward and the Strategic Requirement Each Creates</span></a></li>
+<li><a href="Chapter3.html#p3"><span class="lt-num">Table 3-2</span> <span class="lt-title">The Scored SWOT Register: Top-Ranked Items in Each Family</span></a></li>
+<li><a href="Chapter3.html#p5"><span class="lt-num">Table 3-3</span> <span class="lt-title">SO Strategies With Leverage-Point Integration</span></a></li>
+<li><a href="Chapter3.html#p6"><span class="lt-num">Table 3-4</span> <span class="lt-title">WO Strategies With Leverage-Point Integration</span></a></li>
+<li><a href="Chapter3.html#p7"><span class="lt-num">Table 3-5</span> <span class="lt-title">ST Strategies With Leverage-Point Integration</span></a></li>
+<li><a href="Chapter3.html#p8"><span class="lt-num">Table 3-6</span> <span class="lt-title">WT Strategies With Leverage-Point Integration</span></a></li>
+<li><a href="Chapter3.html#p9-bundles"><span class="lt-num">Table 3-7</span> <span class="lt-title">How the TOWS Strategies Combine Into the Four Options</span></a></li>
+<li><a href="Chapter3.html#p11"><span class="lt-num">Table 3-8</span> <span class="lt-title">Evaluation Criteria, Weights and Evidence Basis</span></a></li>
+<li><a href="Chapter3.html#p11"><span class="lt-num">Table 3-9</span> <span class="lt-title">Strategic Option Evaluation Matrix: Analytical Baseline</span></a></li>
+<li><a href="Chapter3.html#p12"><span class="lt-num">Table 3-10</span> <span class="lt-title">Sensitivity of the Analytical Baseline to Weights and to an IEDS Stress Test</span></a></li>
+<li><a href="Chapter3.html#p13"><span class="lt-num">Table 3-11</span> <span class="lt-title">Analytical Baseline and Stakeholder Validation Compared</span></a></li>
+<li><a href="Chapter3.html#p16"><span class="lt-num">Table 3-12</span> <span class="lt-title">IEDS Phases, Cluster Emphasis and Stakeholder Support</span></a></li>
+<li><a href="Chapter3.html#p17"><span class="lt-num">Table 3-13</span> <span class="lt-title">IEDS Strategic Targets for 2035 by BEIE Cluster Driver</span></a></li>
+<li><a href="Chapter3.html#p17-risks"><span class="lt-num">Table 3-14</span> <span class="lt-title">Principal Risks of the Integrated Strategy and Their Mitigation</span></a></li>
+<li><a href="Chapter3.html#p18"><span class="lt-num">Table 3-15</span> <span class="lt-title">Meadows' Hierarchy of Leverage Points, Grouped Into Four Realms</span></a></li>
+<li><a href="Chapter3.html#p20"><span class="lt-num">Table 3-16</span> <span class="lt-title">Archetype-to-Leverage Map</span></a></li>
+<li><a href="Chapter3.html#p22"><span class="lt-num">Table 3-17</span> <span class="lt-title">Critical Leverage Points: Definition, Depth and Links to Later Chapters</span></a></li>
+<li><a href="Chapter3.html#p23"><span class="lt-num">Table 3-18</span> <span class="lt-title">Why the Weakest Link Sets the Pace: Cluster Readiness and System Throughput</span></a></li></ul>
+</section>
+<section class="sheet" data-group="Front matter" data-title="List of tables (2 of 2)" id="list-of-tables-2">
+<h1 class="prelim-title" tabindex="-1">List of Tables (continued)</h1>
+<ul class="lt-list"><li><a href="Chapter3.html#p24"><span class="lt-num">Table 3-19</span> <span class="lt-title">Interventions at Each Level of the Iceberg</span></a></li>
+<li><a href="Chapter3.html#p25"><span class="lt-num">Table 3-20</span> <span class="lt-title">Leverage-Point Effectiveness Matrix</span></a></li>
+<li><a href="Chapter3.html#p26"><span class="lt-num">Table 3-21</span> <span class="lt-title">Leverage-Point Priorities by Territory: Phase 1 Entry Points</span></a></li>
+<li><a href="Chapter3.html#p27"><span class="lt-num">Table 3-22</span> <span class="lt-title">How Later Chapters Use the Outputs of Chapter 3</span></a></li>
+<li><a href="Chapter4.html#p2"><span class="lt-num">Table 4-1</span> <span class="lt-title">KPI Calibration Tiers and Phasing</span></a></li>
+<li><a href="Chapter4.html#p2-pareto"><span class="lt-num">Table 4-2</span> <span class="lt-title">Six Pareto (Headline) KPIs and Their Phase Milestones</span></a></li>
+<li><a href="Chapter4.html#p3"><span class="lt-num">Table 4-3</span> <span class="lt-title">Moral Governance KPIs and Master-Plan Anchors</span></a></li>
+<li><a href="Chapter4.html#p3"><span class="lt-num">Table 4-4</span> <span class="lt-title">Resilience KPIs and Policy Anchors</span></a></li>
+<li><a href="Chapter4.html#p4"><span class="lt-num">Table 4-5</span> <span class="lt-title">Inclusivity KPIs and Policy Anchors</span></a></li>
+<li><a href="Chapter4.html#p4"><span class="lt-num">Table 4-6</span> <span class="lt-title">Peace and Security KPIs and Policy Anchors</span></a></li>
+<li><a href="Chapter4.html#p5"><span class="lt-num">Table 4-7</span> <span class="lt-title">Foundations Cluster KPIs and Policy Anchors</span></a></li>
+<li><a href="Chapter4.html#p5"><span class="lt-num">Table 4-8</span> <span class="lt-title">Transformers Cluster KPIs and Policy Anchors</span></a></li>
+<li><a href="Chapter4.html#p6"><span class="lt-num">Table 4-9</span> <span class="lt-title">Enablers Cluster KPIs and Policy Anchors</span></a></li>
+<li><a href="Chapter4.html#p6"><span class="lt-num">Table 4-10</span> <span class="lt-title">Human Capital Development KPIs</span></a></li>
+<li><a href="Chapter4.html#p7"><span class="lt-num">Table 4-11</span> <span class="lt-title">Connectors Cluster KPIs and Policy Anchors</span></a></li>
+<li><a href="Chapter4.html#p7"><span class="lt-num">Table 4-12</span> <span class="lt-title">Financiers Cluster KPIs and Policy Anchors</span></a></li>
+<li><a href="Chapter4.html#p8"><span class="lt-num">Table 4-13</span> <span class="lt-title">Multi-Layer Benchmark Alignment Matrix</span></a></li>
+<li><a href="Chapter4.html#p8-definitions"><span class="lt-num">Table 4-14</span> <span class="lt-title">Standard Calculation Rules for MEL Dashboards and the Balanced Scorecard</span></a></li>
+<li><a href="Chapter5.html#p2a"><span class="lt-num">Table 5-1</span> <span class="lt-title">Chapter-to-Management Crosswalk</span></a></li>
+<li><a href="Chapter5.html#p3"><span class="lt-num">Table 5-2</span> <span class="lt-title">KPI-Aligned Financial Perspective Objectives</span></a></li>
+<li><a href="Chapter5.html#p4"><span class="lt-num">Table 5-3</span> <span class="lt-title">KPI-Aligned Stakeholder Perspective Objectives</span></a></li>
+<li><a href="Chapter5.html#p5"><span class="lt-num">Table 5-4</span> <span class="lt-title">KPI-Aligned Internal Process Perspective Objectives</span></a></li>
+<li><a href="Chapter5.html#p6"><span class="lt-num">Table 5-5</span> <span class="lt-title">KPI-Aligned Learning &amp; Growth Perspective Objectives</span></a></li>
+<li><a href="Chapter5.html#p8"><span class="lt-num">Table 5-6</span> <span class="lt-title">Six Headline KPIs and Management Navigation</span></a></li>
+<li><a href="Chapter5.html#p8"><span class="lt-num">Table 5-7</span> <span class="lt-title">Proposed BIF-Net MEL Data Integration, Subject to Validation</span></a></li>
+<li><a href="Chapter5.html#p10"><span class="lt-num">Table 5-8</span> <span class="lt-title">Proposed Phase 1 Priority Action Pipeline and CLP Alignment</span></a></li>
+<li><a href="Chapter5.html#p11"><span class="lt-num">Table 5-9</span> <span class="lt-title">BSC Governance and Review Cycle</span></a></li>
+<li><a href="Chapter6.html#p2"><span class="lt-num">Table 6-1</span> <span class="lt-title">Proposed Implementation Governance and Accountabilities</span></a></li>
+<li><a href="Chapter6.html#p3"><span class="lt-num">Table 6-2</span> <span class="lt-title">Phase 1 Priority Milestones and Verification Requirements</span></a></li>
+<li><a href="Chapter6.html#p3-b"><span class="lt-num">Table 6-3</span> <span class="lt-title">Phase 2 Candidate Milestones and Scale-Up Gates</span></a></li>
+<li><a href="Chapter6.html#p4"><span class="lt-num">Table 6-4</span> <span class="lt-title">Phase 3 Consolidation Outcomes and Evidence</span></a></li>
+<li><a href="Chapter6.html#p4-b"><span class="lt-num">Table 6-5</span> <span class="lt-title">Illustrative Financing Scenario for the ₱120–160 Billion Public Envelope</span></a></li>
+<li><a href="Chapter6.html#p5"><span class="lt-num">Table 6-6</span> <span class="lt-title">Representative PAP Pipeline and Indicative Costs (Not a Complete Costed Plan)</span></a></li>
+<li><a href="Chapter6.html#p6"><span class="lt-num">Table 6-7</span> <span class="lt-title">PAP Hierarchy and Minimum Evidence</span></a></li>
+<li><a href="Chapter6.html#p6"><span class="lt-num">Table 6-8</span> <span class="lt-title">First-Year Delivery Decisions and Evidence (Proposed)</span></a></li>
+<li><a href="Chapter6.html#p7"><span class="lt-num">Table 6-9</span> <span class="lt-title">BIRD MEL Review Cycle</span></a></li>
+<li><a href="Chapter6.html#p8"><span class="lt-num">Table 6-10</span> <span class="lt-title">Proposed Risk Triggers, Diagnosis and Response</span></a></li>
+<li><a href="Chapter7.html#p3"><span class="lt-num">Table 7-1</span> <span class="lt-title">Design Rules Applied to Every Recommendation</span></a></li>
+<li><a href="Chapter7.html#p4"><span class="lt-num">Table 7-2</span> <span class="lt-title">Evidence Patterns and Their Policy Implications</span></a></li>
+<li><a href="Chapter7.html#p5a"><span class="lt-num">Table 7-3</span> <span class="lt-title">Traceability From Preceding Chapters to Policy Action</span></a></li>
+<li><a href="Chapter7.html#p6"><span class="lt-num">Table 7-4</span> <span class="lt-title">Priority Instruments, Status and Recommended Action</span></a></li>
+<li><a href="Chapter7.html#p8"><span class="lt-num">Table 7-5</span> <span class="lt-title">BEIE Cluster Councils</span></a></li>
+<li><a href="Chapter7.html#p10"><span class="lt-num">Table 7-6</span> <span class="lt-title">Baseline Reconciliation Required Before Adoption</span></a></li>
+<li><a href="Chapter7.html#p12"><span class="lt-num">Table 7-7</span> <span class="lt-title">Territorial Delivery Typology</span></a></li>
+<li><a href="Chapter7.html#p14"><span class="lt-num">Table 7-8</span> <span class="lt-title">Investment Mobilisation Measures and the Leverage Points They Serve</span></a></li>
+<li><a href="Chapter7.html#p16"><span class="lt-num">Table 7-9</span> <span class="lt-title">Highest-Rated Threats and Their Policy Triggers</span></a></li>
+<li><a href="Chapter7.html#p17"><span class="lt-num">Table 7-10</span> <span class="lt-title">Twenty-One Recommendations at a Glance</span></a></li>
+<li><a href="Chapter7.html#p18"><span class="lt-num">Table 7-11</span> <span class="lt-title">Decisions for the First 180 Days, November 2026 to April 2027</span></a></li></ul>
+</section>
+<section class="sheet" data-group="Front matter" data-title="List of figures (1 of 2)" id="list-of-figures">
+<h1 class="prelim-title" tabindex="-1">List of Figures</h1>
+<ul class="lt-list"><li><a href="#executive-summary-baseline"><span class="lt-num">Figure ES-1</span> <span class="lt-title">Growth, Poverty Reduction and Investment Approvals: The 2025–2026 Signals</span></a></li>
+<li><a href="#executive-summary-vision"><span class="lt-num">Figure ES-2</span> <span class="lt-title">Vision for 2035: Southeast Asia’s Premier Halal and Sustainable Investment Hub</span></a></li>
+<li><a href="#growth-strategy"><span class="lt-num">Figure ES-3</span> <span class="lt-title">The BIRD 2026–2035 Growth Strategy Framework</span></a></li>
+<li><a href="#executive-summary-7"><span class="lt-num">Figure ES-4</span> <span class="lt-title">The BIRD Investment Roadmapping Logic</span></a></li>
+<li><a href="Chapter1.html#p3-phases"><span class="lt-num">Figure 1-1</span> <span class="lt-title">Three-Phase Capital Sequencing Architecture, 2026–2035</span></a></li>
+<li><a href="Chapter1.html#p6-agenda"><span class="lt-num">Figure 1-2</span> <span class="lt-title">The Bangsamoro Government's 12-Point Priority Agenda</span></a></li>
+<li><a href="Chapter1.html#p6-alignment"><span class="lt-num">Figure 1-3</span> <span class="lt-title">BIRD Alignment With the 12-Point Agenda in Four Quadrants</span></a></li>
+<li><a href="Chapter1.html#p7-architecture"><span class="lt-num">Figure 1-4</span> <span class="lt-title">The Regulatory Architecture Securing Capital</span></a></li>
+<li><a href="Chapter1.html#p9"><span class="lt-num">Figure 1-5</span> <span class="lt-title">The Bangsamoro Economic and Investment Ecosystem (BEIE) Framework</span></a></li>
+<li><a href="Chapter1.html#p10"><span class="lt-num">Figure 1-6</span> <span class="lt-title">The Five BEIE Functional Clusters</span></a></li>
+<li><a href="Chapter1.html#p11"><span class="lt-num">Figure 1-7</span> <span class="lt-title">BIRD Analytical Architecture and Chapter Mapping</span></a></li>
+<li><a href="Chapter1.html#p12"><span class="lt-num">Figure 1-8</span> <span class="lt-title">Strategic Options Considered in the BIRD Formulation Process</span></a></li>
+<li><a href="Chapter1.html#p14"><span class="lt-num">Figure 1-9</span> <span class="lt-title">BIRD Stakeholder Engagement Process, 2026</span></a></li>
+<li><a href="Chapter2.html#p1"><span class="lt-num">Figure 2-1</span> <span class="lt-title">The Bangsamoro Economic and Investment Ecosystem (BEIE) Framework</span></a></li>
+<li><a href="Chapter2.html#p4"><span class="lt-num">Figure 2-2</span> <span class="lt-title">BARMM Development Trajectories: Output, Investment Approvals and Poverty</span></a></li>
+<li><a href="Chapter2.html#p5"><span class="lt-num">Figure 2-3</span> <span class="lt-title">Sectoral Composition of the BARMM Economy, 2024</span></a></li>
+<li><a href="Chapter2.html#p7"><span class="lt-num">Figure 2-4</span> <span class="lt-title">Quantified Regional SWOT and Systems Assessment</span></a></li>
+<li><a href="Chapter2.html#p7-findings"><span class="lt-num">Figure 2-5</span> <span class="lt-title">Opportunity Ratings Across the BEIE Clusters</span></a></li>
+<li><a href="Chapter2.html#p7-findings"><span class="lt-num">Figure 2-6</span> <span class="lt-title">The Capacity Gap: Readiness Versus Opportunity</span></a></li>
+<li><a href="Chapter2.html#p11"><span class="lt-num">Figure 2-7</span> <span class="lt-title">Going Below the Waterline: The Iceberg Model Applied to the Bangsamoro Investment System</span></a></li>
+<li><a href="Chapter2.html#p13-fixes"><span class="lt-num">Figure 2-8</span> <span class="lt-title">Fixes that Fail: Incentives Without Institutional Reform</span></a></li>
+<li><a href="Chapter2.html#p13-big-man"><span class="lt-num">Figure 2-9</span> <span class="lt-title">The Big Man Archetype: Patronage, Exclusion and Development Failure</span></a></li>
+<li><a href="Chapter2.html#p14"><span class="lt-num">Figure 2-10</span> <span class="lt-title">Cluster 1: Foundations</span></a></li>
+<li><a href="Chapter2.html#p16-endowments"><span class="lt-num">Figure 2-11</span> <span class="lt-title">Provincial Endowments Matrix: Mainland Provinces</span></a></li>
+<li><a href="Chapter2.html#p16-endowments"><span class="lt-num">Figure 2-12</span> <span class="lt-title">Provincial Endowments and Strategic Leverages: Island Provinces</span></a></li>
+<li><a href="Chapter2.html#p18"><span class="lt-num">Figure 2-13</span> <span class="lt-title">Tragedy of the Commons: The Foundations Cluster</span></a></li>
+<li><a href="Chapter2.html#p19"><span class="lt-num">Figure 2-14</span> <span class="lt-title">Cluster 2: Transformers</span></a></li>
+<li><a href="Chapter2.html#p21"><span class="lt-num">Figure 2-15</span> <span class="lt-title">Growth and Underinvestment: The Transformers Cluster</span></a></li>
+<li><a href="Chapter2.html#p22"><span class="lt-num">Figure 2-16</span> <span class="lt-title">Cluster 3: Enablers</span></a></li>
+<li><a href="Chapter2.html#p23"><span class="lt-num">Figure 2-17</span> <span class="lt-title">Enablers as the Primary Systemic Risk</span></a></li>
+<li><a href="Chapter2.html#p24"><span class="lt-num">Figure 2-18</span> <span class="lt-title">Limits to Growth: Infrastructure and Skills Ceilings</span></a></li>
+<li><a href="Chapter2.html#p25"><span class="lt-num">Figure 2-19</span> <span class="lt-title">Cluster 4: Connectors</span></a></li>
+<li><a href="Chapter2.html#p26"><span class="lt-num">Figure 2-20</span> <span class="lt-title">Strategic Connectivity With BIMP-EAGA</span></a></li>
+<li><a href="Chapter2.html#p26"><span class="lt-num">Figure 2-21</span> <span class="lt-title">Strategic Connectivity With the UAE and GCC</span></a></li>
+<li><a href="Chapter2.html#p28"><span class="lt-num">Figure 2-22</span> <span class="lt-title">Success to the Successful: Mainland Advantage and Island Disadvantage</span></a></li>
+<li><a href="Chapter2.html#p29"><span class="lt-num">Figure 2-23</span> <span class="lt-title">Cluster 5: Financiers</span></a></li>
+<li><a href="Chapter2.html#p31"><span class="lt-num">Figure 2-24</span> <span class="lt-title">Shifting the Burden: The Financiers Cluster</span></a></li>
+<li><a href="Chapter2.html#p32"><span class="lt-num">Figure 2-25</span> <span class="lt-title">The Twin Flywheels of Ecosystem Growth</span></a></li>
+<li><a href="Chapter2.html#p33-pipeline"><span class="lt-num">Figure 2-26</span> <span class="lt-title">Why Fragmented Efforts Fail: The Pipeline Leak</span></a></li></ul>
+</section>
+<section class="sheet" data-group="Front matter" data-title="List of figures (2 of 2)" id="list-of-figures-2">
+<h1 class="prelim-title" tabindex="-1">List of Figures (continued)</h1>
+<ul class="lt-list"><li><a href="Chapter2.html#p34"><span class="lt-num">Figure 2-27</span> <span class="lt-title">Provincial Diagnostics Overview</span></a></li>
+<li><a href="Chapter2.html#p34-territories"><span class="lt-num">Figure 2-28</span> <span class="lt-title">Six Territories, Six Different Stories: Provincial Roles in the Regional Economy</span></a></li>
+<li><a href="Chapter3.html#p1"><span class="lt-num">Figure 3-1</span> <span class="lt-title">The Investment Logic of the Roadmap in One Chain</span></a></li>
+<li><a href="Chapter3.html#p3-tows-logic"><span class="lt-num">Figure 3-2</span> <span class="lt-title">From the Scored SWOT to Fourteen Strategies: The TOWS Logic</span></a></li>
+<li><a href="Chapter3.html#p4"><span class="lt-num">Figure 3-3</span> <span class="lt-title">The BIRD TOWS Strategy Matrix</span></a></li>
+<li><a href="Chapter3.html#p9"><span class="lt-num">Figure 3-4</span> <span class="lt-title">Four Distinct Pathways to Scale Regional Value Creation</span></a></li>
+<li><a href="Chapter3.html#p13"><span class="lt-num">Figure 3-5</span> <span class="lt-title">Stakeholder Validation of the Four Options</span></a></li>
+<li><a href="Chapter3.html#p14"><span class="lt-num">Figure 3-6</span> <span class="lt-title">The Integrated Ecosystem Development Strategy Ranks First</span></a></li>
+<li><a href="Chapter3.html#p15"><span class="lt-num">Figure 3-7</span> <span class="lt-title">The Three-Phase Capital Sequencing Architecture, 2026–2035</span></a></li>
+<li><a href="Chapter3.html#p19"><span class="lt-num">Figure 3-8</span> <span class="lt-title">How to Identify Leverage Points: A Three-Step Process</span></a></li>
+<li><a href="Chapter3.html#p20-leverage-matrix"><span class="lt-num">Figure 3-9</span> <span class="lt-title">Striking the System: The Leverage Matrix</span></a></li>
+<li><a href="Chapter3.html#p21"><span class="lt-num">Figure 3-10</span> <span class="lt-title">Activating Strategic Leverage Points</span></a></li>
+<li><a href="Chapter4.html#p2-pareto"><span class="lt-num">Figure 4-1</span> <span class="lt-title">BIRD Metrics and KPI Architecture</span></a></li>
+<li><a href="Chapter4.html#p2-pareto"><span class="lt-num">Figure 4-2</span> <span class="lt-title">BIRD KPI Framework</span></a></li>
+<li><a href="Chapter4.html#p2-grdp-path"><span class="lt-num">Figure 4-3</span> <span class="lt-title">The Path to ₱550 Billion: Required GRDP Path Versus the 5.0% Trend, 2025–2035</span></a></li>
+<li><a href="Chapter5.html#p2"><span class="lt-num">Figure 5-1</span> <span class="lt-title">The Causal Chain to the 2035 Transformation</span></a></li>
+<li><a href="Chapter5.html#p2a"><span class="lt-num">Figure 5-2</span> <span class="lt-title">BIRD Balanced Scorecard and KPI Management Architecture</span></a></li>
+<li><a href="Chapter5.html#p3"><span class="lt-num">Figure 5-3</span> <span class="lt-title">Investment and Governance Cycles</span></a></li>
+<li><a href="Chapter5.html#p5"><span class="lt-num">Figure 5-4</span> <span class="lt-title">Meadows' Hierarchy of Leverage Points</span></a></li>
+<li><a href="Chapter5.html#p6"><span class="lt-num">Figure 5-5</span> <span class="lt-title">Moral Governance as a Leverage Point</span></a></li>
+<li><a href="Chapter5.html#p7"><span class="lt-num">Figure 5-6</span> <span class="lt-title">Operationalising the Causal Linkages of the Balanced Scorecard</span></a></li>
+<li><a href="Chapter5.html#p7a"><span class="lt-num">Figure 5-7</span> <span class="lt-title">Leverage Points in the Systems Archetypes</span></a></li>
+<li><a href="Chapter5.html#p9"><span class="lt-num">Figure 5-8</span> <span class="lt-title">The BIRD Investment Roadmap Across Three Phases</span></a></li>
+<li><a href="Chapter5.html#p10"><span class="lt-num">Figure 5-9</span> <span class="lt-title">BIRD Phased Implementation Architecture</span></a></li>
+<li><a href="Chapter5.html#p10"><span class="lt-num">Figure 5-10</span> <span class="lt-title">The Investment–Development Virtuous Cycle</span></a></li>
+<li><a href="Chapter6.html#p2"><span class="lt-num">Figure 6-1</span> <span class="lt-title">BIF-Net as the Coordinating Hub of One Operating Model</span></a></li>
+<li><a href="Chapter6.html#p2-b"><span class="lt-num">Figure 6-2</span> <span class="lt-title">Investment Facilitation Priorities Around BIF-Net</span></a></li>
+<li><a href="Chapter6.html#p2-b"><span class="lt-num">Figure 6-3</span> <span class="lt-title">The Investment–Development Reinforcing Loop</span></a></li>
+<li><a href="Chapter6.html#p2-c"><span class="lt-num">Figure 6-4</span> <span class="lt-title">Strategic Territorial Orchestration Across the Six Territories</span></a></li>
+<li><a href="Chapter6.html#p2-c"><span class="lt-num">Figure 6-5</span> <span class="lt-title">Value Chains That Bridge the Archipelagic Divide</span></a></li>
+<li><a href="Chapter6.html#p3"><span class="lt-num">Figure 6-6</span> <span class="lt-title">Phase 1: Foundation Building (2026–2028)</span></a></li>
+<li><a href="Chapter6.html#p3-b"><span class="lt-num">Figure 6-7</span> <span class="lt-title">Phase 2: Acceleration (2029–2031)</span></a></li>
+<li><a href="Chapter6.html#p4"><span class="lt-num">Figure 6-8</span> <span class="lt-title">Phase 3: Consolidation and Global Integration (2032–2035), With the Total Public Envelope</span></a></li>
+<li><a href="Chapter6.html#p4-b"><span class="lt-num">Figure 6-9</span> <span class="lt-title">Activating the Trillion-Peso Ecosystem: Public Money as Catalyst</span></a></li>
+<li><a href="Chapter7.html#p5"><span class="lt-num">Figure 7-1</span> <span class="lt-title">Mean Readiness and Urgency by BEIE Cluster</span></a></li>
+<li><a href="Chapter7.html#p8"><span class="lt-num">Figure 7-2</span> <span class="lt-title">Proposed BIF-Net Orchestration Architecture</span></a></li>
+<li><a href="Chapter7.html#p17a"><span class="lt-num">Figure 7-3</span> <span class="lt-title">Immediate Actions by Audience</span></a></li>
+<li><a href="Chapter7.html#p19a"><span class="lt-num">Figure 7-4</span> <span class="lt-title">Invest in the Future of Peace and Prosperity</span></a></li></ul>
+</section>
+<section class="sheet" data-group="Front matter" data-title="Abbreviations (A–E)" id="abbreviations">
 <h1 class="prelim-title" tabindex="-1">List of Abbreviations</h1>
 <table><thead><tr><th>Abbreviation</th><th>Full term</th></tr></thead><tbody>
 <tr><td class="k">ADB</td><td>Asian Development Bank</td></tr>
+<tr><td class="k">AEC</td><td>ASEAN Economic Community</td></tr>
+<tr><td class="k">AFF</td><td>Agriculture, forestry and fishing</td></tr>
 <tr><td class="k">ASEAN</td><td>Association of Southeast Asian Nations</td></tr>
+<tr><td class="k">ASG</td><td>Abu Sayyaf Group</td></tr>
 <tr><td class="k">BARMM</td><td>Bangsamoro Autonomous Region in Muslim Mindanao</td></tr>
-
+<tr><td class="k">BDP</td><td>Bangsamoro Development Plan</td></tr>
 <tr><td class="k">BEGMP</td><td>Bangsamoro e-Governance Master Plan</td></tr>
 <tr><td class="k">BEIE</td><td>Bangsamoro Economic and Investment Ecosystem</td></tr>
 <tr><td class="k">BEZA</td><td>Bangsamoro Economic Zone Authority</td></tr>
 <tr><td class="k">BHB</td><td>Bangsamoro Halal Board</td></tr>
 <tr><td class="k">BHIDP</td><td>Bangsamoro Halal Industry Development Plan</td></tr>
-<tr><td class="k">BIF-Net</td><td>Bangsamoro Investment Facilitation Network</td></tr>
+<tr><td class="k">BIC</td><td>Bangsamoro Investment Code (draft)</td></tr>
+<tr><td class="k">BICC</td><td>Bangsamoro Investment Command Center (proposed)</td></tr>
+<tr><td class="k">BIDC</td><td>Bangsamoro Investment Development Council (proposed in the draft Investment Code)</td></tr>
+<tr><td class="k">BIF-Net</td><td>Bangsamoro Investment Facilitation Network (proposed)</td></tr>
 <tr><td class="k">BIMP-EAGA</td><td>Brunei Darussalam–Indonesia–Malaysia–Philippines East ASEAN Growth Area</td></tr>
 <tr><td class="k">BIRD</td><td>Bangsamoro Investment Roadmap Development</td></tr>
 <tr><td class="k">BMOA</td><td>Bangsamoro ministries, offices and agencies</td></tr>
 <tr><td class="k">BMSMED</td><td>Bangsamoro MSME Development Plan</td></tr>
-<tr><td class="k">BOI / MTIT</td><td>Bureau of Investments, within the Ministry of Trade, Investments and Tourism (MTIT), BARMM</td></tr>
+<tr><td class="k">BOI</td><td>Board of Investments (national agency attached to the Department of Trade and Industry)</td></tr>
+<tr><td class="k">BOI-MTIT</td><td>Bureau of Investments, Ministry of Trade, Investments and Tourism, BARMM</td></tr>
 <tr><td class="k">BPDA</td><td>Bangsamoro Planning and Development Authority</td></tr>
+<tr><td class="k">BPDP</td><td>Bangsamoro Peace and Development Plan</td></tr>
 <tr><td class="k">BPLS</td><td>Business Permits and Licensing System</td></tr>
 <tr><td class="k">BSC</td><td>Balanced Scorecard</td></tr>
 <tr><td class="k">BSEMP</td><td>Bangsamoro Sustainable Energy Master Plan</td></tr>
 <tr><td class="k">BSP</td><td>Bangko Sentral ng Pilipinas</td></tr>
+<tr><td class="k">BTA</td><td>Bangsamoro Transition Authority</td></tr>
 <tr><td class="k">BTDP</td><td>Bangsamoro Tourism Development Plan</td></tr>
+<tr><td class="k">BWC</td><td>Bangsamoro Women Commission</td></tr>
 <tr><td class="k">CARD</td><td>Center for Agriculture and Rural Development (CARD Islamic Bank)</td></tr>
-<tr><td class="k">CLP / LP</td><td>Critical Leverage Point (LP1 to LP5)</td></tr>
-<tr><td class="k">CMO / OCM</td><td>Office of the Chief Minister</td></tr>
+<tr><td class="k">CLD</td><td>Causal loop diagram</td></tr>
+<tr><td class="k">CLP / LP</td><td>Critical Leverage Point (LP1–LP5)</td></tr>
 <tr><td class="k">CREATE MORE</td><td>Corporate Recovery and Tax Incentives for Enterprises to Maximize Opportunities for Reinvigorating the Economy Act (RA 12066)</td></tr>
+<tr><td class="k">DepEd</td><td>Department of Education</td></tr>
 <tr><td class="k">DICT</td><td>Department of Information and Communications Technology</td></tr>
 <tr><td class="k">DOE</td><td>Department of Energy</td></tr>
+<tr><td class="k">DOH</td><td>Department of Health</td></tr>
 <tr><td class="k">DPWH</td><td>Department of Public Works and Highways</td></tr>
+<tr><td class="k">DRR</td><td>Disaster risk reduction</td></tr>
+<tr><td class="k">EC</td><td>Electric cooperative</td></tr>
+<tr><td class="k">EGL</td><td>Environment, Green Economy and Land Use (BIMP-EAGA)</td></tr>
+<tr><td class="k">EO</td><td>Executive Order</td></tr>
 </tbody></table>
 </section>
-<section class="sheet" data-group="Front matter" data-title="Abbreviations (D–M)" id="abbreviations-2">
+<section class="sheet" data-group="Front matter" data-title="Abbreviations (E–M)" id="abbreviations-2">
 <h1 class="prelim-title" tabindex="-1">List of Abbreviations</h1>
 <table><thead><tr><th>Abbreviation</th><th>Full term</th></tr></thead><tbody>
-<tr><td class="k">DRR</td><td>Disaster risk reduction</td></tr>
+<tr><td class="k">ERC</td><td>Energy Regulatory Commission</td></tr>
 <tr><td class="k">ESG</td><td>Environmental, social and governance</td></tr>
 <tr><td class="k">F1–F6</td><td>Financial perspective objectives</td></tr>
 <tr><td class="k">FDI</td><td>Foreign direct investment</td></tr>
+<tr><td class="k">FIRB</td><td>Fiscal Incentives Review Board</td></tr>
 <tr><td class="k">FLEMMS</td><td>Functional Literacy, Education and Mass Media Survey</td></tr>
+<tr><td class="k">FPIC</td><td>Free, prior and informed consent</td></tr>
 <tr><td class="k">GCC</td><td>Gulf Cooperation Council</td></tr>
+<tr><td class="k">GDP</td><td>Gross domestic product</td></tr>
 <tr><td class="k">GEMS</td><td>Green Economy Monetisation Strategy</td></tr>
 <tr><td class="k">GRDP</td><td>Gross regional domestic product</td></tr>
 <tr><td class="k">HEDS</td><td>Halal Economy Dominance Strategy</td></tr>
+<tr><td class="k">ICOR</td><td>Incremental capital–output ratio</td></tr>
+<tr><td class="k">ICT</td><td>Information and communications technology</td></tr>
 <tr><td class="k">IEDS</td><td>Integrated Ecosystem Development Strategy</td></tr>
 <tr><td class="k">IFES</td><td>Infrastructure-First Enabling Strategy</td></tr>
+<tr><td class="k">IGRB</td><td>Intergovernmental Relations Body</td></tr>
+<tr><td class="k">IMF</td><td>International Monetary Fund</td></tr>
+<tr><td class="k">IPA</td><td>Investment promotion agency</td></tr>
 <tr><td class="k">IPs</td><td>Indigenous Peoples</td></tr>
 <tr><td class="k">IsDB</td><td>Islamic Development Bank</td></tr>
 <tr><td class="k">JMC</td><td>Joint Memorandum Circular</td></tr>
@@ -451,271 +819,345 @@ td.k{font-weight:700;color:var(--green-900);white-space:nowrap;width:22%}
 <tr><td class="k">MFBM</td><td>Ministry of Finance and Budget Management</td></tr>
 <tr><td class="k">MICT</td><td>Ministry of Information and Communications Technology</td></tr>
 <tr><td class="k">MILG</td><td>Ministry of the Interior and Local Government</td></tr>
+<tr><td class="k">MIPA</td><td>Ministry of Indigenous Peoples’ Affairs</td></tr>
+<tr><td class="k">MO</td><td>Memorandum Order</td></tr>
+<tr><td class="k">MOH</td><td>Ministry of Health</td></tr>
 <tr><td class="k">MOLE</td><td>Ministry of Labor and Employment</td></tr>
+<tr><td class="k">MOST</td><td>Ministry of Science and Technology</td></tr>
+<tr><td class="k">MOTC</td><td>Ministry of Transportation and Communications</td></tr>
+<tr><td class="k">MPOS</td><td>Ministry of Public Order and Safety</td></tr>
 <tr><td class="k">MPW</td><td>Ministry of Public Works</td></tr>
 <tr><td class="k">MRA</td><td>Mutual recognition agreement</td></tr>
+<tr><td class="k">MRV</td><td>Measurement, reporting and verification</td></tr>
 <tr><td class="k">MSME</td><td>Micro, small and medium enterprise</td></tr>
+<tr><td class="k">MTIT</td><td>Ministry of Trade, Investments and Tourism</td></tr>
 </tbody></table>
 </section>
 <section class="sheet" data-group="Front matter" data-title="Abbreviations (M–Z)" id="abbreviations-3">
 <h1 class="prelim-title" tabindex="-1">List of Abbreviations</h1>
 <table><thead><tr><th>Abbreviation</th><th>Full term</th></tr></thead><tbody>
-<tr><td class="k">MTIT</td><td>Ministry of Trade, Investments and Tourism</td></tr>
 <tr><td class="k">MYIP</td><td>Multi-year investment plan</td></tr>
+<tr><td class="k">NEA</td><td>National Electrification Administration</td></tr>
 <tr><td class="k">NEDA</td><td>National Economic and Development Authority (reorganised in 2025 as the Department of Economy, Planning, and Development)</td></tr>
+<tr><td class="k">NGCP</td><td>National Grid Corporation of the Philippines</td></tr>
 <tr><td class="k">NGO</td><td>Non-governmental organisation</td></tr>
+<tr><td class="k">OCM</td><td>Office of the Chief Minister</td></tr>
 <tr><td class="k">ODA</td><td>Official development assistance</td></tr>
 <tr><td class="k">OIC</td><td>Organisation of Islamic Cooperation</td></tr>
+<tr><td class="k">OPAPRU</td><td>Office of the Presidential Adviser on Peace, Reconciliation and Unity</td></tr>
 <tr><td class="k">P1–P7</td><td>Internal Process perspective objectives</td></tr>
 <tr><td class="k">PAP</td><td>Programme, activity and project</td></tr>
 <tr><td class="k">PDP</td><td>Philippine Development Plan</td></tr>
+<tr><td class="k">PEDSET</td><td>Political, economic, demographic, social, environmental and technological (context analysis)</td></tr>
 <tr><td class="k">PES</td><td>Payment for ecosystem services</td></tr>
+<tr><td class="k">PIA</td><td>Philippine Information Agency</td></tr>
 <tr><td class="k">PIFO</td><td>Provincial Investment Facilitation Office</td></tr>
 <tr><td class="k">PPP</td><td>Public–private partnership</td></tr>
 <tr><td class="k">PSA</td><td>Philippine Statistics Authority</td></tr>
+<tr><td class="k">PSA-RSSO</td><td>PSA Regional Statistical Services Office (BARMM)</td></tr>
 <tr><td class="k">QA</td><td>Quality assurance</td></tr>
+<tr><td class="k">RA</td><td>Republic Act</td></tr>
 <tr><td class="k">REDD+</td><td>Reducing Emissions from Deforestation and Forest Degradation</td></tr>
+<tr><td class="k">RI</td><td>Relevance Index (SWOT scoring)</td></tr>
 <tr><td class="k">S1–S7</td><td>Stakeholder perspective objectives</td></tr>
 <tr><td class="k">SDG</td><td>Sustainable Development Goal</td></tr>
 <tr><td class="k">SGA</td><td>Special Geographic Area</td></tr>
 <tr><td class="k">SIPP</td><td>Strategic Investment Priority Plan</td></tr>
 <tr><td class="k">SMIIC</td><td>Standards and Metrology Institute for the Islamic Countries</td></tr>
+<tr><td class="k">SO / ST / WO / WT</td><td>TOWS strategy types: strengths–opportunities, strengths–threats, weaknesses–opportunities and weaknesses–threats</td></tr>
 <tr><td class="k">SPDA</td><td>Southern Philippines Development Authority</td></tr>
+<tr><td class="k">STEM</td><td>Science, technology, engineering and mathematics</td></tr>
+<tr><td class="k">SWOT</td><td>Strengths, weaknesses, opportunities and threats</td></tr>
+<tr><td class="k">TCFD</td><td>Task Force on Climate-Related Financial Disclosures</td></tr>
 <tr><td class="k">TESDA</td><td>Technical Education and Skills Development Authority</td></tr>
-<tr><td class="k">TOWS</td><td>Threats, opportunities, weaknesses and strengths matrix</td></tr>
+<tr><td class="k">TOWS</td><td>Threats, opportunities, weaknesses and strengths (matrix)</td></tr>
+<tr><td class="k">TR</td><td>Training regulation (TESDA)</td></tr>
 <tr><td class="k">TVET</td><td>Technical and vocational education and training</td></tr>
 <tr><td class="k">UAE</td><td>United Arab Emirates</td></tr>
+<tr><td class="k">UN</td><td>United Nations</td></tr>
+<tr><td class="k">UNDP</td><td>United Nations Development Programme</td></tr>
+<tr><td class="k">VI</td><td>Vulnerability Index (SWOT scoring)</td></tr>
 <tr><td class="k">ZBIP</td><td>Zamboanga–Basilan Interconnection Project</td></tr>
 </tbody></table>
 </section>
-<!-- ================= 9. GLOSSARY ================= -->
+<!-- ================= 11–12. GLOSSARY ================= -->
 <section class="sheet" data-group="Front matter" data-title="Glossary (1 of 2)" id="glossary">
 <h1 class="prelim-title" tabindex="-1">Glossary of Terms</h1>
 <div class="glossary">
-<div class="term"><strong>Adaptive management</strong><span>Using monitoring, feedback, learning and governed recalibration to respond to changing implementation conditions.</span></div>
-<div class="term"><strong>Bankable project</strong><span>A project supported by a credible business or public-service case, feasibility work, financing pathway, safeguards, legal approvals, implementation capacity and evidence of demand.</span></div>
-<div class="term"><strong>BIMP-EAGA</strong><span>The Brunei Darussalam–Indonesia–Malaysia–Philippines East ASEAN Growth Area, a regional cooperation initiative for connectivity and economic links.</span></div>
-<div class="term"><strong>Balanced Scorecard (BSC)</strong><span>The management architecture that translates the strategy map into four linked perspectives: Financial, Stakeholder, Internal Process, and Learning and Growth.</span></div>
-<div class="term"><strong>Bangsamoro Economic and Investment Ecosystem (BEIE)</strong><span>The BIRD framework that organises economic activity into five interdependent clusters (Foundations, Transformers, Enablers, Connectors and Financiers) governed by cross-cutting operating systems.</span></div>
-<div class="term"><strong>BIF-Net</strong><span>The proposed Bangsamoro Investment Facilitation Network: a coordination layer for investment information, investor support, action tracking and performance visibility. It does not replace statutory agency mandates.</span></div>
-<div class="term"><strong>Catalytic capital</strong><span>Public funds deployed to enable or attract additional investment. The BIRD ₱120–160 billion envelope is indicative; the leverage ratio is a planning objective, not a secured commitment.</span></div>
+<div class="term"><strong>Adaptive management</strong><span>Adjusting implementation in response to monitoring evidence, through a governed process of review, learning and recalibration.</span></div>
+<div class="term"><strong>Balanced Scorecard (BSC)</strong><span>The management system that translates the strategy map into four linked perspectives: Financial, Stakeholder, Internal Process, and Learning and Growth.</span></div>
+<div class="term"><strong>Bangsamoro Economic and Investment Ecosystem (BEIE)</strong><span>The BIRD framework that groups economic activity into five interdependent clusters (Foundations, Transformers, Enablers, Connectors and Financiers) governed by cross-cutting operating systems.</span></div>
+<div class="term"><strong>Bankable project</strong><span>A project with a credible business or public-service case, completed feasibility work, a financing pathway, safeguards, legal approvals, implementation capacity and evidence of demand.</span></div>
+<div class="term"><strong>BIF-Net</strong><span>The proposed Bangsamoro Investment Facilitation Network: a coordination layer for investment information, investor support, action tracking and performance visibility. It does not replace statutory mandates.</span></div>
+<div class="term"><strong>BIMP-EAGA</strong><span>The Brunei Darussalam–Indonesia–Malaysia–Philippines East ASEAN Growth Area, a subregional cooperation initiative on connectivity and economic links.</span></div>
+<div class="term"><strong>Catalytic capital</strong><span>Public funds used to enable or attract additional investment. The BIRD envelope of ₱120–160 billion is indicative, and the leverage ratio is a planning objective, not a secured commitment.</span></div>
+<div class="term"><strong>Causal loop diagram</strong><span>A map of the cause-and-effect links in a system, showing which feedback loops reinforce change and which balance it.</span></div>
+<div class="term"><strong>Critical Leverage Point (CLP)</strong><span>A point where a small, well-placed intervention changes the behaviour of the whole system. BIRD uses five (LP1–LP5): halal certification integrity; the infrastructure–energy–connectivity nexus; governance and investor confidence; the Islamic finance ecosystem; and green-economy revenue.</span></div>
 <div class="term"><strong>Evidence provenance</strong><span>The documented source, owner, reference period, geography, definition, calculation, revision history and validation status of a reported value.</span></div>
-<div class="term"><strong>Critical Leverage Point (CLP)</strong><span>A high-impact intervention point identified through systems analysis. BIRD uses five: halal certification integrity; the infrastructure, energy and connectivity nexus; governance and investor confidence; the Islamic finance ecosystem; and green economy revenue.</span></div>
-<div class="term"><strong>Green Lane status</strong><span>Priority facilitation for qualified strategic investments, granted by the investment council under the proposed BIF-Net Executive Order.</span></div>
-<div class="term"><strong>Implementation framework</strong><span>The three-phase sequence for delivery: Phase 1 Foundation Building (2026–2028), Phase 2 Acceleration (2029–2031) and Phase 3 Consolidation and Global Integration (2032–2035).</span></div>
-<div class="term"><strong>Incremental capital-output ratio (ICOR)</strong><span>The investment needed to add one unit of output. BIRD applies 3.5 to 4.0 to estimate the total investment the growth path requires.</span></div>
+<div class="term"><strong>Green Lane status</strong><span>Priority facilitation for qualified strategic investments, as proposed in the draft BIF-Net Executive Order.</span></div>
+<div class="term"><strong>Implementation phases</strong><span>The three-phase delivery sequence: Phase 1, Foundation Building (2026–2028); Phase 2, Acceleration (2029–2031); and Phase 3, Consolidation and Global Integration (2032–2035).</span></div>
+<div class="term"><strong>Incremental capital–output ratio (ICOR)</strong><span>The investment needed to add one unit of output. BIRD applies a ratio of 3.5 to 4.0 to estimate the total investment the growth path requires.</span></div>
+<div class="term"><strong>Integrated Ecosystem Development Strategy (IEDS)</strong><span>The recommended strategy. It aligns investment, production, infrastructure, finance, market access and governance across the BEIE instead of optimising one sector.</span></div>
+<div class="term"><strong>Investment approval</strong><span>A formal approval recorded by the relevant authority. It is not the same as capital disbursed or realised, a project completed or jobs sustained.</span></div>
 </div>
 </section>
 <section class="sheet" data-group="Front matter" data-title="Glossary (2 of 2)" id="glossary-2">
 <h1 class="prelim-title" tabindex="-1">Glossary of Terms</h1>
 <div class="glossary">
-<div class="term"><strong>Integrated Ecosystem Development Strategy (IEDS)</strong><span>The recommended strategy, aligning investment, production, infrastructure, finance, market access and governance across the BEIE rather than optimising one sector.</span></div>
-<div class="term"><strong>Investment approval</strong><span>A formal approval recorded by the relevant authority; it is not equivalent to cash disbursed, capital realised, a project completed or jobs sustained.</span></div>
-<div class="term"><strong>Key performance indicator (KPI)</strong><span>A defined measure used to track progress against an approved objective, with a stated owner, formula, unit, period, source and validation method.</span></div>
-<div class="term"><strong>Monitoring, evaluation and learning (MEL)</strong><span>A systematic process for tracking delivery and outcomes, assessing what explains results, and using evidence to improve decisions and implementation.</span></div>
 <div class="term"><strong>Investment roadmap</strong><span>A decision and coordination framework that links strategy, facilitation, programmes, financing, implementation and performance management. It does not replace feasibility studies, appropriations or statutory approvals.</span></div>
-<div class="term"><strong>Moral governance</strong><span>A cross-cutting operating principle emphasising transparency, accountability, ethical conduct and institutional integrity in investment and public administration, aligned with Bangsamoro governance values.</span></div>
-<div class="term"><strong>MSME</strong><span>Micro, small and medium enterprise; size classification should follow the relevant official standard and dataset.</span></div>
-<div class="term"><strong>Public–private partnership (PPP)</strong><span>A contractual arrangement between the public sector and a private party for eligible infrastructure or services, subject to legal approval, risk analysis and procurement requirements.</span></div>
-<div class="term"><strong>Pareto-style headline KPI</strong><span>One of six high-signal indicators chosen for executive monitoring. The term is a management designation; it does not claim that six indicators cause a fixed share of impact.</span></div>
-<div class="term"><strong>Special Geographic Area (SGA)</strong><span>The 63 barangays in North Cotabato that voted to join BARMM, organised into eight municipalities.</span></div>
-<div class="term"><strong>Strategy map</strong><span>A causal diagram showing how Learning and Growth capabilities enable internal processes, which create stakeholder value and contribute to financial outcomes. Links are hypotheses to test, not proof of causation.</span></div>
-<div class="term"><strong>Value chain</strong><span>The linked activities through which inputs are transformed into products or services and delivered to markets or end users.</span></div>
-<div class="term"><strong>Systems archetype</strong><span>A recurring pattern of system behaviour, such as Limits to Growth, Fixes that Fail, Tragedy of the Commons, Growth and Underinvestment, or Shifting the Burden.</span></div>
-<div class="term"><strong>TOWS matrix</strong><span>A tool that pairs strengths and weaknesses with opportunities and threats to generate SO, WO, ST and WT strategies.</span></div>
-
+<div class="term"><strong>Key performance indicator (KPI)</strong><span>A defined measure of progress against an approved objective, with a stated owner, formula, unit, period, source and validation method.</span></div>
+<div class="term"><strong>Monitoring, evaluation and learning (MEL)</strong><span>The routine of tracking delivery and outcomes, assessing what explains the results, and using the evidence to improve decisions.</span></div>
+<div class="term"><strong>Moral governance</strong><span>A cross-cutting operating principle of transparency, accountability, ethical conduct and institutional integrity in investment and public administration, grounded in Bangsamoro governance values.</span></div>
+<div class="term"><strong>MSME</strong><span>Micro, small and medium enterprise, classified according to the relevant official standard and data set.</span></div>
+<div class="term"><strong>Pareto-style headline KPI</strong><span>One of six high-signal indicators chosen for executive monitoring. The label is a management designation; it does not claim that six indicators explain a fixed share of impact.</span></div>
+<div class="term"><strong>Phase gate</strong><span>A review point at which later-phase funding is released only if agreed readiness, delivery and performance conditions are met.</span></div>
+<div class="term"><strong>Public–private partnership (PPP)</strong><span>A contract between a public body and a private party to deliver eligible infrastructure or services, subject to legal approval, risk analysis and procurement rules.</span></div>
+<div class="term"><strong>Special Geographic Area (SGA)</strong><span>The 63 barangays in North Cotabato that voted to join BARMM, now organised into eight municipalities.</span></div>
+<div class="term"><strong>Strategy map</strong><span>A causal diagram showing how Learning and Growth capabilities enable internal processes, which create stakeholder value and contribute to financial results. Its links are hypotheses to be tested, not proof of causation.</span></div>
+<div class="term"><strong>Systems archetype</strong><span>A recurring pattern of system behaviour, such as Limits to Growth, Fixes that Fail, Shifting the Burden, Growth and Underinvestment, or Tragedy of the Commons.</span></div>
+<div class="term"><strong>TOWS matrix</strong><span>A tool that pairs internal strengths and weaknesses with external opportunities and threats to generate SO, ST, WO and WT strategies.</span></div>
+<div class="term"><strong>Value chain</strong><span>The linked activities through which inputs become products or services and reach markets or end users.</span></div>
 </div>
 </section>
-<!-- ================= 10–15. EXECUTIVE SUMMARY ================= -->
+<!-- ================= 13–23. EXECUTIVE SUMMARY ================= -->
 <section class="sheet" data-group="Executive Summary" data-title="Executive Summary" id="executive-summary">
 <h1 class="prelim-title" tabindex="-1">Executive Summary</h1>
 <div class="exec-box">
-<h3>From investment potential to shared prosperity</h3>
-<p>The <strong>Bangsamoro Investment Roadmap Development (BIRD) 2026–2035</strong> sets out a coordinated strategy to help BARMM turn its human, cultural, natural and geographic strengths into productive investment, decent work and resilient communities. It matters now because the region must convert the gains of peace and autonomy into durable economic opportunity while addressing poverty, weak connectivity, infrastructure gaps, limited market access and fragmented investment-enabling systems.</p>
-<p>BARMM is uniquely positioned to build value across halal products and services, agro-industrial production, the green economy, tourism, trade and Islamic finance. Its location within the Brunei Darussalam–Indonesia–Malaysia–Philippines East ASEAN Growth Area (BIMP-EAGA) provides a platform for wider regional connections—provided that logistics, skills, standards, finance and institutions develop together. BIRD therefore recommends an ecosystem approach rather than isolated sector initiatives.</p>
-<p>The roadmap is a strategic and coordination framework, not an approved budget or a guarantee of results. It links the diagnosis in Chapter 2, the Integrated Ecosystem Development Strategy (IEDS) selected in Chapter 3, the calibrated measures in Chapter 4, the Balanced Scorecard (BSC) in Chapter 5, implementation in Chapter 6 and policy recommendations in Chapter 7. Its promise depends on accountable leadership, responsible investment, community participation and transparent, evidence-led execution.</p>
+<h3>From Investment Potential to Shared Prosperity</h3>
+<p>The <strong>Bangsamoro Investment Roadmap Development (BIRD) 2026–2035</strong> sets out a ten-year strategy to help the Bangsamoro Autonomous Region in Muslim Mindanao (BARMM) turn its human, cultural, natural and geographic strengths into productive investment, decent work and resilient communities. The timing matters. The regional economy grew by 5.0% in 2025, investment approvals reached ₱5.1 billion in January–April 2026, and the first regular Bangsamoro Parliament was elected on 14 September 2026. The task now is to convert these gains into durable private investment.</p>
+<p>The obstacle is a system problem, not a shortage of assets. Infrastructure, skills, public-service capacity, land and resource governance, standards, finance and market access depend on one another. When they are planned separately, progress in one area is cancelled by a bottleneck in another. BIRD therefore moves from a list of projects to a sequenced investment system: prepare the enabling conditions, build productive capacity, then connect competitive firms to larger markets, including the Brunei Darussalam–Indonesia–Malaysia–Philippines East ASEAN Growth Area (BIMP-EAGA).</p>
+<p>The roadmap recommends the <strong>Integrated Ecosystem Development Strategy (IEDS)</strong>. It is a strategic and coordination framework, not an approved budget or a guarantee of results. It links the diagnosis in <a href="Chapter2.html">Chapter 2</a>, the strategy chosen in <a href="Chapter3.html">Chapter 3</a>, the indicators in <a href="Chapter4.html">Chapter 4</a>, the Balanced Scorecard (BSC) in <a href="Chapter5.html">Chapter 5</a>, implementation in <a href="Chapter6.html">Chapter 6</a> and the policy recommendations in <a href="Chapter7.html">Chapter 7</a>.</p>
 </div>
 <div class="keys">
-<div><b>₱120–160B</b><span>Indicative public catalytic envelope, 2026–2035</span></div>
-<div><b>₱0.99–1.13T</b><span>Estimated total investment requirement; scenario, not committed pipeline</span></div>
-<div><b>₱550B+</b><span>Proposed BARMM GRDP ambition by 2035; verify price basis and territorial series</span></div>
-<div><b>76</b><span>Consented BIRD Validation Survey responses, August 2026</span></div>
+<div><b>₱120–160B</b><span>Indicative public catalytic envelope, 2026–2035; not an appropriation</span></div>
+<div><b>₱0.99–1.13T</b><span>Estimated total investment requirement; a scenario, not a committed pipeline</span></div>
+<div><b>₱550B+</b><span>GRDP target for 2035; five-province series at constant 2018 prices</span></div>
+<div><b>76</b><span>Consented Validation Survey responses, 3–20 August 2026</span></div>
 </div>
-<div class="note"><strong>Decision message.</strong> Adopt the integrated direction as a basis for coordinated planning; verify all baseline definitions and target series with authoritative data owners; prepare bankable, safeguarded projects; and release public catalytic resources through phase gates tied to readiness, delivery and measurable outcomes.</div>
-<h2>At a glance</h2>
-<table>
-<caption>BIRD decision architecture</caption>
+<div class="note"><strong>Decision message.</strong> Adopt the integrated direction as the basis for coordinated planning; confirm baseline definitions and target series with the official data owners; prepare bankable, safeguarded projects; and release public catalytic resources through phase gates tied to readiness, delivery and measurable outcomes.</div>
+<h2>At a Glance</h2>
+<p>Table ES-1 summarises what the report establishes in each decision area and what leaders and institutions need to do next.</p>
+<table class="apa">
+<caption data-label="Table ES-1"><span class="apa-num">Table ES-1</span><span class="apa-title">The BIRD Decision Architecture</span></caption>
 <thead><tr><th>Decision area</th><th>What the report establishes</th><th>What leaders and institutions need to do</th></tr></thead>
 <tbody>
-<tr><td>Strategy</td><td>IEDS provides the strongest integrated response to the system-wide constraints.</td><td>Align sector, infrastructure, finance, market-access and governance actions to common priorities.</td></tr>
+<tr><td>Strategy</td><td>IEDS is the strongest integrated response to system-wide constraints.</td><td>Align sector, infrastructure, finance, market-access and governance actions to common priorities.</td></tr>
 <tr><td>Performance</td><td>Four BSC perspectives and a calibrated KPI architecture connect capability, process, stakeholder value and economic results.</td><td>Assign KPI owners; validate baselines, targets, methods and data sources.</td></tr>
 <tr><td>Investment</td><td>₱120–160 billion in public catalytic capital is an indicative planning envelope.</td><td>Confirm fiscal space, financing sources, safeguards, feasibility and approvals project by project.</td></tr>
-<tr><td>Delivery</td><td>Three phases sequence enabling conditions, scale-up and consolidation.</td><td>Gate later-phase investment on readiness, evidence of demand and performance reviews.</td></tr>
-<tr><td>Governance</td><td>BIF-Net is proposed as a coordination and facilitation network, not a replacement for statutory mandates.</td><td>Harmonise the legal and institutional model and publish clear decision rights.</td></tr>
+<tr><td>Delivery</td><td>Three phases (2026–2028, 2029–2031, 2032–2035) sequence enabling conditions, scale-up and consolidation.</td><td>Gate later-phase investment on readiness, evidence of demand and performance reviews.</td></tr>
+<tr><td>Governance</td><td>BIF-Net is proposed as a coordination and facilitation network, not a replacement for statutory mandates.</td><td>Settle the legal and institutional model and publish clear decision rights.</td></tr>
 </tbody></table>
+<p class="apa-note"><em>Note.</em> Summary of Chapters 3–7. Figures are planning parameters, not appropriations or adopted targets.</p>
+</section>
+<section class="sheet" data-group="Executive Summary" data-title="Where the Region Stands" id="executive-summary-baseline">
+<h1 class="prelim-title" tabindex="-1">Where the Region Stands</h1>
+<h2>Growth Has Returned, From a Corrected Base</h2>
+<p>BARMM’s gross regional domestic product (GRDP) was ₱266.59 billion in 2025 at constant 2018 prices, for the five provinces that now make up the region, after growth of 5.0%. The often-quoted ₱299.5 billion (2024, before Sulu’s exclusion) includes Sulu, which has been outside BARMM since the Supreme Court decision of 9 September 2024. The roadmap tracks the five-province series (<a href="Chapter2.html#ch2-2">Chapter 2, Section B</a>).</p>
+<p>Poverty incidence among families fell to 12.8% in full-year 2025 (Philippine Statistics Authority [PSA], 2026), from 52.9% in 2018. This means the roadmap’s poverty target of below 20% by 2035, and its milestone of below 25% by 2030, were already met in 2025. Both need recalibration against the new series, as the baseline reconciliation in <a href="Chapter7.html#ch7-b1">Chapter 7, Section D.1</a> requires. Investment approvals recorded by the Bureau of Investments (BOI-MTIT) reached ₱5.0 billion in 2025, against a target of ₱3 billion, and ₱5.1 billion in January–April 2026 alone. The 2026 figure is a partial-year result. Figure ES-1 shows these three signals.</p>
+<figure class="apa-figure" id="fig-es-1">
+<figcaption data-label="Figure ES-1"><span class="apa-num">Figure ES-1</span><span class="apa-title">Growth, Poverty Reduction and Investment Approvals: The 2025–2026 Signals</span></figcaption>
+<img src="../assets/slides/2-regional_growth.webp" alt="Slide titled Growth is Back showing three panels: 5.0% GRDP growth in 2025; poverty incidence among families falling from 52.9% in 2018 to 12.8%; and ₱5.1 billion in investment approvals in January to April 2026, above the full-year 2025 total of ₱5.0 billion." width="1834" height="1024" loading="lazy">
+<p class="apa-note"><em>Note.</em> The 12.8% is the full-year 2025 poverty incidence among families (PSA, 2026); 52.9% is the 2018 full-year figure. The ₱5.1 billion covers January–April 2026 only and should not be read as an annual rate. Headline performance still has to become durable jobs and productive capacity. From <em>BIRD 2026–2035: The Emerging Bangsamoro</em> [Slide deck], by A. M. Silva, 2026 (https://asilvainnovations.github.io/BIRD-2026-2035/public/slides.html). CC BY-NC-SA 4.0.</p>
+</figure>
+<p>The constraints are equally clear. Basic literacy was 81.0% in 2024, the lowest of any region, and functional literacy 64.7%, against national rates of 90.0% and 70.8% (PSA, 2025). Only about 39–40% of potential household connections in electric cooperative areas were energised in 2023 (National Electrification Administration [NEA], 2023). Table ES-2 sets out the baseline values and their basis.</p>
+<table class="apa">
+<caption data-label="Table ES-2"><span class="apa-num">Table ES-2</span><span class="apa-title">Baseline Indicators and Their Basis</span></caption>
+<thead><tr><th>Indicator</th><th>Baseline</th><th>Basis</th><th>Roadmap use</th></tr></thead>
+<tbody>
+<tr><td>GRDP</td><td>₱266.59B (2025); growth 5.0%</td><td>Five provinces, constant 2018 prices</td><td>Target ₱550B+ by 2035; ₱331B (2028), ₱383B (2030)</td></tr>
+<tr><td>Poverty incidence</td><td>12.8% (2025)</td><td>Families, full year</td><td>Target below 20% by 2035 already met; recalibrate</td></tr>
+<tr><td>Investment approvals</td><td>₱5.0B (2025); ₱5.1B (January–April 2026)</td><td>BOI-MTIT register</td><td>₱15B+ a year by 2035; ₱6.5B (2028), ₱10B (2030)</td></tr>
+<tr><td>Basic and functional literacy</td><td>81.0% and 64.7% (2024)</td><td>PSA FLEMMS</td><td>Human-capital constraint (Chapter 4)</td></tr>
+<tr><td>Household electrification</td><td>About 39–40% (2023)</td><td>Potential connections in electric cooperative areas</td><td>90% by 2035, 100% by 2040; one metric to be adopted</td></tr>
+</tbody></table>
+<p class="apa-note"><em>Note.</em> Values follow the BIRD Data Register and the baseline reconciliation in <a href="Chapter7.html#ch7-b1">Chapter 7</a>. Other electrification figures in circulation (67.52% and about 75%) use different denominators. GRDP = gross regional domestic product; FLEMMS = Functional Literacy, Education and Mass Media Survey.</p>
+</section>
+<section class="sheet" data-group="Executive Summary" data-title="The 2035 Vision" id="executive-summary-vision">
+<h1 class="prelim-title" tabindex="-1">The 2035 Vision</h1>
+<p>The roadmap’s vision is that, by 2035, BARMM will be recognised as Southeast Asia’s leading hub for resilient, ethical, inclusive and sustainable investment. Figure ES-2 presents the vision and its four anchors: halal and agro-industrial strength, sustainability, inclusion and moral governance.</p>
+<figure class="apa-figure" id="fig-es-2">
+<figcaption data-label="Figure ES-2"><span class="apa-num">Figure ES-2</span><span class="apa-title">Vision for 2035: Southeast Asia’s Premier Halal and Sustainable Investment Hub</span></figcaption>
+<img src="../assets/slides/3-vision.webp" alt="Slide titled Vision for 2035 stating that by 2035 BARMM will be recognised as Southeast Asia’s leading hub for resilient, ethical, inclusive and sustainable investments, framed by four icons labelled halal and agro-industrial, sustainable, inclusive and moral governance." width="1834" height="1024" loading="lazy">
+<p class="apa-note"><em>Note.</em> The four anchors correspond to the halal and agro-industrial growth engines, the green economy, inclusive development and the moral-governance operating system of the BEIE framework. From <em>BIRD 2026–2035: The Emerging Bangsamoro</em> [Slide deck], by A. M. Silva, 2026 (https://asilvainnovations.github.io/BIRD-2026-2035/public/slides.html). CC BY-NC-SA 4.0.</p>
+</figure>
+<h2>Targets to Guide Decisions</h2>
+<div class="keys kpi-counters">
+<div><b data-count="550" data-prefix="₱" data-suffix="B+">₱550B+</b><span>GRDP by 2035, five-province series; ₱331B by 2028 and ₱383B by 2030</span></div>
+<div><b data-count="20000" data-suffix="+">20,000+</b><span>Jobs; distinguish direct, indirect and sustained jobs</span></div>
+<div><b data-count="15" data-prefix="₱" data-suffix="B+/year">₱15B+/year</b><span>Investment approvals; approvals are not realised investment</span></div>
+<div><b>Below 20%</b><span>Poverty target, already met in 2025 (12.8%, families); to be recalibrated</span></div>
+<div><b data-count="40" data-prefix="₱" data-suffix="B+">₱40B+</b><span>Total exports; scope and valuation basis to be confirmed</span></div>
+<div><b data-count="500" data-prefix="₱" data-suffix="M/year">₱500M/year</b><span>Verified green-economy revenue, net of costs and safeguards</span></div>
+</div>
+<p>These are strategic targets, not independent forecasts or adopted statutory targets. Chapter 4’s headline indicators add 5,000 or more halal-certified MSMEs, household electrification of 90% by 2035 (100% by 2040) and broadband connectivity of 85% (<a href="Chapter4.html#ch4-b-2">Chapter 4, Section B.2</a>). Every target needs a named data owner, source, territorial definition and verification method before it is treated as a formal commitment. Renewable-energy share, electricity access and investment approvals are different measures and must not be conflated.</p>
 </section>
 <section class="sheet" data-group="Executive Summary" data-title="The Development Challenge" id="executive-summary-2">
 <h1 class="prelim-title" tabindex="-1">The Development Challenge</h1>
-<h2>Opportunities and constraints must be addressed together</h2>
-<p>Chapter 2 frames BARMM’s investment economy as five connected clusters: Foundations, Transformers, Enablers, Connectors and Financiers. The system has real assets—young people, agriculture and fisheries, halal enterprise potential, renewable and natural resources, tourism and strategic regional location—but benefits are constrained when infrastructure, standards, market access, finance, skills and public-sector coordination do not develop in step.</p>
+<h2>Opportunities and Constraints Must Be Addressed Together</h2>
+<p>Chapter 2 frames BARMM’s investment economy as five connected clusters: Foundations, Transformers, Enablers, Connectors and Financiers. The region has real assets in its young population, agriculture and fisheries, halal enterprise, renewable and natural resources, tourism and location. These assets yield less than they could when infrastructure, standards, market access, finance, skills and public coordination do not develop in step.</p>
 <div class="beie-diagnostic">
-<div class="beie-diagnostic-header"><div class="eyebrow">Opportunity–risk matrix</div><h3>Connect regional strengths to investable, inclusive growth</h3></div>
+<div class="beie-diagnostic-header"><div class="eyebrow">Opportunity–risk matrix</div><h3>Connect Regional Strengths to Investable, Inclusive Growth</h3></div>
 <div class="beie-diagnostic-grid">
-<div class="swot-card swot-o"><h4>People and enterprise</h4><p><strong>Opportunity:</strong> a youthful population, entrepreneurs, MSMEs and producer communities can deepen local value chains.</p><p><strong>Risk:</strong> skills, productivity, access to finance and decent-work pathways may not keep pace with labour-force growth.</p></div>
-<div class="swot-card swot-s"><h4>Halal economy</h4><p><strong>Opportunity:</strong> build trusted halal value chains, services, certification and market access rooted in Bangsamoro identity and enterprise.</p><p><strong>Risk:</strong> fragmented standards, limited conformity-assessment capacity and weak traceability could constrain market recognition.</p></div>
-<div class="swot-card swot-o"><h4>Location and connectivity</h4><p><strong>Opportunity:</strong> deepen trade, logistics, tourism and business links through BIMP-EAGA and wider regional corridors.</p><p><strong>Risk:</strong> ports, roads, inter-island links, energy reliability and digital connectivity raise costs and limit dependable access.</p></div>
-<div class="swot-card swot-s"><h4>Natural assets and green value</h4><p><strong>Opportunity:</strong> raise value in agriculture, fisheries, forestry, renewable energy and eligible ecosystem services.</p><p><strong>Risk:</strong> climate hazards, ecosystem degradation, weak project preparation and uncertain revenue pathways threaten returns.</p></div>
-<div class="swot-card swot-w"><h4>Investment climate</h4><p><strong>Opportunity:</strong> clearer facilitation, aftercare, investment intelligence and ethical governance can improve confidence.</p><p><strong>Risk:</strong> fragmented responsibilities, administrative barriers, uncertain readiness and limited coordination slow conversion from interest to operating investment.</p></div>
-<div class="swot-card swot-w"><h4>Poverty and inclusion</h4><p><strong>Opportunity:</strong> value-chain investment can expand jobs, household income and market participation across provinces and communities.</p><p><strong>Risk:</strong> poverty, market-access limitations and territorial disparities can prevent growth from becoming broad-based.</p></div>
+<div class="swot-card swot-o"><h4>People and enterprise</h4><p><strong>Opportunity:</strong> a young population, entrepreneurs, MSMEs and producer communities can deepen local value chains.</p><p><strong>Risk:</strong> skills, productivity, access to finance and decent-work pathways may not keep pace with labour-force growth.</p></div>
+<div class="swot-card swot-s"><h4>Halal economy</h4><p><strong>Opportunity:</strong> trusted halal value chains, services, certification and market access rooted in Bangsamoro identity.</p><p><strong>Risk:</strong> fragmented standards, thin conformity-assessment capacity and weak traceability could limit market recognition.</p></div>
+<div class="swot-card swot-o"><h4>Location and connectivity</h4><p><strong>Opportunity:</strong> deeper trade, logistics, tourism and business links through BIMP-EAGA and wider corridors.</p><p><strong>Risk:</strong> ports, roads, inter-island links, unreliable power and weak digital connectivity raise costs.</p></div>
+<div class="swot-card swot-s"><h4>Natural assets and green value</h4><p><strong>Opportunity:</strong> more value from agriculture, fisheries, forestry, renewable energy and eligible ecosystem services.</p><p><strong>Risk:</strong> climate hazards, ecosystem degradation, weak project preparation and uncertain revenue pathways.</p></div>
+<div class="swot-card swot-w"><h4>Investment climate</h4><p><strong>Opportunity:</strong> clearer facilitation, aftercare, investment intelligence and ethical governance can raise confidence.</p><p><strong>Risk:</strong> fragmented responsibilities, administrative barriers and weak coordination slow the conversion of interest into operating investment.</p></div>
+<div class="swot-card swot-w"><h4>Poverty and inclusion</h4><p><strong>Opportunity:</strong> value-chain investment can expand jobs, household income and market participation across provinces.</p><p><strong>Risk:</strong> territorial disparities and limited market access can stop growth from becoming broad-based.</p></div>
 </div></div>
-<h2>What the diagnostics imply</h2>
-<p>Chapter 2’s systems diagnostics caution against treating each constraint in isolation. Enablers—including infrastructure, energy, digital systems, skills and service delivery—are critical because they influence the performance of the other clusters. The report’s survey analysis found institutional readiness to be the lowest of three assessed dimensions in each of the six survey clusters. This is diagnostic survey evidence, not a substitute for formal agency capacity assessments.</p>
-<div class="callout"><strong>Implication for decisions.</strong> Pair productive investments with their dependencies: project preparation, infrastructure and energy, standards and certification, trained people, finance, logistics, buyer demand, climate and conflict-sensitive safeguards, and clear institutional accountability. Where a prerequisite is missing, mark the project accordingly rather than treating it as investment-ready.</div>
-<p class="src">Evidence basis: Chapter 2 diagnostics and the BIRD Validation Survey (3–20 August 2026; 76 consented responses). Survey results should be read in light of the sample’s composition and geographic coverage; they are not population-representative estimates.</p>
+<h2>What the Diagnostics Imply</h2>
+<p>The systems diagnostics in <a href="Chapter2.html#ch2-cross-cluster-systems">Chapter 2, Section J</a> caution against treating each constraint on its own. Enablers (infrastructure, energy, digital systems, skills and service delivery) are the binding constraint because they govern the performance of the other clusters. In the Validation Survey, institutional readiness was the lowest of three assessed dimensions in each of the six survey clusters (BIRD Validation Survey, 2026). High opportunity ratings do not prove that investment-ready supply, certification, finance or buyers already exist, and island and mainland provinces need different delivery models rather than one regional average.</p>
+<div class="callout"><strong>Implication for decisions.</strong> Pair each productive investment with its dependencies: project preparation, infrastructure and energy, standards and certification, trained people, finance, logistics, buyer demand, climate and conflict-sensitive safeguards, and clear accountability. Where a prerequisite is missing, record the project as not yet investment-ready.</div>
+<p class="src">Evidence basis: Chapter 2 diagnostics and the BIRD Validation Survey (3–20 August 2026; 76 consented responses). Survey results reflect the composition and coverage of the sample; they are diagnostic evidence, not population estimates or official baselines.</p>
 </section>
 <section class="sheet" data-group="Executive Summary" data-title="Strategic Options" id="executive-summary-3">
 <h1 class="prelim-title" tabindex="-1">Strategic Options</h1>
-<h2>Four choices were assessed; an integrated approach ranked first</h2>
-<p>Chapter 3 assessed four strategic options. Each offers a useful emphasis, but the decision was which approach could address the connected constraints of BARMM’s investment ecosystem rather than improve one sector while leaving binding dependencies unresolved.</p>
-<table>
-<caption>Strategic options and analytical ranking</caption>
-<thead><tr><th>Rank</th><th>Option</th><th>Analytical score</th><th>Strategic contribution</th><th>Main limitation if used alone</th></tr></thead>
+<h2>Four Choices Were Assessed; the Integrated Approach Ranked First</h2>
+<p>Chapter 3 compared four strategic options against seven weighted criteria (<a href="Chapter3.html#ch3-a-6">Chapter 3, Section A.6</a>). Each offers a useful emphasis. The question was which approach could address the connected constraints of the ecosystem instead of improving one sector while leaving its dependencies unresolved. Table ES-3 gives the result.</p>
+<table class="apa">
+<caption data-label="Table ES-3"><span class="apa-num">Table ES-3</span><span class="apa-title">Strategic Options and Their Analytical Ranking</span></caption>
+<thead><tr><th>Rank</th><th>Option</th><th>Score</th><th>Strategic contribution</th><th>Main limitation if used alone</th></tr></thead>
 <tbody>
-<tr><td><strong>1</strong></td><td><strong>IEDS</strong><br/>Integrated Ecosystem Development Strategy</td><td><strong>8.83 / 10</strong></td><td>Synchronises production, infrastructure, finance, standards, market access, governance and institutional capability.</td><td>Requires strong coordination, sequencing and performance discipline.</td></tr>
-<tr><td>2</td><td>HEDS<br/>Halal Economy Dominance Strategy</td><td>7.53 / 10</td><td>Builds distinctive halal value chains, standards, certification and market positioning.</td><td>Needs wider enabling infrastructure, finance, skills and market systems.</td></tr>
-<tr><td>3</td><td>IFES<br/>Infrastructure-First Enabling Strategy</td><td>7.46 / 10</td><td>Addresses connectivity, energy and core enabling infrastructure.</td><td>Infrastructure alone does not guarantee productive use, enterprise growth or market demand.</td></tr>
-<tr><td>4</td><td>GEMS<br/>Green Economy Monetisation Strategy</td><td>7.16 / 10</td><td>Develops eligible green-economy and ecosystem-service revenue opportunities.</td><td>Depends on legal, technical, environmental, financing and buyer/registry conditions.</td></tr>
+<tr><td><strong>1</strong></td><td><strong>IEDS</strong><br/>Integrated Ecosystem Development Strategy</td><td><strong>8.83</strong></td><td>Synchronises production, infrastructure, finance, standards, market access, governance and institutional capability, sequenced by dependency.</td><td>Needs strong coordination, sequencing and readiness gates to avoid overloading delivery capacity.</td></tr>
+<tr><td>2</td><td>HEDS<br/>Halal Economy Dominance Strategy</td><td>7.53</td><td>Builds distinctive halal value chains, standards, certification and market position.</td><td>Can outrun power, logistics, skills and processing capacity.</td></tr>
+<tr><td>3</td><td>IFES<br/>Infrastructure-First Enabling Strategy</td><td>7.46</td><td>Addresses connectivity, energy and core enabling infrastructure.</td><td>Capacity may be built without enough production, processing or demand to use it.</td></tr>
+<tr><td>4</td><td>GEMS<br/>Green Economy Monetisation Strategy</td><td>7.16</td><td>Develops eligible green-economy and ecosystem-service revenue.</td><td>Depends on legal instruments, measurement, safeguards, finance and buyers.</td></tr>
 </tbody></table>
-<p class="src">Scores reproduce the analytical comparison in the BIRD planning materials. They are decision-support assessments, not measured economic outcomes. HEDS, IFES and GEMS remain strategic engines within the integrated approach.</p>
-<h2>Why IEDS was selected</h2>
+<p class="apa-note"><em>Note.</em> Scores out of 10 use the canonical criteria weights in <a href="Chapter3.html#ch3-a-6-baseline">Chapter 3</a>. They are structured expert judgements that support a decision, not forecasts of economic performance. HEDS, IFES and GEMS remain growth engines within IEDS.</p>
 <div class="option-grid">
-<div class="option-card"><strong>Evaluation logic</strong><span>The weighted assessment considered economic impact (20%), feasibility (18%), risk–return (16%), identity alignment (15%), systems leverage (15%), inclusivity (10%) and sustainability (6%). The criteria assess complementary aspects of strategic fit and implementation prospects.</span></div>
-<div class="option-card"><strong>Systems leverage</strong><span>IEDS links the five BEIE clusters and addresses cross-cutting operating conditions: moral governance, resilience, inclusivity, and peace and security. It sequences interventions around dependencies rather than assuming sector growth will occur independently.</span></div>
-<div class="option-card"><strong>Stakeholder validation</strong><span>Survey respondents’ mean ratings also placed IEDS first: 6.05, compared with 5.90 for HEDS, 5.77 for IFES and 5.73 for GEMS among respondents with valid ratings for all options (n=75).</span></div>
-<div class="option-card"><strong>Interpretation discipline</strong><span>The separate survey comparison supports further consideration of IEDS; it does not convert the sample into a public referendum or prove that the strategy will cause the projected results.</span></div>
+<div class="option-card"><strong>Evaluation logic</strong><span>The criteria were economic impact (20%), feasibility (18%), risk–return (16%), identity alignment (15%), systems leverage (15%), inclusivity (10%) and sustainability (6%).</span></div>
+<div class="option-card"><strong>Systems leverage</strong><span>IEDS links the five BEIE clusters and the cross-cutting operating systems (moral governance, resilience, inclusivity, and peace and security), and sequences interventions around dependencies.</span></div>
+<div class="option-card"><strong>Stakeholder validation</strong><span>Survey respondents also placed IEDS first: mean ratings of 6.05, against 5.90 for HEDS, 5.77 for IFES and 5.73 for GEMS (n = 75 with valid ratings for all options; BIRD Validation Survey, 2026).</span></div>
+<div class="option-card"><strong>Reading the evidence</strong><span>The survey is a separate evidence stream. It supports IEDS but is not a public vote, and it cannot show that the strategy will cause the projected results.</span></div>
 </div>
-<h2>Critical leverage points</h2>
+<h2>Five Critical Leverage Points</h2>
 <ol class="plain">
-<li><strong>Halal certification integrity:</strong> build credible standards, conformity assessment and traceability.</li>
-<li><strong>Infrastructure, energy and connectivity:</strong> reduce the costs and uncertainty that constrain productive activity.</li>
-<li><strong>Governance and investor confidence:</strong> clarify decision rights, publish service standards and improve aftercare.</li>
-<li><strong>Islamic finance ecosystem:</strong> connect Shariah-compliant financing and risk-sharing to viable enterprise and investment needs.</li>
-<li><strong>Green-economy revenue:</strong> pursue lawful and technically credible mechanisms with environmental safeguards and fair benefit-sharing.</li>
+<li><strong>LP1, halal certification integrity:</strong> credible standards, conformity assessment and traceability.</li>
+<li><strong>LP2, the infrastructure–energy–connectivity nexus:</strong> lower the costs and uncertainty that hold back production.</li>
+<li><strong>LP3, governance and investor confidence:</strong> clear decision rights, published service standards and better aftercare.</li>
+<li><strong>LP4, the Islamic finance ecosystem:</strong> connect Shariah-compliant finance and risk-sharing to viable enterprises.</li>
+<li><strong>LP5, green-economy revenue:</strong> lawful, technically credible mechanisms with safeguards and fair benefit-sharing.</li>
 </ol>
-<div class="note"><strong>Recommended decision.</strong> Use IEDS as the integrating strategy, while retaining the specific contributions of HEDS, IFES and GEMS as mutually reinforcing growth engines. Implement through readiness-based phases and test causal assumptions through MEL.</div>
+<div class="note"><strong>Recommended decision.</strong> Use IEDS as the integrating strategy, keep HEDS, IFES and GEMS as mutually reinforcing growth engines, implement in readiness-based phases and test the causal assumptions through MEL (<a href="Chapter3.html#ch3-b-3">Chapter 3, Section B.3</a>).</div>
 </section>
-<section class="sheet" data-group="Executive Summary" data-title="BSC: Strategy and Investment Roadmap" id="executive-summary-4">
-<h1 class="prelim-title" tabindex="-1">BSC: Strategy and Investment Roadmap</h1>
-<p>The Balanced Scorecard translates IEDS into linked objectives, measures, initiatives and review routines. The causal logic runs from <strong>Learning and Growth</strong> to <strong>Internal Process</strong>, then to <strong>Stakeholder</strong> outcomes and <strong>Financial</strong> results. The four perspectives are interdependent; weights shown in Chapter 5 are proposed management weights and do not replace the definitions and validation rules in Chapter 4.</p>
-<table>
-<caption>Selected high-impact objectives, measures and 2035 ambitions</caption>
-<thead><tr><th>Perspective</th><th>Strategic objective</th><th>Strategic measure / KPI</th><th>2035 ambition in the report</th></tr></thead>
+<section class="sheet" data-group="Executive Summary" data-title="Balanced Scorecard" id="executive-summary-4">
+<h1 class="prelim-title" tabindex="-1">Balanced Scorecard: From Strategy to Measures</h1>
+<p>The Balanced Scorecard translates IEDS into linked objectives, measures, initiatives and review routines (<a href="Chapter5.html">Chapter 5</a>). Its causal logic runs from <strong>Learning and Growth</strong> to <strong>Internal Process</strong>, then to <strong>Stakeholder</strong> outcomes and <strong>Financial</strong> results. The weights are proposed management weights; they do not replace the indicator definitions and validation rules in Chapter 4. Table ES-4 shows selected objectives and their 2035 ambitions.</p>
+<table class="apa">
+<caption data-label="Table ES-4"><span class="apa-num">Table ES-4</span><span class="apa-title">Selected Objectives, Measures and 2035 Ambitions by Perspective</span></caption>
+<thead><tr><th>Perspective</th><th>Strategic objectives</th><th>Measures</th><th>2035 ambition</th></tr></thead>
 <tbody>
-<tr><td><strong>Financial (30%)</strong></td><td>Increase investment; grow the regional economy; expand exports; activate green revenue; mobilise Islamic finance</td><td>Annual investment approvals; GRDP; exports; verified green-economy revenue; Islamic banking assets</td><td>₱15B+ annual approvals; ₱550B+ GRDP; ₱40B+ exports; ₱500M annual green revenue; ₱20B+ Islamic banking assets</td></tr>
-<tr><td><strong>Stakeholder (25%)</strong></td><td>Strengthen investor experience; empower MSMEs; reduce poverty; widen access and quality employment</td><td>Investor satisfaction; valid halal certificates; poverty incidence; jobs from investment-approved firms; financial inclusion</td><td>8.0+/10 satisfaction; 5,000+ halal-certified MSMEs; poverty below 20%; 20,000+ jobs as a roadmap-level aspiration</td></tr>
-<tr><td><strong>Internal Process (25%)</strong></td><td>Streamline facilitation; strengthen certification; improve infrastructure delivery; coordinate investment readiness</td><td>Business registration time; verified certification/recognition milestones; budget execution; PAP readiness and delivery</td><td>Digital, one-day registration ambition; recognised standards pathway; budget execution above 90%; project-specific readiness gates</td></tr>
-<tr><td><strong>Learning and Growth (20%)</strong></td><td>Build sector expertise; strengthen staff capability; foster digital services and institutional learning</td><td>Trained/certified staff; digital services deployed; data quality and review-cycle compliance</td><td>100+ halal certification officers; 80% of relevant staff trained or certified; 20+ digital services, all subject to target and baseline verification</td></tr>
+<tr><td><strong>Financial (30%)</strong></td><td>Increase investment; grow the regional economy; expand exports; activate green revenue; mobilise Islamic finance</td><td>Annual investment approvals; GRDP; exports; verified green-economy revenue; Islamic banking assets</td><td>₱15B+ approvals a year; ₱550B+ GRDP; ₱40B+ exports; ₱500M green revenue a year; ₱20B+ Islamic banking assets</td></tr>
+<tr><td><strong>Stakeholder (25%)</strong></td><td>Improve the investor experience; strengthen MSMEs; reduce poverty; widen access to quality employment</td><td>Investor satisfaction; valid halal certificates; poverty incidence; jobs in firms with approved investments; financial inclusion</td><td>8.0+/10 satisfaction; 5,000+ halal-certified MSMEs; poverty target to be recalibrated (12.8% in 2025 against below 20%); 20,000+ jobs</td></tr>
+<tr><td><strong>Internal Process (25%)</strong></td><td>Streamline facilitation; strengthen certification; improve infrastructure delivery; coordinate investment readiness</td><td>Business registration time; certification and recognition milestones; budget execution; PAP readiness and delivery</td><td>One-day digital registration; a recognised standards pathway; budget execution above 90%; project readiness gates</td></tr>
+<tr><td><strong>Learning and Growth (20%)</strong></td><td>Build sector expertise; strengthen staff capability; develop digital services and institutional learning</td><td>Trained or certified staff; digital services deployed; data quality and review-cycle compliance</td><td>100+ halal certification officers; 80% of relevant staff trained or certified; 20+ digital services</td></tr>
 </tbody></table>
-<div class="callout"><strong>Performance discipline.</strong> Distinguish investment approvals from realised investment, announced jobs from sustained jobs, certificate counts from active valid certificates, and budget execution from physical completion. Assign every KPI an owner, definition, unit, baseline year, territorial coverage, reporting cycle, validation source and a record of revisions.</div>
-<h2>From objectives to portfolio execution</h2>
-<p>Each strategic measure should connect to an identifiable programme, activity or project (PAP), with a responsible owner, dependencies, financing status, safeguards, timetable and verifiable milestones. The scorecard is a management tool: it supports decisions and learning but does not prove causal effects merely because indicators move together.</p>
+<p class="apa-note"><em>Note.</em> Percentages are the proposed BSC causal weights (<a href="Chapter5.html#ch5-f">Chapter 5, Section F</a>). All ambitions remain subject to baseline and target verification. PAP = programme, activity and project.</p>
+<div class="callout"><strong>Performance discipline.</strong> Keep approvals distinct from realised investment, announced jobs from sustained jobs, certificate counts from active valid certificates, and budget execution from physical completion. Give every KPI an owner, definition, unit, baseline year, territorial coverage, reporting cycle, validation source and revision record.</div>
+<h2>From Objectives to Portfolio Execution</h2>
+<p>Each measure should connect to an identifiable programme, activity or project with a responsible owner, dependencies, financing status, safeguards, timetable and verifiable milestones. The scorecard supports decisions and learning; indicators that move together do not by themselves prove a causal effect.</p>
 </section>
-  <section class="sheet" data-group="Executive Summary" data-title="The BIRD Growth Strategy" id="growth-strategy">
+<section class="sheet" data-group="Executive Summary" data-title="The BIRD Growth Strategy" id="growth-strategy">
 <h1 class="prelim-title" tabindex="-1">The BIRD Growth Strategy</h1>
-<p>The growth strategy connects the BEIE clusters and five strategic growth engines through a common investment logic: build enabling conditions, strengthen productive value chains, connect firms to finance and markets, and govern delivery through evidence and accountability. The engines reinforce one another; they are not competing standalone strategies.</p>
-<figure class="section-figure">
-<img src="https://asilvainnovations.github.io/BIRD-2026-2035/public/assets/Growth_Strategy_in_Dashboard.png" alt="BIRD 2026-2035 Growth Strategy Framework showing strategic pillars, investment pathways, balanced scorecard architecture, growth drivers, and long-term economic transformation outcomes for BARMM." loading="lazy" decoding="async"/>
-<figcaption>Figure: BIRD 2026–2035 Growth Strategy Framework. Use this strategic view alongside the KPI definitions in Chapter 4 and the Balanced Scorecard in Chapter 5.</figcaption>
+<p>The growth strategy connects the BEIE clusters and five growth engines through one investment logic: build enabling conditions, strengthen productive value chains, connect firms to finance and markets, and govern delivery through evidence and accountability. Figure ES-3 shows how the parts fit together. The engines reinforce one another; they are not competing strategies.</p>
+<figure class="apa-figure" id="fig-es-3">
+<figcaption data-label="Figure ES-3"><span class="apa-num">Figure ES-3</span><span class="apa-title">The BIRD 2026–2035 Growth Strategy Framework</span></figcaption>
+<img src="../assets/Growth_Strategy_in_Dashboard.png" alt="Framework diagram of the BIRD growth strategy linking strategic pillars, investment pathways, the Balanced Scorecard architecture, growth drivers and long-term economic transformation outcomes for BARMM." width="1702" height="932" loading="lazy" decoding="async">
+<p class="apa-note"><em>Note.</em> A strategic overview; detailed objectives, measures and responsibilities are in Chapters 3–6. Read it with the KPI definitions in Chapter 4 and the Balanced Scorecard in Chapter 5.</p>
 </figure>
 <div class="option-grid">
-<div class="option-card"><strong>1. Halal Economy</strong><span>Strengthen certification integrity, standards, traceability, compliant processing, skills and access to regional and international markets. Link MSME support to buyer requirements and verified demand.</span></div>
-<div class="option-card"><strong>2. Agro-Industrial Development</strong><span>Increase value addition in agriculture, fisheries and other eligible local products through storage, cold chain, processing, quality systems, producer organisation and resilient supply chains.</span></div>
-<div class="option-card"><strong>3. Green Economy</strong><span>Develop renewable energy, sustainable production and lawful ecosystem-service opportunities where technical integrity, environmental safeguards, community participation and benefit-sharing are demonstrable.</span></div>
-<div class="option-card"><strong>4. Infrastructure and Connectivity</strong><span>Prioritise enabling investments in energy, transport, logistics, digital connectivity and climate-resilient infrastructure that remove binding constraints on productive activity.</span></div>
-<div class="option-card"><strong>5. Islamic Finance and Investment Promotion</strong><span>Improve access to Shariah-compliant finance, risk-sharing and capital mobilisation through regulated institutions; strengthen investor intelligence, facilitation, aftercare and project readiness.</span></div>
-<div class="option-card"><strong>One integrated system</strong><span>All five engines depend on ethical governance, skills, market demand, reliable data and coordinated implementation. Their contribution should be measured by real outcomes, not activity counts alone.</span></div>
+<div class="option-card"><strong>1. Halal economy</strong><span>Certification integrity, standards, traceability, compliant processing, skills and access to regional and international markets, with MSME support linked to buyer requirements.</span></div>
+<div class="option-card"><strong>2. Agro-industrial development</strong><span>More value addition in agriculture and fisheries through aggregation, storage, cold chain, processing, quality systems and producer organisation.</span></div>
+<div class="option-card"><strong>3. Green economy</strong><span>Renewable energy, sustainable production and lawful ecosystem-service revenue where technical integrity, safeguards, community participation and benefit-sharing can be shown.</span></div>
+<div class="option-card"><strong>4. Infrastructure and connectivity</strong><span>Energy, transport, logistics, digital and climate-resilient infrastructure that removes the binding constraints on every other engine.</span></div>
+<div class="option-card"><strong>5. Islamic finance and investment promotion</strong><span>Shariah-compliant finance, risk-sharing and blended capital through regulated institutions, with better investor intelligence, facilitation, aftercare and project readiness.</span></div>
+<div class="option-card"><strong>How the engines connect</strong><span>Infrastructure and skills enable reliable supply; agro-industry and halal assurance turn supply into differentiated products; green practices protect the resource base; finance and facilitation turn a credible pipeline into operating enterprises.</span></div>
 </div>
-<div class="note"><strong>Delivery principle.</strong> Prioritise projects by readiness, developmental contribution, risk, climate and conflict sensitivity, local value capture, market potential and public affordability. No sector label alone makes a project bankable or eligible for public support.</div>
+<div class="note"><strong>Delivery principle.</strong> Prioritise projects by readiness, development contribution, risk, climate and conflict sensitivity, local value capture, market potential and public affordability. A sector label alone does not make a project bankable or eligible for public support.</div>
 </section>
-<section class="sheet" data-group="Executive Summary" data-title="The 2035 Vision and Implementation Roadmap" id="executive-summary-5">
-<h1 class="prelim-title" tabindex="-1">The 2035 Vision and Implementation Roadmap</h1>
-<h2>The 2035 vision: prosperity that is productive, inclusive and resilient</h2>
-<div class="keys kpi-counters">
-<div><b data-count="550" data-prefix="₱" data-suffix="B+">₱550B+</b><span>GRDP ambition by 2035; price basis and series require verification</span></div>
-<div><b data-count="20000" data-suffix="+">20,000+</b><span>Jobs associated with investment-led growth; define direct/indirect and sustained jobs</span></div>
-<div><b data-count="15" data-prefix="₱" data-suffix="B+/year">₱15B+/year</b><span>Annual investment approvals; approvals are not realised investment</span></div>
-<div><b data-count="20" data-suffix="%">20%</b><span>Poverty incidence ambition: below 20%; confirm consistent measure and official series</span></div>
-<div><b data-count="40" data-prefix="₱" data-suffix="B+">₱40B+</b><span>Total exports ambition; source, scope and valuation basis to be confirmed</span></div>
-<div><b data-count="500" data-prefix="₱" data-suffix="M/year">₱500M/year</b><span>Verified green-economy revenue ambition, net of applicable costs and safeguards</span></div>
-</div>
-<p>These figures are <strong>strategic ambitions in the current report</strong>, not independently verified forecasts or adopted statutory targets. Chapter 4’s calibrated headline indicators additionally include 5,000+ halal-certified MSMEs, a household electrification ambition of 90% by 2035 and broadband connectivity of 85%, with indicator definitions and baselines subject to source-owner verification. Renewable-energy share, access to electricity and investment approvals are different measures and must not be conflated.</p>
-<h2>Three-phase implementation roadmap</h2>
-<div class="phase"><b>Phase 1 — Activate and establish foundations (2026–2028) · ₱35–45B indicative</b><p><strong>Purpose:</strong> remove binding constraints and establish credible delivery conditions.</p><p><strong>Priorities:</strong> institutional and legal coordination; verified baselines; project preparation; investor service and aftercare; halal standards readiness; priority energy, transport and digital dependencies; capability and safeguards.</p><p><strong>Expected outcome:</strong> a validated PAP pipeline, clear ownership, reliable reporting and projects that meet documented readiness gates.</p></div>
-<div class="phase"><b>Phase 2 — Scale productive value chains (2029–2031) · ₱50–65B indicative</b><p><strong>Purpose:</strong> scale investment only when enabling conditions, demand and project viability are verified.</p><p><strong>Priorities:</strong> agro-industrial processing, halal value chains, cold chain and logistics, green-economy pilots that meet requirements, Islamic finance, export readiness and market links.</p><p><strong>Expected outcome:</strong> more productive enterprises, better market access and measurable value addition from projects that demonstrate performance.</p></div>
-<div class="phase"><b>Phase 3 — Consolidate and integrate globally (2032–2035) · ₱35–50B indicative</b><p><strong>Purpose:</strong> deepen proven capability and embed institutional continuity.</p><p><strong>Priorities:</strong> higher-value exports, reliable cross-border market links, institutionalised facilitation, sound green revenue pathways, financial inclusion and independent outcome review.</p><p><strong>Expected outcome:</strong> stronger economic resilience, a more competitive investment ecosystem and a successor agenda shaped by evaluation findings.</p></div>
-<div class="note"><strong>Phase-date consistency.</strong> This document uses the canonical Chapter 6 sequencing: 2026–2028, 2029–2031 and 2032–2035. Phase boundaries should be changed only through a controlled cross-chapter revision.</div>
+<section class="sheet" data-group="Executive Summary" data-title="Implementation Roadmap" id="executive-summary-5">
+<h1 class="prelim-title" tabindex="-1">Three-Phase Implementation Roadmap</h1>
+<p>Chapter 6 turns the strategy into a phased programme and project pipeline (<a href="Chapter6.html#ch6-3">Chapter 6, Section C</a>). The phase envelopes below sum to the indicative ₱120–160 billion public catalytic envelope.</p>
+<div class="phase"><b>Phase 1: Foundation Building (2026–2028) · ₱35–45B indicative</b><p><strong>Purpose:</strong> remove binding constraints and establish the foundations and enabling conditions for delivery.</p><p><strong>Priorities:</strong> legal and institutional coordination; verified baselines and a common project pipeline; project preparation; investor services and aftercare; halal standards readiness; priority energy, transport and digital dependencies; capability and safeguards.</p><p><strong>Expected outcome:</strong> a validated pipeline of programmes, activities and projects, clear ownership, reliable reporting and projects that pass documented readiness gates.</p></div>
+<div class="phase"><b>Phase 2: Acceleration (2029–2031) · ₱50–65B indicative</b><p><strong>Purpose:</strong> value addition and market formation, scaled only where enabling conditions, demand and viability are verified.</p><p><strong>Priorities:</strong> halal and agro-industrial processing, cold chain and logistics, green-economy projects that meet requirements, Islamic finance, industry-aligned skills, export readiness and market links.</p><p><strong>Expected outcome:</strong> more operating firms, stronger local sourcing, better market access and measurable value addition.</p></div>
+<div class="phase"><b>Phase 3: Consolidation and Global Integration (2032–2035) · ₱35–50B indicative</b><p><strong>Purpose:</strong> consolidate competitive production systems and connect them to domestic, ASEAN, OIC and BIMP-EAGA markets.</p><p><strong>Priorities:</strong> proven exporters and tourism offers, cross-border supply chains, retention and reinvestment, sound green revenue, financial inclusion and independent outcome review.</p><p><strong>Expected outcome:</strong> stronger economic resilience, a more competitive investment ecosystem and a successor agenda shaped by evaluation.</p></div>
+<div class="note"><strong>Readiness gates.</strong> The start of a phase does not authorise its projects. Scale-up depends on verified delivery, project preparation, safeguards, financing, procurement readiness and annual budget decisions. Phase boundaries change only through a controlled revision across all chapters.</div>
 </section>
 <section class="sheet" data-group="Executive Summary" data-title="Investment Requirements and MEL" id="executive-summary-6">
 <h1 class="prelim-title" tabindex="-1">Investment Requirements and Monitoring, Evaluation and Learning</h1>
-<h2>Investment requirements: catalyse, do not overstate</h2>
+<h2>Investment Requirements: Catalyse, Do Not Overstate</h2>
 <div class="keys">
-<div><b>₱120–160B</b><span>Indicative public catalytic envelope across 2026–2035</span></div>
-<div><b>₱0.99–1.13T</b><span>Estimated total investment needed under the report’s capital-output scenario</span></div>
-<div><b>6–9×</b><span>Indicative leverage objective for each peso of public catalytic capital</span></div>
-<div><b>3.5–4.0</b><span>Assumed incremental capital-output ratio (ICOR); a planning assumption</span></div>
+<div><b>₱120–160B</b><span>Indicative public catalytic envelope, 2026–2035</span></div>
+<div><b>₱0.99–1.13T</b><span>Total investment needed under the capital–output scenario</span></div>
+<div><b>About 6–9×</b><span>Total requirement relative to the public envelope</span></div>
+<div><b>3.5–4.0</b><span>Assumed incremental capital–output ratio (ICOR)</span></div>
 </div>
-<p>The report’s ₱120–160 billion public catalytic envelope is indicative and phased at ₱35–45 billion, ₱50–65 billion and ₱35–50 billion. The wider ₱0.99–1.13 trillion requirement is derived from an assumed capital-output ratio of 3.5–4.0 and the five-province path to ₱550B (Table 7.6); it is not a list of committed projects, a forecast with guaranteed returns or an approved financing package. The report’s indicative financing scenario allocates potential sources across BARMM public resources, national programmes, development and climate finance, and private, PPP and Islamic finance. Shares must only be reported as financing secured when supported by appropriations, signed agreements or documented commitments.</p>
-<table>
-<caption>Financing pathways and controls</caption>
+<p>The total requirement of ₱0.99–1.13 trillion applies an ICOR of 3.5–4.0 to the ₱283.4 billion gap between the 2025 five-province GRDP (₱266.59 billion) and the ₱550 billion target, at constant 2018 prices (<a href="Chapter7.html#ch7-c3">Chapter 7, Section E.3</a>). Earlier drafts gave ₱1.55–1.77 trillion, which implied a larger output gain than the five-province series supports. The public envelope is therefore about one-sixth to one-ninth of the total: national programmes, development finance and private capital must supply the rest. None of these figures is a list of committed projects, a forecast of returns or an approved financing package. Chapter 6 sets out an illustrative mix (BARMM 35%, national programmes 25%, official development assistance and climate finance 30%, and private, PPP and Islamic finance 10%), which may be reported as secured only when backed by appropriations or signed agreements (<a href="Chapter6.html#ch6-3-4">Chapter 6, Section C.4</a>). Table ES-5 sets out the controls.</p>
+<table class="apa">
+<caption data-label="Table ES-5"><span class="apa-num">Table ES-5</span><span class="apa-title">Financing Pathways and the Controls Required Before Counting Them</span></caption>
 <thead><tr><th>Pathway</th><th>Potential contribution</th><th>Required control before counting</th></tr></thead>
 <tbody>
 <tr><td>Public sector</td><td>Foundational infrastructure, institutional capability, project preparation and public goods.</td><td>Approved appropriations, fiscal-space assessment, procurement and implementation authority.</td></tr>
-<tr><td>Private sector</td><td>Productive assets, processing, logistics, services, tourism and enterprise investment.</td><td>Documented investor commitments, feasibility, market demand and safeguards; separate approvals from realised capital.</td></tr>
-<tr><td>Development financing</td><td>Technical assistance, concessional finance, climate and resilience funding where eligible.</td><td>Formal programme eligibility, signed financing instruments, agreed co-financing and reporting arrangements.</td></tr>
-<tr><td>Public–private partnerships (PPPs)</td><td>Risk allocation and delivery for eligible infrastructure and service investments.</td><td>Legal authority, value-for-money and fiscal-risk assessment, procurement and contract approval.</td></tr>
-<tr><td>Islamic finance</td><td>Shariah-compliant financing and risk-sharing for eligible enterprises and investments.</td><td>Regulatory compliance, licensed providers, commercial viability and transparent risk allocation.</td></tr>
+<tr><td>Private sector</td><td>Productive assets, processing, logistics, services, tourism and enterprise investment.</td><td>Documented investor commitments, feasibility, demand and safeguards; approvals kept separate from realised capital.</td></tr>
+<tr><td>Development finance</td><td>Technical assistance, concessional finance, and climate and resilience funding where eligible.</td><td>Programme eligibility, signed financing instruments, agreed co-financing and reporting arrangements.</td></tr>
+<tr><td>Public–private partnerships (PPPs)</td><td>Risk allocation and delivery for eligible infrastructure and services.</td><td>Legal authority, value-for-money and fiscal-risk assessment, procurement and contract approval.</td></tr>
+<tr><td>Islamic finance</td><td>Shariah-compliant finance, takaful, waqf and risk-sharing for eligible enterprises.</td><td>Regulatory compliance, licensed providers, commercial viability and transparent risk allocation.</td></tr>
 </tbody></table>
-<h2>Monitoring, evaluation and learning (MEL)</h2>
-<p>MEL links strategy to implementation and institutional learning. It should report not only money spent and activities completed, but also whether the programme is removing constraints, changing service quality, increasing productive capacity and delivering outcomes. The BSC gives decision-makers a causal structure; Chapter 4 defines indicators and calibration; Chapter 6 specifies reviews and controls; Chapter 7 addresses policy and institutional continuity.</p>
+<p class="apa-note"><em>Note.</em> Avoid double-counting public commitments, private investment and approvals.</p>
+<h2>Monitoring, Evaluation and Learning (MEL)</h2>
+<p>MEL links strategy to delivery and learning. It should report whether constraints are being removed, service quality is changing and productive capacity is rising, not only what was spent and done. Table ES-6 sets out the routine.</p>
 <div class="chain" aria-label="MEL learning loop"><span>Measure</span><span aria-hidden="true">→</span><span>Learn</span><span aria-hidden="true">→</span><span>Adapt</span><span aria-hidden="true">→</span><span>Improve</span><span aria-hidden="true">→</span><span>Scale</span></div>
-<table>
-<caption>Core MEL discipline</caption>
+<table class="apa">
+<caption data-label="Table ES-6"><span class="apa-num">Table ES-6</span><span class="apa-title">The Core MEL Routine</span></caption>
 <thead><tr><th>Step</th><th>Management question</th><th>Evidence and response</th></tr></thead>
 <tbody>
-<tr><td>Measure</td><td>What has changed against the approved baseline and target?</td><td>Verified KPI and PAP records, provenance, date, territory and definition.</td></tr>
-<tr><td>Learn</td><td>What explains the change or variance?</td><td>Root-cause analysis of delivery, finance, dependency, data quality and external shocks.</td></tr>
-<tr><td>Adapt</td><td>Which response is justified and by whom?</td><td>Options appraisal, impact on other perspectives, legal authority and stakeholder considerations.</td></tr>
-<tr><td>Improve</td><td>Was the corrective action implemented and effective?</td><td>Named owner, due date, decision log and follow-up verification.</td></tr>
-<tr><td>Scale</td><td>Is the intervention effective, affordable, lawful and replicable?</td><td>Evidence of outcomes, costs, safeguards and readiness before scale-up decisions.</td></tr>
+<tr><td>Measure</td><td>What has changed against the approved baseline and target?</td><td>Verified KPI and PAP records with provenance, date, territory and definition.</td></tr>
+<tr><td>Learn</td><td>What explains the change or variance?</td><td>Root-cause analysis of delivery, finance, dependencies, data quality and external shocks.</td></tr>
+<tr><td>Adapt</td><td>Which response is justified, and who decides?</td><td>Options appraisal, effects on other perspectives, legal authority and stakeholder considerations.</td></tr>
+<tr><td>Improve</td><td>Was the corrective action taken, and did it work?</td><td>Named owner, due date, decision log and follow-up verification.</td></tr>
+<tr><td>Scale</td><td>Is the intervention effective, affordable, lawful and replicable?</td><td>Evidence of outcomes, costs, safeguards and readiness before scale-up.</td></tr>
 </tbody></table>
-<p class="src">Illustrative review cadence in Chapter 6: monthly operational pipeline review where data allow; quarterly KPI and delivery review; twice-yearly cross-cluster and territorial review; annual performance and investment programming; a 2030 mid-term review; and a 2035 terminal evaluation.</p>
-<div class="callout"><strong>Data integrity rule.</strong> Keep official statistics, administrative records, stakeholder survey findings and management targets distinguishable. Correlation is not proof of causation. Where evidence is unavailable, publish the gap and assign responsibility for closing it.</div>
+<p class="apa-note"><em>Note.</em> Review cadence (<a href="Chapter6.html#ch6-6-2">Chapter 6, Section F.2</a>): monthly pipeline review where data allow; quarterly KPI and delivery review; twice-yearly cross-cluster and territorial review; annual performance and investment programming; a 2030 mid-term review; and a 2035 terminal evaluation.</p>
+<div class="callout"><strong>Data integrity rule.</strong> Keep official statistics, administrative records, survey findings and management targets distinguishable. Missing observations are not zeros, and correlation is not causation. Where evidence is unavailable, publish the gap and assign responsibility for closing it.</div>
 </section>
 <section class="sheet" data-group="Executive Summary" data-title="Why This Matters" id="executive-summary-7">
 <h1 class="prelim-title" tabindex="-1">Why This Matters</h1>
-<h2>What success should look like in 2035</h2>
-<p>Success is not a single headline number. It is a Bangsamoro investment ecosystem in which enterprises can grow, public institutions can deliver, communities participate in the gains of development, and the economy becomes more diversified and resilient.</p>
+<h2>What Success Should Look Like in 2035</h2>
+<p>Success is not a single headline number. It is an investment ecosystem in which enterprises can grow, public institutions can deliver, communities share in the gains, and the economy becomes more diversified and resilient.</p>
 <div class="option-grid">
-<div class="option-card"><strong>Prosperous communities</strong><span>More decent and sustained work, higher local value capture, stronger MSMEs and wider access to productive opportunity across provinces, islands and municipalities.</span></div>
-<div class="option-card"><strong>Competitive industries</strong><span>Halal and agro-industrial enterprises that meet standards, add value locally, connect to reliable logistics and win repeat business in domestic and international markets.</span></div>
-<div class="option-card"><strong>Ethical and accountable governance</strong><span>Transparent facilitation, clear decision rights, lawful public spending, credible data and effective routes to resolve investor and community concerns.</span></div>
-<div class="option-card"><strong>A resilient economy</strong><span>Infrastructure and production systems better able to absorb climate and market shocks, with natural assets managed for long-term public and community benefit.</span></div>
-<div class="option-card"><strong>Inclusive development</strong><span>Women, young people, Indigenous Peoples, conflict-affected communities and underserved localities have fairer routes into skills, finance, enterprise and decent employment.</span></div>
-<div class="option-card"><strong>Investment leadership</strong><span>A reputation built on dependable information, project readiness, responsible investors, effective aftercare and measurable results—not promotional claims alone.</span></div>
+<div class="option-card"><strong>Prosperous communities</strong><span>More decent and sustained work, more local value capture, stronger MSMEs and wider access to opportunity across provinces, islands and municipalities.</span></div>
+<div class="option-card"><strong>Competitive industries</strong><span>Halal and agro-industrial enterprises that meet standards, add value locally, use reliable logistics and win repeat business at home and abroad.</span></div>
+<div class="option-card"><strong>Ethical and accountable governance</strong><span>Transparent facilitation, clear decision rights, lawful public spending, credible data and fair routes to resolve investor and community concerns.</span></div>
+<div class="option-card"><strong>A resilient economy</strong><span>Infrastructure and production systems that absorb climate and market shocks, with natural assets managed for long-term public benefit.</span></div>
+<div class="option-card"><strong>Inclusive development</strong><span>Women, young people, Indigenous Peoples, conflict-affected communities and underserved localities with fairer routes into skills, finance, enterprise and employment.</span></div>
+<div class="option-card"><strong>Investment leadership</strong><span>A reputation built on dependable information, project readiness, responsible investors, effective aftercare and measurable results.</span></div>
 </div>
-<figure class="section-figure logic-figure" aria-label="BIRD investment roadmapping logic diagram">
-<img src="../assets/Investment_Roadmapping_logic.png" alt="BIRD investment roadmapping logic linking evidence, ecosystem diagnosis, strategic choice, key performance indicators, implementation programmes, monitoring, learning and reinvestment" loading="lazy" decoding="async"/>
-<figcaption>The BIRD logic chain: evidence informs the diagnosis; the diagnosis informs strategy; strategy and measures guide implementation; MEL supports learning and accountable adaptation.</figcaption>
+<p>Figure ES-4 summarises the logic that connects the report’s chapters.</p>
+<figure class="apa-figure" id="fig-es-4">
+<figcaption data-label="Figure ES-4"><span class="apa-num">Figure ES-4</span><span class="apa-title">The BIRD Investment Roadmapping Logic</span></figcaption>
+<img src="../assets/Investment_Roadmapping_logic.png" alt="Diagram of the BIRD investment roadmapping logic linking evidence, ecosystem diagnosis, strategic choice, key performance indicators, implementation programmes, monitoring, learning and reinvestment." width="1658" height="898" loading="lazy" decoding="async">
+<p class="apa-note"><em>Note.</em> Evidence informs the diagnosis; the diagnosis informs the strategy; the strategy and its measures guide implementation; and MEL supports learning and accountable adaptation.</p>
 </figure>
-<h2>The decisions that matter now</h2>
+<h2>The Decisions That Matter Now</h2>
 <ol class="plain">
-<li><strong>Confirm institutional ownership.</strong> Agree decision rights, coordination arrangements and roles for MTIT–Bureau of Investments, participating agencies and local government partners.</li>
-<li><strong>Validate the evidence base.</strong> Reconcile territorial and price bases; confirm baselines, definitions, source owners and target approval status.</li>
+<li><strong>Confirm institutional ownership.</strong> Agree decision rights, coordination arrangements and the roles of MTIT, BOI-MTIT, participating agencies and local governments.</li>
+<li><strong>Validate the evidence base.</strong> Reconcile territorial and price bases, recalibrate the poverty target, and confirm baselines, definitions, source owners and approval status.</li>
 <li><strong>Prepare bankable investments.</strong> Prioritise feasibility, demand, finance, safeguards, resilience, local value creation and implementation capacity.</li>
-<li><strong>Sequence public catalytic support.</strong> Make later releases contingent on readiness and verified performance, with transparent records of funding status.</li>
-<li><strong>Review and learn publicly.</strong> Publish progress, limitations, corrective action and evaluation findings to sustain trust and improve the next decisions.</li>
+<li><strong>Sequence public catalytic support.</strong> Release later tranches only on readiness and verified performance, with a transparent record of funding status.</li>
+<li><strong>Review and learn in public.</strong> Publish progress, limitations, corrective actions and evaluation findings.</li>
 </ol>
-<p class="quote"><strong>The ambition for 2035 is a Bangsamoro where ethical leadership, responsible investment and local ingenuity reinforce one another—where growth is not only larger, but more inclusive, more resilient and more widely shared.</strong></p>
+<p class="quote"><strong>The ambition for 2035 is a Bangsamoro where ethical leadership, responsible investment and local ingenuity reinforce one another, and where growth is larger, more inclusive, more resilient and more widely shared.</strong></p>
+</section>
+<section class="sheet" data-group="Executive Summary" data-title="Executive Summary References" id="executive-summary-references">
+<h1 class="prelim-title" tabindex="-1">References</h1>
+<p>Sources for the Executive Summary. Full reference lists appear at the end of each chapter.</p>
+<div class="references-list">
+<p>BIRD Validation Survey. (2026). <em>Consented responses, 3–20 August 2026 (n = 76)</em> [Unpublished raw data]. BOI-MTIT.</p>
+<p>National Electrification Administration. (2023). <em>NEA hopes I-PURE projects will boost Mindanao electrification rate</em>. https://nea.gov.ph</p>
+<p>Philippine Statistics Authority. (2025, June 30). <em>2024 Functional Literacy, Education and Mass Media Survey (FLEMMS): Final results</em> [Press release]. https://psa.gov.ph</p>
+<p>Philippine Statistics Authority. (2026). <em>2025 full-year official poverty statistics of the Philippines</em>. https://psa.gov.ph</p>
+<p>Silva, A. M. (2026). <em>BIRD 2026–2035: The emerging Bangsamoro</em> [Slide deck]. BOI-MTIT. https://asilvainnovations.github.io/BIRD-2026-2035/public/slides.html</p>
+</div>
 <div class="continue no-print"><p><strong>Read the full report</strong><br/>Continue with Chapter 1, then Chapters 2–7 for the full analytical and implementation basis.</p><a class="btn btn-green" href="Chapter1.html">Open Chapter 1</a></div>
 </section>
 </main>
@@ -737,10 +1179,10 @@ td.k{font-weight:700;color:var(--green-900);white-space:nowrap;width:22%}
 <a class="ch" href="Chapter2.html">Chapter 2<small>Context, BEIE Framework and Strategic Diagnostics</small></a>
 <a class="ch" href="Chapter3.html">Chapter 3<small>Strategic Options, Leverage Points and the Roadmap Strategy</small></a>
 <a class="ch" href="Chapter4.html">Chapter 4<small>Metrics, KPI Benchmarking and Calibration</small></a>
-<a class="ch" href="Chapter5.html">Chapter 5<small>Balanced Scorecard, Causal architecture and Execution</small></a>
+<a class="ch" href="Chapter5.html">Chapter 5<small>Balanced Scorecard, Causal Architecture and Execution</small></a>
 <a class="ch" href="Chapter6.html">Chapter 6<small>Implementation, Action and Annual Investment Plan</small></a>
 <a class="ch" href="Chapter7.html">Chapter 7<small>Policy Recommendations and the Way Forward</small></a>
-<a class="ch" href="Indexes.html">Subject Index<small>Navigational index to All Chapters</small></a>
+<a class="ch" href="Indexes.html">Subject Index<small>Navigational index to all chapters</small></a>
 </div>
 </dialog>
 <div aria-live="polite" class="toast" id="toast" role="status"></div>
@@ -974,5 +1416,5 @@ td.k{font-weight:700;color:var(--green-900);white-space:nowrap;width:22%}
   show(indexFromHash(), { replace: true, focus: false });
 })();
 </script>
-<!-- bird-chrome:footer --><footer class="bc-scope bc-footer" role="contentinfo"><div class="bc-fin"><div class="bc-fgrid"><div class="bc-fbrand"><a class="bc-brand" href="https://bird-boi.mtit-barmm.com/" aria-label="BIRD 2026–2035 Investment Roadmap — home"><img class="bc-seal" src="../assets/MTIT-logo-circle.webp" width="38" height="38" alt="" decoding="async" onerror="this.onerror=null;this.src='../assets/MTIT-logo-circle.png'"><span class="bc-word"><strong>BIRD <span>2026–2035</span></strong><small>MTIT · BARMM</small></span></a><p>Bangsamoro Investment Roadmap Development 2026–2035. Prepared for the Bureau of Investments, Ministry of Trade, Investments and Tourism, BARMM.</p><a class="bc-cta" href="https://bird-boi.mtit-barmm.com/platform">Open the Platform</a></div><div class="bc-fcol"><h2>Platform</h2><ul><li><a href="https://bird-boi.mtit-barmm.com/platform">BIRD Strategic Planning Platform</a></li><li><a href="../survey-dashboard.html">Validation survey results</a></li><li><a href="../user-manual.html">Platform user manual</a></li><li><a href="../resources.html">Resource library</a></li><li><a href="../contact.html">Contact us</a></li></ul></div><div class="bc-fcol"><h2>The Report</h2><ul><li><a href="../report/executive-summary.html">Executive Summary</a></li><li><a href="../report/Chapter1.html">Read the report</a></li><li><a href="../report/integrated-report.html">Integrated report</a></li><li><a href="../report/strategic-dashboard.html">Strategic dashboard</a></li><li><a href="../report/Indexes.html">Subject index</a></li></ul></div><div class="bc-fcol"><h2>Strategy</h2><ul><li><a href="../roadmap.html">Investment roadmap</a></li><li><a href="../bangsamoro-investment-roadmap.html">Interactive strategy map</a></li><li><a href="../options.html">Strategy formulation</a></li><li><a href="../action-plan.html">One-year action plan 2026</a></li><li><a href="https://bird-boi.mtit-barmm.com/mel-dashboard" target="_blank" rel="noopener noreferrer" class="bc-ext">Strategy map</a></li><li><a href="../dashboard.html">MEL dashboard</a></li><li><a href="../kpi.html">KPIs and metrics</a></li><li><a href="../ieb.html">BEIE ecosystem framework</a></li><li><a href="../actors-value-network.html">Actors and value network</a></li><li><a href="../bird-territorial-orchestration.html">Territorial orchestration map</a></li></ul></div><div class="bc-fcol"><h2>Provinces</h2><ul><li><a href="../basilan-outlook.html">Basilan</a></li><li><a href="../lanao-delsur-outlook.html">Lanao del Sur</a></li><li><a href="../lds-poa.html">Lanao del Sur · programme of activities</a></li><li><a href="../maguindanao-delnorte-outlook.html">Maguindanao del Norte</a></li><li><a href="../maguindanao-delsur-outlook.html">Maguindanao del Sur</a></li><li><a href="../sga-outlook.html">Special Geographic Area</a></li><li><a href="../tawi-tawi-outlook.html">Tawi-Tawi</a></li><li><a href="../tawi-tawi-validation-workshop.html">Tawi-Tawi validation workshop</a></li></ul></div></div><div class="bc-fbottom"><p>© 2026 Bangsamoro Autonomous Region in Muslim Mindanao · MTIT. Developed by <a href="https://asilvainnovations.com" target="_blank" rel="noopener noreferrer">ASilva Innovations</a>.</p><div class="bc-flegal"><a href="../privacy-policy.html">Privacy</a><a href="../cookie-policy.html">Cookies</a><a href="../terms-of-service.html">Terms</a></div></div></div></footer><!-- /bird-chrome:footer --></body>
+<!-- bird-chrome:footer --><footer class="bc-scope bc-footer" role="contentinfo"><div class="bc-fin"><div class="bc-fgrid"><div class="bc-fbrand"><a class="bc-brand" href="https://bird-boi.mtit-barmm.com/" aria-label="BIRD 2026–2035 Investment Roadmap — home"><img class="bc-seal" src="../assets/MTIT-logo-circle.webp" width="38" height="38" alt="" decoding="async" onerror="this.onerror=null;this.src='../assets/MTIT-logo-circle.png'"><span class="bc-word"><strong>BIRD <span>2026–2035</span></strong><small>MTIT · BARMM</small></span></a><p>Bangsamoro Investment Roadmap Development 2026–2035. Prepared for the Bureau of Investments, Ministry of Trade, Investments and Tourism, BARMM.</p><a class="bc-cta" href="https://bird-boi.mtit-barmm.com/platform">Open the Platform</a></div><div class="bc-fcol"><h2>Platform</h2><ul><li><a href="https://bird-boi.mtit-barmm.com/platform">BIRD Strategic Planning Platform</a></li><li><a href="../survey-dashboard.html">Validation survey results</a></li><li><a href="../user-manual.html">Platform user manual</a></li><li><a href="../resources.html">Resource library</a></li><li><a href="../contact.html">Contact us</a></li></ul></div><div class="bc-fcol"><h2>The Report</h2><ul><li><a href="../report/integrated.html#executive-summary">Executive Summary</a></li><li><a href="../report/Chapter1.html">Read the report</a></li><li><a href="../report/integrated-report.html">Integrated report</a></li><li><a href="../report/strategic-dashboard.html">Strategic dashboard</a></li><li><a href="../report/Indexes.html">Subject index</a></li></ul></div><div class="bc-fcol"><h2>Strategy</h2><ul><li><a href="../roadmap.html">Investment roadmap</a></li><li><a href="../bangsamoro-investment-roadmap.html">Interactive strategy map</a></li><li><a href="../options.html">Strategy formulation</a></li><li><a href="../action-plan.html">One-year action plan 2026</a></li><li><a href="https://bird-boi.mtit-barmm.com/mel-dashboard" target="_blank" rel="noopener noreferrer" class="bc-ext">Strategy map</a></li><li><a href="../dashboard.html">MEL dashboard</a></li><li><a href="../kpi.html">KPIs and metrics</a></li><li><a href="../ieb.html">BEIE ecosystem framework</a></li><li><a href="../actors-value-network.html">Actors and value network</a></li><li><a href="../bird-territorial-orchestration.html">Territorial orchestration map</a></li></ul></div><div class="bc-fcol"><h2>Provinces</h2><ul><li><a href="../basilan-outlook.html">Basilan</a></li><li><a href="../lanao-delsur-outlook.html">Lanao del Sur</a></li><li><a href="../lds-poa.html">Lanao del Sur · programme of activities</a></li><li><a href="../maguindanao-delnorte-outlook.html">Maguindanao del Norte</a></li><li><a href="../maguindanao-delsur-outlook.html">Maguindanao del Sur</a></li><li><a href="../sga-outlook.html">Special Geographic Area</a></li><li><a href="../tawi-tawi-outlook.html">Tawi-Tawi</a></li><li><a href="../tawi-tawi-validation-workshop.html">Tawi-Tawi validation workshop</a></li></ul></div></div><div class="bc-fbottom"><p>© 2026 Bangsamoro Autonomous Region in Muslim Mindanao · MTIT. Developed by <a href="https://asilvainnovations.com" target="_blank" rel="noopener noreferrer">ASilva Innovations</a>.</p><div class="bc-flegal"><a href="../privacy-policy.html">Privacy</a><a href="../cookie-policy.html">Cookies</a><a href="../terms-of-service.html">Terms</a></div></div></div></footer><!-- /bird-chrome:footer --></body>
 </html>
