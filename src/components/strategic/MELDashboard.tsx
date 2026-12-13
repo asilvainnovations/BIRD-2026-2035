@@ -236,7 +236,7 @@ const KPI_IMPORTANCE = [
  * LdS ≈ 29.7%). Do not quote the published shares as current.
  */
 const REGIONAL_TOTALS = {
-  gdpB: 266.59,             // ₱B, 2025, PSA five-province series (report Table 7.6)
+  gdpB: 266.59,             // ₱B, 2025, PSA five-province series (report Table 7-6)
   gdpYear: 2025,
   growthPct: 5.0,           // %, 2025
   gdpPreExclusion2024B: 299.5, // ₱B, 2024, region before Sulu's exclusion — reference only
@@ -268,7 +268,7 @@ const DashboardHeroSection: React.FC<{ onNavigate?: (view: string) => void }> = 
     {
       icon: Target,
       title: 'Strategic MEL Dashboard',
-      desc: 'Monitor the 6 headline KPIs of Chapter 5, Table G.1',
+      desc: 'Monitor the 6 headline KPIs of Chapter 5, Table 5-6',
       color: '#C9A84C',
       view: 'dashboard',
     },

@@ -25,7 +25,6 @@ ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "src" / "data" / "bird" / "corpus.json"
 
 REPORT = [
-    ("executive-summary.html", "Executive Summary"),
     ("integrated.html", "Preliminary pages"),
     ("Chapter1.html", "Chapter 1"),
     ("Chapter2.html", "Chapter 2"),
@@ -134,14 +133,15 @@ def report_passages() -> list[dict]:
         containers = sheets if sheets else soup.select("main section, body > section") or [soup.body]
         for sec in containers:
             stitle = clean(sec.get("data-title") or "")
+            sdoc = "Executive Summary" if sec.get("data-group") == "Executive Summary" else doc
             if SKIP_TITLES.match(stitle or "x") and stitle:
                 continue
-            for title, anchor, text in walk_sections(sec, doc, fname, stitle or doc, sec.get("id")):
+            for title, anchor, text in walk_sections(sec, sdoc, fname, stitle or sdoc, sec.get("id")):
                 if SKIP_TITLES.match(title) or len(text) < 60:
                     continue
                 for i, chunk in enumerate(split_long(text)):
                     out.append({
-                        "kind": "report", "doc": doc, "title": title,
+                        "kind": "report", "doc": sdoc, "title": title,
                         "href": f"/report/{fname}" + (f"#{anchor}" if anchor else ""),
                         "text": chunk,
                     })

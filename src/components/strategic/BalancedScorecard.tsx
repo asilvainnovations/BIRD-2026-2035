@@ -150,7 +150,7 @@ const BIRD_BSC_TEMPLATE_OBJECTS: BSCObjective[] = [
    why nothing done in 2032–35 can rescue a Phase-1 capability failure.
 
    THE FEASIBILITY QUESTION (data/bird/roadmapMath.ts). On the five-province
-   basis adopted in report Table 7.6, GRDP must move ₱266.59B (2025) → ₱550B
+   basis adopted in report Table 7-6, GRDP must move ₱266.59B (2025) → ₱550B
    (2035): ~7.5% a year against 5.0% growth in 2025. At that rate BARMM lands at
    ~₱434B — a ~₱116B shortfall. ΔGRDP ~₱283B against a ₱140B public envelope
    implies a public-capital ICOR of ~0.49, against the 3.5–4.0 the report

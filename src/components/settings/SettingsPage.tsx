@@ -241,7 +241,7 @@ const SettingsPage: React.FC = () => {
                   the provincial outlooks and the data register. Nothing is sent to an outside AI service, and it works offline.
                 </p>
                 <p>
-                  Figures come from the report’s canonical data register (Table 7.6). Suggestions are the report’s own
+                  Figures come from the report’s canonical data register (Table 7-6). Suggestions are the report’s own
                   survey-scored SWOT factors, TOWS options, BSC objectives and KPIs, and Phase 1 PAPs, matched to your plan.
                 </p>
                 <p>There is nothing to configure.</p>

@@ -66,7 +66,7 @@ const ACTION_ICONS: Record<string, typeof Plus> = {
         Global Integration    2032–2035   ₱35–50B    ₱10.6B/yr
 
    THE CENTRAL FINDING — capital efficiency (figures from data/bird/roadmapMath.ts):
-     On the PSA five-province basis adopted in Table 7.6, GRDP must move
+     On the PSA five-province basis adopted in Table 7-6, GRDP must move
      ₱266.59B (2025) → ₱550B (2035) = ~7.5% a year, against 5.0% growth in
      2025. At that rate BARMM lands at ~₱434B — a ~₱116B shortfall.
 
@@ -78,7 +78,7 @@ const ACTION_ICONS: Record<string, typeof Plus> = {
      internally consistent only if it crowds in private and FDI capital at
      roughly 6x public spend. Approvals rising ₱5.0B (2025) → ₱15B (2035) at
      ~11.6% a year add ~₱96B cumulative — still far short, which is why the
-     report flags the investment requirement for reconciliation (Table 7.6).
+     report flags the investment requirement for reconciliation (Table 7-6).
 
    THE BINDING CONSTRAINT — absorption:
      Infra budget execution is 80% (kpis.ts baseline, target 90%). At 80%,
@@ -354,7 +354,7 @@ export function ActivityTimeline() {
             roadmap is internally consistent only if investment approvals compound at{' '}
             {ROADMAP_MATH.approvalsCAGR}% a year and crowd in roughly {ROADMAP_MATH.crowdInMultiple}x public spend.
             Approvals on that path add only ~₱{ROADMAP_MATH.approvalsCumulative}B, so the investment requirement is
-            still under reconciliation (report Table 7.6). Every milestone below is a test of that assumption.
+            still under reconciliation (report Table 7-6). Every milestone below is a test of that assumption.
           </p>
 
           <div className="rounded-lg border border-amber-500/30 bg-amber-500/[0.07] p-3">
