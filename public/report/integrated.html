@@ -110,8 +110,12 @@ ul.plain li{margin-bottom:1.6mm}
 .message{border-left:4px solid var(--gold);background:var(--mist);padding:5mm 6mm;margin:4mm 0;position:relative;overflow:hidden}
 .message h3{margin-top:0}
 .message .sig{margin-top:4mm;font-weight:600;color:var(--green-900);text-align:left}
-.message-head{display:flex;align-items:center;gap:5mm;margin:0 0 3mm;min-height:29mm}
-.message-head .portrait{width:27mm;height:27mm;flex:0 0 27mm;border-radius:50%;object-fit:cover;object-position:center 25%;border:2px solid #fff;outline:2px solid var(--gold);box-shadow:0 3px 12px rgba(10,61,46,.15);background:#fff}
+.message .salutation{margin:0 0 2.5mm;color:var(--green-900)}
+.message .sig-space{clear:both;height:14mm;width:62mm;border-bottom:.6pt solid #8a9a92;margin:5mm 0 1.5mm}
+.message .sig-space+.sig{margin-top:0}
+.message .closing{margin-top:3mm;color:var(--green-900);letter-spacing:.01em}
+.message-head{display:block;margin:0 0 3mm}.message-head .message-role{padding-top:1mm}
+.message-head .portrait{float:right;width:42mm;height:42mm;margin:-1mm 0 2mm 6mm;border-radius:50%;object-fit:cover;background:transparent;shape-outside:circle(50%);shape-margin:2.5mm;filter:drop-shadow(0 3px 8px rgba(10,61,46,.22))}
 .message-head .message-role{min-width:0}
 .message-head h3{margin:0 0 1.5mm}
 .message-head .office-label{font-family:'Roboto Condensed',sans-serif;font-size:8.5pt;letter-spacing:.04em;text-transform:uppercase;color:var(--gold-dark);margin:0;text-align:left}
@@ -120,8 +124,8 @@ ul.plain li{margin-bottom:1.6mm}
 .section-figure img{display:block;width:100%;max-width:100%;height:auto;max-height:190mm;object-fit:contain;margin:0 auto;border:1px solid var(--line);border-radius:3px;background:#fff}
 .section-figure figcaption{font-family:'Roboto Condensed',sans-serif;font-size:8.5pt;color:var(--ink-3);margin-top:2mm;text-align:center;text-align-last:center}
 .logic-figure img{max-height:205mm;border:0;border-radius:0}
-@media screen and (max-width:860px){.message-head{gap:4mm;min-height:0}.message-head .portrait{width:23mm;height:23mm;flex-basis:23mm}.section-figure img{max-height:none}}
-@media print{.message-head .portrait{print-color-adjust:exact;-webkit-print-color-adjust:exact}.section-figure img{max-height:235mm}}
+@media screen and (max-width:860px){.message-head{gap:4mm;min-height:0}.message-head .portrait{float:right;width:42mm;height:42mm;margin:-1mm 0 2mm 6mm;border-radius:50%;object-fit:cover;background:transparent;shape-outside:circle(50%);shape-margin:2.5mm;filter:drop-shadow(0 3px 8px rgba(10,61,46,.22))}.section-figure img{max-height:none}}
+@media print{.message-head .portrait{float:right;width:42mm;height:42mm;margin:-1mm 0 2mm 6mm;border-radius:50%;object-fit:cover;background:transparent;shape-outside:circle(50%);shape-margin:2.5mm;filter:drop-shadow(0 3px 8px rgba(10,61,46,.22))}.section-figure img{max-height:235mm}}
 .note{background:#fbf6e8;border:1px solid #ecdcae;border-left:4px solid var(--gold);padding:3.5mm 4.5mm;margin:3mm 0 4mm;font-size:9.2pt}
 .callout{background:var(--mist);border:1px solid var(--mist-line);border-left:4px solid var(--green-900);padding:3.5mm 4.5mm;margin:3mm 0 4mm;font-size:9.4pt}
 .quote{font-style:italic;color:var(--green-900);background:var(--warm);border-left:4px solid var(--gold);padding:4mm 5mm;margin:5mm 0;font-size:10.5pt}
@@ -332,41 +336,60 @@ figure.apa-figure img[src*="/slides/"],figure.apa-figure img[src*="Capital_Seque
 <section class="sheet" data-group="Front matter" data-title="Messages (Chief Minister)" id="messages">
 <h1 class="prelim-title" tabindex="-1">Message from the Chief Minister</h1>
 <div class="message">
-<div class="message-head"><img alt="Portrait of Abdulraof Macacua, Chief Minister of BARMM" class="portrait" decoding="async" loading="lazy" src="../assets/Chief_Minister.png"/><div class="message-role"><p class="office-label">Office of the Chief Minister</p><p class="portrait-meta">Bangsamoro Autonomous Region in Muslim Mindanao</p></div></div>
-<p>The Bangsamoro Investment Roadmap Development (BIRD) 2026–2035 presents a shared framework for turning the region’s peace and autonomy dividend into durable economic opportunity. Its central proposition is clear: investment must be connected to productive capacity, infrastructure, human capability, environmental stewardship, market access and accountable institutions.</p>
-<p>The roadmap places ecosystem development at the centre of investment policy. It recognises the diversity of our provinces and communities while identifying the systems that connect them, and it insists that growth be resilient, inclusive and consistent with ethical and responsible governance.</p>
-<p>Implementation will require sustained cooperation among the Bangsamoro Government, local governments, national agencies, investors, financial institutions, development partners, civil society and communities. BIRD provides a common direction; its success will depend on disciplined execution, transparent monitoring and continuous learning.</p>
+<div class="message-head"><img alt="Portrait of Abdulraof Macacua, Chief Minister of BARMM" class="portrait" decoding="async" loading="lazy" src="../assets/Chief_Minister_portrait_framed.webp"/><div class="message-role"><p class="office-label">Office of the Chief Minister</p><p class="portrait-meta">Bangsamoro Autonomous Region in Muslim Mindanao</p></div></div>
+<p class="salutation"><em>Assalamu alaikum warahmatullahi wabarakatuh.</em></p>
+<p>Peace is one of the greatest investments of the Bangsamoro people. The Bangsamoro Investment Roadmap Development (BIRD) 2026–2035 shows how we make that investment work for every province and every community.</p>
+<p>BIRD gives us a shared framework for turning our peace and autonomy dividend into lasting economic opportunity. Its proposition is simple. Investment must connect to productive capacity, infrastructure, human capability, environmental stewardship, market access and accountable institutions. A road alone is not enough. A permit alone is not enough. We are building a system that welcomes business and encourages innovation.</p>
+<p>The roadmap puts ecosystem development at the centre of investment policy. It respects the diversity of our provinces and communities, and it names the systems that connect them. It also insists that growth be resilient, inclusive and faithful to the moral governance that has guided this Government since its founding, and that we will continue to strengthen.</p>
+<p>Laws, plans and implementation must be aligned. <em>Hindi pwedeng hindi tugma ang batas, plano, at pagpapatupad.</em> The people do not see separate branches or separate offices. They see one government. So BIRD asks the Bangsamoro Government, local governments, national agencies, investors, financial institutions, development partners, civil society and communities to move in one direction.</p>
+<p>The roadmap gives us that direction. Its success will depend on disciplined execution, transparent monitoring and continuous learning. We owe our people a government that functions, and we answer to them, and to Allah, for the results.</p>
+<p class="closing"><strong>Tungo sa isang Mas Matatag na Bangsamoro sa Bagong Pilipinas.</strong><br/><em>Wassalamu ‘alaykum wa Rahmatullahi wa Barakatuh.</em></p>
+<div class="sig-space" aria-hidden="true"></div>
 <p class="sig">Abdulraof “Sammy Gambar” Macacua<br/>Chief Minister, BARMM</p>
 </div>
 </section>
 <section class="sheet" data-group="Front matter" data-title="Messages (Minister)" id="messages-2">
 <h1 class="prelim-title" tabindex="-1">Message from the Minister</h1>
 <div class="message">
-<div class="message-head"><img alt="Portrait of Atty. Faizal A. Padate, Minister of Trade, Investments and Tourism" class="portrait" decoding="async" loading="lazy" src="../assets/Minister_Padate_portrait.webp"/><div class="message-role"><p class="office-label">Ministry of Trade, Investments and Tourism (MTIT)</p><p class="portrait-meta">Bangsamoro Autonomous Region in Muslim Mindanao</p></div></div>
-<p>BIRD 2026–2035 gives MTIT an investment-facilitation architecture that connects promotion, investor services, sector development and market access. It moves beyond a project-by-project view towards a system in which investment readiness and investment outcomes reinforce one another.</p>
-<p>The roadmap treats halal value chains, green-economy opportunities, infrastructure and connectivity, tourism, trade, digital services and Islamic finance as connected parts of the Bangsamoro Economic and Investment Ecosystem. It places investor confidence, standards, aftercare and institutional coordination alongside physical investment requirements.</p>
-<p>MTIT will work across government and with the private sector to convert these directions into bankable opportunities, credible facilitation services, reliable information and measurable results.</p>
+<div class="message-head"><img alt="Portrait of Atty. Faizal A. Padate, Minister of Trade, Investments and Tourism" class="portrait" decoding="async" loading="lazy" src="../assets/Minister_Padate_portrait_framed.webp"/><div class="message-role"><p class="office-label">Ministry of Trade, Investments and Tourism (MTIT)</p><p class="portrait-meta">Bangsamoro Autonomous Region in Muslim Mindanao</p></div></div>
+<p class="salutation"><em>Assalamu alaikum warahmatullahi wabarakatuh.</em></p>
+<p>The Bangsamoro Investment Roadmap 2026–2035 is our blueprint for a dynamic, competitive and inclusive economy. It shows our commitment to transform the lives of the Bangsamoro people through sustainable development, centred on the principle of moral governance.</p>
+<p>For the Ministry of Trade, Investments and Tourism, the roadmap is also a working architecture for investment facilitation. It connects promotion, investor services, sector development and market access, and it moves us beyond a project-by-project view towards a system in which investment readiness and investment outcomes reinforce one another.</p>
+<p>The roadmap treats halal value chains, the green economy, infrastructure and connectivity, tourism, trade, digital services and Islamic finance as connected parts of one Bangsamoro Economic and Investment Ecosystem. It places investor confidence, standards, aftercare and institutional coordination alongside physical investment requirements, because investors weigh both.</p>
+<p>We build on firm ground: the reforms begun under my predecessors, the work of the Bangsamoro Board of Investments and the Bangsamoro Economic Zone Authority, and ₱5.1 billion in investments approved in the first four months of 2026. In support of the Chief Minister’s agenda of moral governance, integrity and accountability, MTIT shall work across government and with the private sector to turn these directions into bankable opportunities, credible facilitation services, reliable information and measurable results for commerce, trade and tourism in the autonomous region.</p>
+<p>More than a development plan, the roadmap sends a clear and compelling message to the world: the Bangsamoro is ready. Ready to welcome investors and to create opportunities. Ready to compete. Ready to build a prosperous future for our people.</p>
+<p class="closing"><strong>Choose Bangsamoro. Invest sa Bangsamoro!</strong></p>
+<div class="sig-space" aria-hidden="true"></div>
 <p class="sig">Atty. Faizal A. Padate<br/>Minister, Ministry of Trade, Investments and Tourism</p>
 </div>
 </section>
 <section class="sheet" data-group="Front matter" data-title="Messages (Director General)" id="messages-3">
 <h1 class="prelim-title" tabindex="-1">Message from the Director General</h1>
 <div class="message">
-<div class="message-head"><img alt="Portrait of Rosslaini Alonto-Sinarimbo, Director General of MTIT" class="portrait" decoding="async" loading="lazy" src="../assets/Director_General_2026.webp"/><div class="message-role"><p class="office-label">Ministry of Trade, Investments and Tourism (MTIT)</p><p class="portrait-meta">Directorate and operational coordination</p></div></div>
-<p>The value of BIRD lies in turning a strategic direction into a practical system of responsibilities, work plans and reviews. The Balanced Scorecard links staff capability and institutional processes with investor and community outcomes and, ultimately, with economic performance. For the directorate, this means being clear about who owns each action, which office provides the evidence, where a decision is required and how performance will be reviewed.</p>
-<p>Sound execution also requires honesty about what is known. Baselines need verification by their source owners; targets must be defined and approved; project readiness, budget execution and physical progress must be kept distinct; and material variances need diagnosis before corrective action. The proposed Bangsamoro Investment Facilitation Network (BIF-Net) can support shared visibility and coordination, but it must respect legal mandates, data-governance rules and the authority of each participating institution.</p>
-<p>Institutional discipline is not administrative overhead. It is part of investor confidence and public accountability. A reliable management system can help the region learn from implementation, direct resources towards binding constraints and connect investment activity with demonstrable development value.</p>
+<div class="message-head"><img alt="Portrait of Rosslaini Alonto-Sinarimbo, Director General of MTIT" class="portrait" decoding="async" loading="lazy" src="../assets/Director_General_portrait_framed.webp"/><div class="message-role"><p class="office-label">Ministry of Trade, Investments and Tourism (MTIT)</p><p class="portrait-meta">Directorate and operational coordination</p></div></div>
+<p class="salutation"><em>Assalamu alaikum warahmatullahi wabarakatuh!</em></p>
+<p>At MTIT we often say that the Bangsamoro gains its other incomes only when our businesses flourish. BIRD 2026–2035 helps us make that happen by turning a strategic direction into a practical system of responsibilities, work plans and reviews.</p>
+<p>The Balanced Scorecard links what our people can do and how our offices work with what investors and communities experience and, in the end, with economic performance. For the directorate, every action must answer four questions: who owns it, which office provides the evidence, where a decision is needed, and how and when performance will be reviewed. Our bureaus for trade and industry, investments and tourism, our Negosyo Centers and our partner ministries each have a part to play.</p>
+<p>Good execution also needs honesty about what we know. Baselines must be verified by the offices that own them. Targets must be defined and approved. Project readiness, budget execution and physical progress are different things, and we will report them separately. When results fall short, we will find out why before we change course. The proposed Bangsamoro Investment Facilitation Network (BIF-Net) can help every office see the same picture, provided it respects legal mandates, data-governance rules and the authority of each institution.</p>
+<p>None of this is paperwork for its own sake. A reliable management system is part of investor confidence and public accountability. It helps us learn from implementation, direct resources to the real constraints and show the development value of each investment, from the seaweed farms of Tawi-Tawi to the enterprises of our mainland provinces.</p>
+<p>We recognise the private sector as the prime mover of trade, investments and industry, and we look forward to working with you.</p>
+<p class="closing"><strong>Choose Bangsamoro. Invest sa Bangsamoro!</strong></p>
+<div class="sig-space" aria-hidden="true"></div>
 <p class="sig">Rosslaini Alonto-Sinarimbo<br/>Director General, Ministry of Trade, Investments and Tourism</p>
 </div>
 </section>
 <section class="sheet" data-group="Front matter" data-title="Messages (Bureau Director)" id="messages-4">
 <h1 class="prelim-title" tabindex="-1">Message from the Bureau Director</h1>
 <div class="message">
-<div class="message-head"><img alt="Portrait of Shameera Abobakar, Bureau Director of the Bureau of Investments, MTIT" class="portrait" decoding="async" loading="lazy" src="../assets/Bureau_Director_2026.webp"/><div class="message-role"><p class="office-label">Bureau of Investments (BOI-MTIT)</p><p class="portrait-meta">Ministry of Trade, Investments and Tourism</p></div></div>
-<p>Investment promotion succeeds when investors can identify opportunities, receive dependable information, navigate lawful processes and resolve implementation barriers. BIRD gives the Bureau of Investments a common framework for improving that journey, while connecting promotion with enterprise capacity, infrastructure readiness, standards, finance and access to markets.</p>
-<p>The objective is not approvals alone. A strong pipeline distinguishes expressions of interest from prepared projects, approvals from realised investment, and projected employment from jobs actually created and sustained. Aftercare, provincial outreach, investment intelligence and coordination with the responsible agencies are essential to building trust and retaining viable projects.</p>
-<p>The Bureau’s role is to facilitate, connect and monitor within its mandate, working with investors, MSMEs, local governments and development partners. With clear service standards and transparent evidence, investment promotion can support productive local value creation and wider opportunity across the Bangsamoro.</p>
-<p class="sig">Shameera Abobakar<br/>Bureau Director, Bureau of Investments<br/>Ministry of Trade, Investments and Tourism</p>
+<div class="message-head"><img alt="Portrait of Shamera Acoymo-Abobakar, Director of the Bureau of Investments, MTIT" class="portrait" decoding="async" loading="lazy" src="../assets/Bureau_Director_portrait_framed.webp"/><div class="message-role"><p class="office-label">Bureau of Investments (BOI-MTIT)</p><p class="portrait-meta">Ministry of Trade, Investments and Tourism</p></div></div>
+<p class="salutation"><em>Assalamu alaikum warahmatullahi wabarakatuh!</em></p>
+<p>When we began this roadmap, we asked one question: what does an investor need in order to say yes to the Bangsamoro, and to stay? BIRD 2026–2035 is our answer, and many hands built it. Sectoral workshops worked through the challenges, opportunities and strategies of each industry. Provincial economic and investment outlooks gave every province, and the Special Geographic Area, its own voice. A validation survey of 76 stakeholders tested the strategy; 64 of the 65 who rated the recommended sequence endorsed it. Our local economic development and investment promotion officers tested it on the ground. To everyone who shared their time and knowledge, thank you po.</p>
+<p>Investment promotion succeeds when investors can find opportunities, rely on the information they receive, move through lawful processes and have barriers resolved. BIRD gives the Bureau one framework for improving that journey, and it links promotion with enterprise capacity, infrastructure readiness, standards, finance and market access.</p>
+<p>Our goal is not approvals alone. A strong pipeline separates expressions of interest from prepared projects, approvals from realised investment, and projected jobs from jobs actually created and sustained. That is why aftercare, provincial outreach, investment intelligence and close work with the responsible agencies matter so much. They build trust, and they keep good projects here.</p>
+<p>The Bureau’s role is to facilitate, connect and monitor within its mandate, together with investors, MSMEs, local governments and development partners. We will keep helping our local governments become investment-ready, with clear service standards and transparent evidence, so that each investment creates local value and wider opportunity across the Bangsamoro.</p>
+<p class="closing"><strong>Let’s Invest Sa Bangsamoro!</strong></p>
+<div class="sig-space" aria-hidden="true"></div>
+<p class="sig">Shamera Acoymo-Abobakar, MPA, MDC<br/>Director, Bureau of Investments<br/>Ministry of Trade, Investments and Tourism</p>
 </div>
 </section>
 <!-- ================= 6. CONTENTS ================= -->
