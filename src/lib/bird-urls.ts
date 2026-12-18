@@ -537,7 +537,7 @@ export const BIRD_SITES = {
   contact: {
     title: "Contact BOI-MTIT BARMM",
     url: "https://bird-contact.asilvainnovations.com",
-    description: "Contact page for the Bangsamoro Board of Investments - Ministry of Trade, Investment and Tourism.",
+    description: "Contact page for the Bureau of Investments, Ministry of Trade, Investments and Tourism (BOI-MTIT).",
   },
   birdApp: {
     title: "BIRD Strategic Planning App",

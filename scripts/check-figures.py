@@ -62,6 +62,8 @@ RULES = [
     ("Tawi-Tawi 2023 poverty is 32.3% (families, PSA), not 39.5%", r"39\.5\s?%", HISTORICAL),
     ("investment approvals credited to BOI-MTIT (approvals are BBOI's; custody stays A. Silva / BOI-MTIT)",
      r"BOI-MTIT (?:investment[- ]approval |investment )?(?:register|tracking|records)\b|BOI-MTIT approvals?(?: data)?\b|[Aa]pprovals from the Bureau of Investments", HISTORICAL),
+    ("BBOI and BOI-MTIT conflated (separate bodies: BBOI approves; the Bureau of Investments sits in MTIT)",
+     r"BBOI\s*[-–—/|]+\s*(?:MTIT|BOI)\b|(?:MTIT|BOI)\s*[-–—/|]+\s*BBOI\b|Bangsamoro Board of Investments\s*[-–—]\s*Ministry|(?<!Philippine )(?<!Bangsamoro )Board of Investments\s*[-–—]\s*Ministry of Trade", r"(?!)"),
     ("BICC presented as a separate body (BIF-Net is the mechanism; its secretariat sits in BOI-MTIT)",
      r"(?:Establish|Deploy|activat\w*|established)[^\n<]{0,60}\bBICC\b|Investment Command Cent(?:er|re) \(BICC\) (?:as|established)|\bBICC\b[^\n<]{0,12}(?:dashboard|established|activates|activation)", r"earlier drafts|proposed a Bangsamoro|Treat the command"),
     ("retired abbreviations (BDTA is BPDA; BIDP and PFEZ are not used)", r"\bBDTA\b|\bBIDP\b|\bPFEZ\b", r"(?!)"),
