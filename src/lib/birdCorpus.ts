@@ -174,7 +174,7 @@ export async function answerFromCorpus(query: string): Promise<CorpusAnswer | nu
       if (!specific.length || covered / specific.length < 0.6) return { i, score: 0 };
       let score = r.hits >= need || (inTitle && r.hits >= 1) ? r.score : 0;
       for (const y of years) if (f.text.includes(y) || f.title.includes(y)) score += 2.5;
-      // The register's headline poverty measure is families (full-year 2023).
+      // The register's headline poverty measure is families (full-year 2025).
       if (/, families$/.test(f.title)) score += 2;
       return { i, score };
     })

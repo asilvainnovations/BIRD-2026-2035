@@ -89,17 +89,17 @@ export interface BARMMContext {
 
 const BARMM_REGIONAL_CONTEXT: BARMMContext = {
   population: '4.54M (five provinces, excl. Sulu; PSA)',
-  grdp: '₱299.5B (2024)',
-  grdpGrowth: '2.7% (2024)',
-  povertyIncidence: '34.8% (1H 2023)',
+  grdp: '₱266.59B (2025, five provinces, constant 2018 prices)',
+  grdpGrowth: '5.0% (2025)',
+  povertyIncidence: '12.8% of families (full-year 2025; 26.0% in 2023, same basis)',
   provinces: [
     'Lanao del Sur',
     'Maguindanao del Norte',
     'Maguindanao del Sur',
-    'Basilan',
-    'Sulu',
+    'Basilan (excluding Isabela City)',
     'Tawi-Tawi',
     'Special Geographic Area (SGA)',
+    'Cotabato City',
   ],
   investmentApprovals: '₱5.1B (Jan–Apr 2026)',
   topGrowthProvince: 'Maguindanao del Norte (4.1%, 2024)',

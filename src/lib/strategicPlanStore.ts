@@ -497,7 +497,7 @@ export const createSamplePlan = (userInfo?: UserInfo): StrategicPlan => {
     organization:    'Bureau of Investments – Ministry of Trade, Investments and Tourism (BOI-MTIT), BARMM',
     vision:          'Everyone enjoys the benefits of inclusive and resilient economic development propelled by sustainable trade, investments, and tourism in the Bangsamoro.',
     mission:         'To develop and promote industrialization effectively controlled by the region\'s inhabitants and to act as catalyst for intensified private sector activity in order to accelerate and sustain economic growth in BARMM.',
-    strategicIntent: 'To position BARMM as the Philippines\' premier hub for halal industry, Islamic finance, and green economy investment — delivering ₱550B+ GRDP, <20% poverty incidence, and 5,000+ halal-certified MSMEs by 2035 — through the Integrated Ecosystem Development Strategy (IEDS) anchored by five BEIE clusters and five strategic leverage points (LP1–LP5).',
+    strategicIntent: 'To position BARMM as the Philippines\' premier hub for halal industry, Islamic finance, and green economy investment — delivering ₱550B+ GRDP, poverty incidence below 8% of families, and 5,000+ halal-certified MSMEs by 2035 — through the Integrated Ecosystem Development Strategy (IEDS) anchored by five BEIE clusters and five strategic leverage points (LP1–LP5).',
     planningPeriodStart: '2026-01-01',
     planningPeriodEnd:   '2035-12-31',
   }, userInfo);
@@ -602,15 +602,15 @@ export const createSamplePlan = (userInfo?: UserInfo): StrategicPlan => {
     },
     {
       id: obj4Id, perspective: 'stakeholder', weight: 1.5,
-      objective: 'Reduce poverty incidence below 25% by 2030 and 20% by 2035',
-      description: 'Sustain the downward trajectory from 52.9% (2018) → 23.5% (2023) → 12.8% (full-year 2025, families); the <25% (2030) and <20% (2035) targets are already met and should be recalibrated through investment-led job creation, MSME support, and inclusive PAPs.',
+      objective: 'Reduce poverty incidence to 10% or below by 2030 and below 8% by 2035',
+      description: 'Build on the 2025 baseline of 12.8% of families (full year, five-province BARMM; 26.0% in 2023 on the same basis) through investment-led job creation, MSME support and inclusive PAPs, so that gains hold against shocks and reach the provinces still above the regional rate (Maguindanao del Norte 19.0%, Maguindanao del Sur 17.8%, Cotabato City 16.7%).',
       bscCode: 'S4', leveragePoint: 'LP1', beieCluster: 'cross-cutting', birdPhase: '1',
       createdBy: userId, createdByName: userName, createdAt: now, champion: userId, championName: userName,
       kpis: [{
-        id: generateId(), objectiveId: obj4Id, name: 'Poverty Incidence Rate', description: 'BARMM poverty incidence (PSA Family Income and Expenditure Survey)',
-        unit: '%', baselineValue: 23.5, targetValue: 20, target2030: 25, currentValue: 23.5,
+        id: generateId(), objectiveId: obj4Id, name: 'Poverty Incidence Rate', description: 'BARMM poverty incidence among families (PSA Family Income and Expenditure Survey, five-province series)',
+        unit: '%', baselineValue: 12.8, targetValue: 8, target2030: 10, currentValue: 12.8,
         frequency: 'annually', owner: userId, ownerName: userName, status: 'at-risk', leveragePoint: 'LP1',
-        benchmarkSource: 'PSA full-year 2023 / BDP 2023–2028',
+        benchmarkSource: 'PSA full-year 2025 / BDP 2023–2028',
       }],
     },
   ];
