@@ -547,7 +547,7 @@ body.present .ex-mapwrap .terr-map svg{max-height:50vh}
   <div class="dash-panel">
     <div class="tiles" data-chart="tiles" data-set="growth"></div>
     <div class="dash-grid c2" style="margin-top:1.1rem">
-      <figure class="chart-card"><h3>Investment Approvals</h3><p class="chart-sub">₱ billion. Four months of 2026 already beat all of 2025. Solid bars are actual; outlined bars are roadmap targets.</p><div class="chart" data-chart="approvals"></div><p class="chart-note">Source: BOI-MTIT approvals; Chapter 5 objective F1.</p></figure>
+      <figure class="chart-card"><h3>Investment Approvals</h3><p class="chart-sub">₱ billion. Four months of 2026 already beat all of 2025. Solid bars are actual; outlined bars are roadmap targets.</p><div class="chart" data-chart="approvals"></div><p class="chart-note">Source: Bangsamoro Board of Investments (BBOI) approvals; Chapter 5 objective F1.</p></figure>
       <figure class="chart-card"><h3>Poverty Incidence Among Families</h3><p class="chart-sub">Share of families below the poverty line. Numbers can move faster than lives.</p><div class="chart" data-chart="poverty"></div><div class="legend"><span><i class="ln" style="background:#6ee7b7"></i>Actual (PSA)</span><span><i class="ln" style="background:#C9A84C"></i>Roadmap path to below 8%</span></div><p class="chart-note">Source: PSA 2025 full-year official poverty statistics; 2021 and 2023 revised for Sulu's transfer to Region IX. Chapter 5 objective S4.</p></figure>
     </div>
   </div>
@@ -1472,9 +1472,9 @@ body.present .ex-mapwrap .terr-map svg{max-height:50vh}
     p.actual.forEach(function (q, i) {
       var v = q[1].toFixed(1);
       body += dot(x(q[0]), y(q[1]), C.green, q[0] + ': ' + v + '%');
-      if (i === 0) body += t(x(q[0]) + 6, y(q[1]) - 9, v + '% (' + q[0] + ')', 'v fade');
-      if (i === 1) body += t(x(q[0]) + 6, y(q[1]) + 20, v + '%', 'v fade');
-      if (i === 2) body += t(x(q[0]) - 8, y(q[1]) + 18, v + '% (' + q[0] + ')', 'v fade', 'end');
+      if (i === 0) body += t(x(q[0]) + 2, y(q[1]) + 20, v + '% (' + q[0] + ')', 'v fade');
+      if (i === 1) body += t(x(q[0]), y(q[1]) - 10, v + '% (' + q[0] + ')', 'v fade', 'middle');
+      if (i === 2) body += W < 460 ? t(x(q[0]) + 6, y(q[1]) + 20, v + '% (' + q[0] + ')', 'v fade') : t(x(q[0]) - 8, y(q[1]) + 18, v + '% (' + q[0] + ')', 'v fade', 'end');
     });
     p.milestones.forEach(function (m) {
       body += dot(x(m[0]), y(m[1]), C.gold, m[2]) + t(x(m[0]), y(m[1]) - 10, m[3], 'v fade', 'middle');

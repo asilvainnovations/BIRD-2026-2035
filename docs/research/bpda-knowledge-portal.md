@@ -39,7 +39,7 @@ The data-quality problems are structural. The population, energy, investment, to
 |---|---|---|
 | GRDP and provincial disparity | Regional only, to 2021 | PSA-BARMM regional and provincial accounts |
 | Poverty incidence | None | PSA FIES (2023, 2025) |
-| Investment approvals | PSA MSME series to Q1 2023 | BBOI / MTIT-BOI |
+| Investment approvals | PSA MSME series to Q1 2023 | BBOI approvals |
 | Electrification | 2022, by province | MENRE BSEMP; NEA/DOE |
 | Tourist arrivals | 2018–2021, by province | MTIT tourism statistics |
 | Employment | None | PSA Labor Force Survey |
