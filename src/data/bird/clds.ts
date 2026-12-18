@@ -112,7 +112,7 @@ export const CAUSAL_LOOPS: CausalLoop[] = [
     id: 'B2',
     type: 'balancing',
     name: 'Security–Investment Tensions',
-    desc: 'Security incidents → investor caution → reduced investment → social tensions. Peace dividend consolidation and BICC monitoring underway.',
+    desc: 'Security incidents → investor caution → reduced investment → social tensions. Peace dividend consolidation and BIF-Net monitoring underway.',
     activation: 'Tension: 40%',
     health: 'Monitored',
     progress: 40,
@@ -334,7 +334,7 @@ export const BEIE_CLUSTERS = [
 export const LEVERAGE_POINTS = [
   { id: 'LP1', meadows: 'L1', name: 'Halal Certification Integrity',    desc: 'OIC/SMIIC accreditation as market-access gateway; BHB as primary LP1 driver', priority: 'Critical' },
   { id: 'LP2', meadows: 'L2', name: 'Infrastructure & Human Capital',   desc: 'Raise B1 growth ceiling: ZBIP, BSEMP, BEGMP, TVET-industry alignment', priority: 'Critical' },
-  { id: 'LP3', meadows: 'L3', name: 'Governance & Investor Confidence', desc: 'Activate R2 feedback loop: BICC, BOI-MTIT aftercare, moral governance institutionalization', priority: 'High' },
+  { id: 'LP3', meadows: 'L3', name: 'Governance & Investor Confidence', desc: 'Activate R2 feedback loop: BIF-Net facilitation, BOI-MTIT aftercare, moral governance institutionalization', priority: 'High' },
   { id: 'LP4', meadows: 'L4', name: 'Islamic Finance Mobilization',     desc: 'Al-Amanah expansion; Takaful; Waqf; Islamic fintech for MSME financing', priority: 'High' },
   { id: 'LP5', meadows: 'L5', name: 'Green Economy Activation',         desc: 'JMC 2026-01; Forestry Code; REDD+; PES frameworks for LGU revenue', priority: 'High' },
 ] as const;

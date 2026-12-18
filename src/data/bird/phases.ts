@@ -63,7 +63,7 @@ export const PHASES: PhaseTracker[] = [
       { text: '1-day digital business registration via BOI-MTIT (BEGMP) — Q3 2026',  status: 'pending' },
       { text: 'Bangsamoro Halal Park groundbreaking, Matanog — Q4 2026',         status: 'pending' },
       { text: 'ZBIP construction commenced; one electrification metric adopted — 2028', status: 'pending' },
-      { text: 'Bangsamoro Investment Command Center (BICC) established — Q3 2026', status: 'pending' },
+      { text: 'BIF-Net secretariat designated within BOI-MTIT (first 180 days, Nov 2026–Apr 2027)', status: 'pending' },
     ],
   },
   {

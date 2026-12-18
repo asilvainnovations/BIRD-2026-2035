@@ -109,7 +109,7 @@ export const ACTION_PLAN_2026: ActionPlan[] = [
     cluster: 'Enablers: Infrastructure',
     action: 'BEGMP Digital Rollout & 1-Day Business Registration',
     actionDesc:
-      'Complete deployment of the Bangsamoro e-Governance Master Plan (BEGMP). Achieve 1-day digital business registration via the BOI-MTIT platform. Deploy BICC (Bangsamoro Investment Command Center) dashboard for real-time investment tracking and investor aftercare.',
+      'Complete deployment of the Bangsamoro e-Governance Master Plan (BEGMP). Achieve 1-day digital business registration via the BOI-MTIT platform. Deploy the BIF-Net performance-tracking dashboard, run by the BIF-Net secretariat at BOI-MTIT, for real-time investment tracking and investor aftercare.',
     priority: 'high',
     due: 'Q3 2026',
     status: 'Development',
@@ -240,9 +240,9 @@ export const ACTION_PLAN_2026: ActionPlan[] = [
     desc: 'Institutionalizing adaptive management through real-time data systems',
     lp: 'LP3',
     cluster: 'Cross-Cutting: Moral Governance',
-    action: 'BICC & MEL Dashboard Deployment',
+    action: 'BIF-Net Secretariat & MEL Dashboard Deployment',
     actionDesc:
-      'Establish the Bangsamoro Investment Command Center (BICC) as central coordination hub for investment facilitation, monitoring, and adaptive management. Deploy MEL (Monitoring, Evaluation, and Learning) dashboard integrating PSA-BARMM databases, BHB certification logs, and BOI-MTIT approval tracking for real-time KPI visualization.',
+      'Designate the BIF-Net secretariat or operating office within BOI-MTIT as the coordination hub for investment facilitation, monitoring and adaptive management: an operating function, not a new approval body. Deploy MEL (Monitoring, Evaluation, and Learning) dashboard integrating PSA-BARMM databases, BHB certification logs, and BBOI approval records for real-time KPI visualization.',
     priority: 'high',
     due: 'Q3 2026',
     status: 'Development',

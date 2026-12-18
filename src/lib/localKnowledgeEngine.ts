@@ -148,7 +148,7 @@ SWOT Diagnosis → Systems Thinking → TOWS Strategy Matrix → Balanced Scorec
 | # | Pillar | Key Focus |
 |---|--------|-----------|
 | 1 | **Halal Industry & Ecosystem** | OIC/SMIIC certification, MSME capacity, halal tourism |
-| 2 | **Governance & Institutional Reform** | BEGMP digital governance, BICC, moral governance |
+| 2 | **Governance & Institutional Reform** | BEGMP digital governance, BIF-Net, moral governance |
 | 3 | **Infrastructure & Connectivity** | ZBIP energy, solar mini-grids, broadband, Halal Park |
 | 4 | **Islamic Finance & Inclusive Growth** | Al-Amanah Shariah financing, BIMP-EAGA, green economy |
 
@@ -258,7 +258,7 @@ BARMM is positioned to become the **Philippine gateway for Islamic finance**, le
 **BIMP-EAGA Integration:**
 • Brunei-Indonesia-Malaysia-Philippines East ASEAN Growth Area
 • BARMM as the Philippine halal & Islamic finance gateway
-• Cross-border investment facilitation via BICC (Bangsamoro Investment Climate Committee)`,
+• Cross-border investment facilitation via BIF-Net (Bangsamoro Investment Facilitation Network)`,
   },
 
   // ═══════════════════════════════════════════════════════════════════════════

@@ -169,7 +169,7 @@ LP1 — Halal Certification Integrity [Critical]: OIC/SMIIC accreditation, BHB c
       21-day processing target, global halal market access gateway
 LP2 — Infrastructure & Human Capital [Critical]: ZBIP, BSEMP, BEGMP, TVET-industry
       alignment, raise B1 Growth-Resource Constraint ceiling
-LP3 — Governance & Investor Confidence [High]: BICC activation, moral governance,
+LP3 — Governance & Investor Confidence [High]: BIF-Net activation, moral governance,
       BBOI aftercare, R2 feedback loop (governance→confidence→investment)
 LP4 — Islamic Finance Mobilization [High]: Al-Amanah, Takaful, Waqf, Islamic fintech
 LP5 — Green Economy Activation [High]: JMC 2026-01 (Carbon Credits + PES),
@@ -221,7 +221,7 @@ Phase 1 — Foundation Building (2026-2028): ₱35-45B
   • Bangsamoro Forestry Code enactment + JMC 2026-01 signing
   • 1-day digital business registration (BEGMP)
   • Bangsamoro Halal Park groundbreaking, Matanog
-  • ZBIP construction commenced; BICC established
+  • ZBIP construction commenced; BIF-Net secretariat designated (BOI-MTIT)
 Phase 2 — Acceleration (2029-2031): ₱50-65B
   • Halal Park Phase 1 operational; OIC full recognition
   • REDD+ registered; PES payments activated
