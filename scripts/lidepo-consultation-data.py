@@ -120,7 +120,7 @@ def main():
             'anchor': 'BIF-Net head office; Bangsamoro Government Center' if t == 'Cotabato City' else p.get('anchor', ''),
             'ctx': 'Regional seat. PSGC lists the city under Maguindanao del Norte; it has its own role in the roadmap.' if t == 'Cotabato City' else p.get('ctx', ''),
             'grdp': '' if t == 'Cotabato City' else p.get('gdp', ''),
-            'pov': '' if t == 'Cotabato City' else p.get('pov', ''),
+            'pov': '16.7% (2023: 33.3%)' if t == 'Cotabato City' else p.get('pov', ''),  # PSA 2025 Full-Year Official Poverty Statistics
             'profile': PROFILE.get(t),
             'table': TABLES[t],
             'chains': [{'k': k, 'path': path, 'src': src} for k, path, src in CHAINS[t]],

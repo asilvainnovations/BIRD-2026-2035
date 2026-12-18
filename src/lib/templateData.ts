@@ -1393,7 +1393,7 @@ export const BUILTIN_TEMPLATES: PlanTemplate[] = [
         { category: 'strength', description: 'Strong agriculture base with extensive agricultural lands, fisheries, and natural resources', impactScore: 4, likelihoodScore: 5 },
         { category: 'strength', description: 'Growing policy recognition and autonomy under Bangsamoro Organic Law (RA 11054) with 55 distinct powers', impactScore: 4, likelihoodScore: 4 },
         { category: 'strength', description: 'Domestic halal demand and expanding local market for halal products and services', impactScore: 4, likelihoodScore: 5 },
-        { category: 'strength', description: 'Remarkable poverty reduction progress (52.9% of families in 2018 to 12.8% in 2025, full-year basis) demonstrating development capacity', impactScore: 4, likelihoodScore: 4 },
+        { category: 'strength', description: 'Rapid poverty reduction: family poverty incidence fell from 26.0% (2023) to 12.8% (2025) on PSA’s five-province series, demonstrating development capacity', impactScore: 4, likelihoodScore: 4 },
         { category: 'weakness', description: 'Weak halal certification system lacking international accreditation and OIC/SMIIC alignment', impactScore: 5, likelihoodScore: 5 },
         { category: 'weakness', description: 'Fragmented policy frameworks and limited inter-agency coordination', impactScore: 4, likelihoodScore: 4 },
         { category: 'weakness', description: 'Limited infrastructure with electrification at only 39% (2024) and poor digital connectivity', impactScore: 5, likelihoodScore: 5 },

@@ -190,7 +190,7 @@ SWOT Diagnosis → Systems Thinking → TOWS Strategy Matrix → Balanced Scorec
 • **Population:** 4.54M (five provinces, Sulu excluded; PSA)
 • **GRDP:** ₱266.59B (2025, PSA five-province series); growth 5.0%. ₱299.5B (2024) described the region before Sulu's exclusion
 • **Sectoral split:** Services 42% | AFF 32.4% | Industry 25.6%
-• **Poverty incidence (families):** 12.8% of families (full-year 2025), down from 23.5% (2023) and 52.9% (2018); the <20% 2035 target is already met and is being recalibrated; 34.8% was the first-semester 2023 figure and is not comparable
+• **Poverty incidence (families):** 12.8% of families (full-year 2025), from 26.0% in 2023 on PSA's five-province series (Sulu excluded); population 18.4%. Roadmap target: below 8% by 2035 (10% or below by 2030). Older figures (23.5% in 2023, 52.9% in 2018) included Sulu and are not comparable; 34.8% was first semester 2023
 • **Investment approvals:** ₱5.0B (2025); ₱5.1B in January–April 2026
 
 **Provincial Growth Disparity:**
@@ -533,28 +533,30 @@ Each strategy is scored on:
 The BSC translates vision into measurable objectives. In BIRD, the perspectives are:
 
 **1. 💰 Financial — "How do we look to funders and investors?"**
-• F1: Investment approvals (target: ₱5B+ annually)
-• F2: GRDP growth (target: 5%+ by 2030)
-• F3: Export revenue (target: ₱40B via halal)
-• F4: Green economy revenue (REDD+, PES, carbon)
+• F1: Investment approvals (₱15B+ a year by 2035)
+• F2: GRDP (₱550B+ by 2035)
+• F3: Export value (₱40B+ by 2035)
+• F4: Green economy revenue, carbon + PES (₱500M a year)
+• F5: Islamic banking assets (₱20B+) · F6: FDI approvals (₱3B+ a year)
 
 **2. 👥 Stakeholder — "How do communities and investors see us?"**
-• S1: Poverty reduction (12.8% full-year 2025; <20% by 2035 already met, recalibrate)
-• S2: Investor satisfaction index
-• S3: MSME empowerment (5,000+ halal-certified)
-• S4: Job creation (target: 200,000+ new jobs)
+• S1: Investor satisfaction (8.0+/10) · S2: Project retention (85%)
+• S3: Halal-certified MSMEs (5,000+)
+• S4: Poverty incidence (12.8% of families in 2025 → below 8% by 2035)
+• S5: Adult financial inclusion (70%+) · S6: Jobs in investment-approved firms (20,000+)
+• S7: Inter-provincial growth disparity (<1.5 pp)
 
 **3. ⚙️ Internal Process — "What processes must we excel at?"**
-• P1: Business registration time (target: <3 days)
-• P2: Halal certification turnaround (target: <30 days)
-• P3: Infrastructure delivery rate
-• P4: BICC dispute resolution time
+• P1: Business registration (1 day, digital) · P2: Permit processing (7 days)
+• P3: BHB OIC/SMIIC accreditation and MRA · P4: Infrastructure budget execution (>90%)
+• P5: Inter-agency coordination (8/10) · P6: JMC No. 2026-01 implementation (100%)
+• P7: Climate-risk screening (100% of projects)
 
 **4. 🌱 Learning & Growth — "How can we sustain improvement?"**
-• L1: Functional literacy rate
-• L2: Halal expertise pool (auditors, chemists, Shariah scholars)
-• L3: Digital innovation index
-• L4: IPA (Investment Promotion Agency) capacity score
+• L1: Halal certification officers (100+) · L2: Islamic finance professionals (50+)
+• L3: IPA staff certified (80%) · L4: Digital services, BEGMP (20+)
+• L5: Functional literacy (75%+) · L6: LGU staff on carbon/PES (200+)
+• L7: TESDA training regulations (15)
 
 **Causal Chain:** Learning & Growth → Internal Process → Stakeholder → Financial`,
   },

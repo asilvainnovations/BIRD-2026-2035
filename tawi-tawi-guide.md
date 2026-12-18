@@ -55,7 +55,7 @@ Use only these figures on the day. They supersede the GDP table and the April 20
 | Provincial GDP, constant 2018 prices | ₱23.18B (2021) → ₱24.78B (2022) → ₱25.79B (2023) → ₱27.23B (2025) | [PSA-RSSO BARMM PPA](https://rssobarmm.psa.gov.ph/statistics/ppa/node/1684057024); MFBM (2025) for 2023 |
 | Real growth | 8.6% (2021), 6.9% (2022), 3.8% (2023), 1.1% (2024), 4.1% (2025) | PSA-RSSO BARMM |
 | Structure, 2023 | Services 35%, AFF about 33%, industry about 32% | MFBM Briefer No. 1 (2025) |
-| Poverty incidence, 2023 | 39.5%, the highest of the five provinces | BIRD Chapter 2, Table 2-4 |
+| Family poverty incidence | 32.3% (2023) → 11.6% (2025); region 12.8% | PSA 2025 Full-Year Official Poverty Statistics (Aug 2026) |
 | Headline inflation | 8.0% (September 2026), down from 9.3% (August) | [PSA-RSSO BARMM CPI](https://rssobarmm.psa.gov.ph/statistics/cpi/node/1684057876) |
 | Seaweed | About 40% of national output, mostly exported as raw dried seaweed | FAO (2025); outlook |
 | Geography | 11 municipalities, 203 barangays, 107 islands; about 20 km from Sabah | PSA; outlook |

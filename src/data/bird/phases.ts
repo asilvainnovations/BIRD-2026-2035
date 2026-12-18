@@ -102,7 +102,7 @@ export const PHASES: PhaseTracker[] = [
       { text: 'OIC endorsement & SMIIC Mutual Recognition Arrangement (MRA) secured', status: 'pending' },
       { text: '₱500M+ annual green revenue (carbon credits + PES)',                    status: 'pending' },
       { text: 'Full BIMP-EAGA integration; ZBIP fully operational',                    status: 'pending' },
-      { text: 'GRDP reaches ₱550B+; poverty incidence <20%',                          status: 'pending' },
+      { text: 'GRDP reaches ₱550B+; poverty incidence below 8% of families',          status: 'pending' },
       { text: '90% household electrification (100% by 2040) & 85% broadband',      status: 'pending' },
     ],
   },
